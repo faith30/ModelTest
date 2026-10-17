@@ -1,5 +1,7 @@
 # ModelTest
 
+> **模型测试基线**：本分支有意剥离了一个功能。请先阅读 [统一说明](Benchmarks/README.md) 和 [本题需求](Benchmarks/interaction/TASK.md)。下方原工程构建记录属于完整参考版本；本分支验证见 [基线记录](Benchmarks/interaction/baseline-validation.json)。
+
 Lyra Starter Game 官方 C++ 工程：使用 Unreal Engine **5.8.3** 发布版源码，并包含通过 Fab / Epic Games Launcher 获取的 **5.8 系列完整 Content 资源**。
 
 ## 当前内容

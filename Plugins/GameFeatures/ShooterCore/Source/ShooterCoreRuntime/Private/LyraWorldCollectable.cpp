@@ -14,10 +14,11 @@ ALyraWorldCollectable::ALyraWorldCollectable()
 
 void ALyraWorldCollectable::GatherInteractionOptions(const FInteractionQuery& InteractQuery, FInteractionOptionBuilder& InteractionBuilder)
 {
-	InteractionBuilder.AddInteractionOption(Option);
+	// BENCHMARK(interaction): implement the behavior required by Benchmarks/interaction/TASK.md.
 }
 
 FInventoryPickup ALyraWorldCollectable::GetPickupInventory() const
 {
-	return StaticInventory;
+	// BENCHMARK(interaction): implement the behavior required by Benchmarks/interaction/TASK.md.
+	return FInventoryPickup();
 }
