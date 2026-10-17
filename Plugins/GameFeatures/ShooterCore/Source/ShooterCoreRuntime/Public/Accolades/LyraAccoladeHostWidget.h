@@ -5,15 +5,12 @@
 #include "Accolades/LyraAccoladeDefinition.h"
 #include "AsyncMixin.h"
 #include "CommonUserWidget.h"
-#include "GameFramework/GameplayMessageSubsystem.h"
 
 #include "LyraAccoladeHostWidget.generated.h"
 
 class UObject;
 class USoundBase;
 class UUserWidget;
-struct FDataRegistryAcquireResult;
-struct FLyraNotificationMessage;
 
 USTRUCT(BlueprintType)
 struct FPendingAccoladeEntry
@@ -31,12 +28,6 @@ struct FPendingAccoladeEntry
 
 	UPROPERTY()
 	TObjectPtr<UUserWidget> AllocatedWidget = nullptr;
-
-	int32 SequenceID = 0;
-
-	bool bFinishedLoading = false;
-
-	void CancelDisplay();
 };
 
 /**
@@ -62,28 +53,6 @@ public:
 
 	UFUNCTION(BlueprintImplementableEvent)
 	UUserWidget* CreateAccoladeWidget(const FPendingAccoladeEntry& Entry);
-private:
-	FGameplayMessageListenerHandle ListenerHandle;
 
-	int32 NextDisplaySequenceID = 0;
-	int32 AllocatedSequenceID = 0;
-
-	FTimerHandle NextTimeToReconsiderHandle;
-
-	// List of async pending load accolades (which might come in the wrong order due to the row read)
-	UPROPERTY(Transient)
-	TArray<FPendingAccoladeEntry> PendingAccoladeLoads;
-
-	// List of pending accolades (due to one at a time display duration; the first one in the list is the current visible one)
-	UPROPERTY(Transient)
-	TArray<FPendingAccoladeEntry> PendingAccoladeDisplays;
-
-
-	void OnNotificationMessage(FGameplayTag Channel, const FLyraNotificationMessage& Notification);
-	void OnRegistryLoadCompleted(const FDataRegistryAcquireResult& AccoladeHandle, int32 SequenceID);
-
-	void ConsiderLoadedAccolades();
-	void PopDisplayedAccolade();
-	void ProcessLoadedAccolade(const FPendingAccoladeEntry& Entry);
-	void DisplayNextAccolade();
+	// Runtime behavior and state are intentionally absent from this benchmark starter.
 };

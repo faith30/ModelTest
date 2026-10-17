@@ -6,12 +6,6 @@
 
 #include "ElimStreakProcessor.generated.h"
 
-class APlayerState;
-class UObject;
-struct FGameplayTag;
-struct FLyraVerbMessage;
-template <typename T> struct TObjectPtr;
-
 // Tracks a streak of eliminations (X eliminations without being eliminated)
 UCLASS(Abstract)
 class UElimStreakProcessor : public UGameplayMessageProcessor
@@ -26,10 +20,5 @@ protected:
 	UPROPERTY(EditDefaultsOnly)
 	TMap<int32, FGameplayTag> ElimStreakTags;
 
-private:
-	void OnEliminationMessage(FGameplayTag Channel, const FLyraVerbMessage& Payload);
-
-private:
-	UPROPERTY(Transient)
-	TMap<TObjectPtr<APlayerState>, int32> PlayerStreakHistory;
+	// Runtime behavior and state are intentionally absent from this benchmark starter.
 };

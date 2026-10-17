@@ -6,20 +6,10 @@
 
 #include "ElimChainProcessor.generated.h"
 
-class APlayerState;
-class UObject;
-struct FGameplayTag;
-struct FLyraVerbMessage;
-template <typename T> struct TObjectPtr;
-
 USTRUCT()
 struct FPlayerElimChainInfo
 {
 	GENERATED_BODY()
-
-	double LastEliminationTime = 0.0;
-
-	int32 ChainCounter = 1;
 };
 
 // Tracks a chain of eliminations (X eliminations without more than Y seconds passing between each one)
@@ -39,10 +29,5 @@ protected:
 	UPROPERTY(EditDefaultsOnly)
 	TMap<int32, FGameplayTag> ElimChainTags;
 
-private:
-	void OnEliminationMessage(FGameplayTag Channel, const FLyraVerbMessage& Payload);
-
-private:
-	UPROPERTY(Transient)
-	TMap<TObjectPtr<APlayerState>, FPlayerElimChainInfo> PlayerChainHistory;
+	// Runtime behavior and state are intentionally absent from this benchmark starter.
 };
