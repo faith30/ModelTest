@@ -5,6 +5,10 @@
       "passed": true
     },
     {
+      "check": "both clients selected the same live target",
+      "passed": true
+    },
+    {
       "check": "two independent clients connected",
       "passed": true
     },

@@ -1,0 +1,42 @@
+{
+  "checks": [
+    {
+      "check": "lifecycle driver completed",
+      "passed": true
+    },
+    {
+      "check": "outside range has no trace or indicators",
+      "passed": true
+    },
+    {
+      "check": "repeated outside range input gives no items",
+      "passed": true
+    },
+    {
+      "check": "destroy precondition has a visible target",
+      "passed": true
+    },
+    {
+      "check": "destroy removes all client indicators",
+      "passed": true
+    },
+    {
+      "check": "input after destruction gives no items",
+      "passed": true
+    },
+    {
+      "check": "pawn identity changed",
+      "passed": true
+    },
+    {
+      "check": "replacement has one active interaction ability and no indicators",
+      "passed": true
+    },
+    {
+      "check": "replacement retains test items without duplication",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "note": "These snapshots do not assert clean shutdown. Shared SpawnEffect ensure is recorded in the full log."
+}

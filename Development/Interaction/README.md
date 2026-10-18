@@ -3,7 +3,7 @@
 Implementation assumptions: template pickups contain one or more item definitions with StackCount=1; existing instance transfer/stack merge/consumption remain outside scope. UI is a game-and-menu overlay so F can still be used while the backpack is open. The native parent classes implement behavior; the existing GA and widget Blueprint paths retain persistent defaults and Designer trees.
 
 Responsibilities:
-- InteractionStatics collects Actor and registered ActorComponent interfaces and shares range/visibility/pawn-eye obstruction checks between preview and authoritative input.
+- InteractionStatics collects Actor and registered ActorComponent interfaces and shares range (avatar-to-hit-surface distance), visibility and pawn-eye obstruction checks between preview and authoritative input.
 - GA_Interact owns the scan task, input task, ability grant task and Indicators. Grants are deduplicated by ability class and scoped to the pawn ability lifetime; the client submits its selected actor through GAS TargetData; the server independently re-traces and requires that same actor.
 - GA_Interaction_Collect is server-only. PickupableStatics validates all Templates, claims the world actor on the game thread, adds to the instigating controller's existing inventory, rolls back an unsuccessful batch, and destroys the replicated actor only after success. No client-side hiding.
 - LyraInteractableComponent is an optional reusable component target; it can resolve a pre-existing ability on its owner's ASC and customize gameplay event magnitude/object. Lyra abilities require a Lyra ASC; incompatible combinations fail safely.

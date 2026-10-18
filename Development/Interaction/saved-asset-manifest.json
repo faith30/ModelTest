@@ -1,0 +1,125 @@
+{
+  "saved_binary_assets": [
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/Game/HeroData_Explorer.uasset",
+      "bytes": 2483,
+      "sha256": "566b9b3492c901d48e3733da3b694c897fa5ff2947c3aa9c74838c28cf1aa854"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/Input/Abilities/AbilitySet_InventoryTest.uasset",
+      "bytes": 3248,
+      "sha256": "aeb5445aa9a6c81bdac88b9d05f7ffe4caf1d8cf0a2e66f37e745fe6e4d92e31"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/Input/Abilities/GA_Interact.uasset",
+      "bytes": 14374,
+      "sha256": "b18216c647f41c90e3bf9da4e2e3b00637e4fa1b8a1980a4edbbd7bc9b8a567f"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/Input/Abilities/GA_ToggleInventory.uasset",
+      "bytes": 6586,
+      "sha256": "9c8840a9c5dcf42d9254097daf04ce4b9508b7e131e349a38272301b33dd00da"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/Input/Actions/IA_Interact.uasset",
+      "bytes": 1432,
+      "sha256": "e9c0def7290ac8adc6adf5ac1aaec05521dd2b8d382b32981e424dd482a4999a"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/Input/Actions/IA_ToggleInventory.uasset",
+      "bytes": 1460,
+      "sha256": "5183b2edf32bd4b5d4c4b16e22c081f47e6bcea08fe0a41e0bceb9f9d19beff5"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/Input/Actions/InputData_InventoryTest.uasset",
+      "bytes": 6679,
+      "sha256": "86194076dcaaf194dc684e5f13f0fb199b9c95c9676b04fdcdee05d0b80e9df8"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/Input/Mappings/IMC_InventoryTest.uasset",
+      "bytes": 5907,
+      "sha256": "8b4d7f2236c12348a1fb0509379652a6ad5ee30aeb58d06fc0e945bcdd147ffe"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/Interact/GA_Interaction_Collect.uasset",
+      "bytes": 10435,
+      "sha256": "5a4b117576842569f12a5de4f422f905799cb428fa74508736128edadbafdf14"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/Items/B_InteractablePine.uasset",
+      "bytes": 17350,
+      "sha256": "bc5d5452798d44157c11df109735020a591716af9b759eff6cb2e89ab8c490e4"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/Items/B_InteractableRock.uasset",
+      "bytes": 22236,
+      "sha256": "ed270a111fd7fc0a0607df93e3e9c65d9f2e84103a3e8c5e4ef38987f79fb6ef"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/Items/Icons/T_Icon_Pine.uasset",
+      "bytes": 11540,
+      "sha256": "3b69beeb16e915d5ed8f86dacde70c77dae4f1006774950c3b9b04ed7964b61d"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/Items/Icons/T_Icon_Rock.uasset",
+      "bytes": 11379,
+      "sha256": "2e3ff23b3f33bcd2c7d29c10c7f242cc66bec0d80f9f6cd21cb8065f3ac717e6"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/Items/TestID_Rock.uasset",
+      "bytes": 5129,
+      "sha256": "0cf65f5486c27ad77f6ec163e69f25673d85a502d2c96be9258ec61bccae73be"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/Items/TestID_Tree.uasset",
+      "bytes": 5129,
+      "sha256": "49e8e3f84a4bdbad64106b0eb12bdf8ad86575fcc11620cc11b412bd9114b010"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/Maps/L_InventoryTestMap.umap",
+      "bytes": 102433,
+      "sha256": "62f9a01120ac0d8e12ee75265eab058a1ab74110b17dda0bdda862320f125452"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/System/Experiences/B_TestInventoryExperience.uasset",
+      "bytes": 10280,
+      "sha256": "396a7a731e5e8aae1265983b6cc705e47c215dab198e191b78f2b059a066fdfe"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/System/Experiences/LAS_InventoryTest.uasset",
+      "bytes": 4493,
+      "sha256": "61e69411bda9bf8428e459df096adff9cfb7f27288c247e417249748f2f0b9f3"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/UserInterface/W_InteractionPrompt.uasset",
+      "bytes": 15613,
+      "sha256": "dc69bad060b3509a42ae962bd26f90817f92c31b528558b0d221e0f763662431"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/UserInterface/W_InventoryGrid.uasset",
+      "bytes": 14398,
+      "sha256": "844556710793e3bf96a74620b8fb20bbadc533217424a8553ac27aae8546570e"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/UserInterface/W_InventoryScreen.uasset",
+      "bytes": 20307,
+      "sha256": "cd1a9d8f93181970a43b2bca3fd8c6b854aba86fcdc52f19b87d0d4a49ef61ce"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/UserInterface/W_InventoryTile.uasset",
+      "bytes": 26310,
+      "sha256": "c779b00b0960152ec85634abe922c2aab1218c29e8bf01fa370d4be635a77979"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/UserInterface/W_ItemAcquiredList.uasset",
+      "bytes": 18104,
+      "sha256": "405f9d8f7b74abbc21ab08ed4ce4388f8aa72d8016b7d3be1fad94ceea1c9184"
+    },
+    {
+      "path": "Plugins/GameFeatures/ShooterExplorer/Content/UserInterface/W_ItemAcquiredToastRow.uasset",
+      "bytes": 34603,
+      "sha256": "867f08ad6c25f9a1d318ae33c9d60d234274104ebdd56b0d11c1df580a10d369"
+    }
+  ],
+  "count": 24
+}

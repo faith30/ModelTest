@@ -19,4 +19,6 @@
 
 开发中发现并修正的问题：AbilitySet 与输入配置重复接入；GAS AbilityListLock 延迟授予导致重复 collect spec；客户端 CanActivate 对服务器专用能力返回 false 导致提示缺失；FKey 自定义序列化；服务器竞争请求可能切换到后方物品，现通过 GAS TargetData 携带原目标并要求重新射线结果一致。早期失败命令及日志仍在 Saved/Interaction*.log，包括 NoShaderCompile 普通编辑器启动时引擎 ShaderCompilerStats 空指针，以及修正后的测试夹具/脚本 API 错误。
 
-生命周期扩展首次执行完成 Pawn 销毁/RestartPlayer，更换后每位玩家仅一个 active GA_Interact，提示为零，既有测试物品保留。共享默认装备会重新发放 Rifle，退出时共享 GA_SpawnEffect 出现 still-active ensure，故不宣称完整死亡/退出生命周期通过。首次范围夹具将碰撞放大到 3 倍，850 单位仍可能命中 500 单位球内的表面，未构成范围外前提；该次外部销毁断言也因此无效。原始记录保留 pie-lifecycle-first-attempt.json / Evidence/LifecycleFirstAttempt.log，修正为 2000 单位后另行复测。未列为通过的测试不得由静态检查推定通过。未执行打包、跨进程网络、高延迟/丢包、多人目标自带 ASC、真实角色死亡动画流程及完整关卡反复进入回归。
+生命周期扩展首次执行完成 Pawn 销毁/RestartPlayer，更换后每位玩家仅一个 active GA_Interact，提示为零，既有测试物品保留。共享默认装备会重新发放 Rifle，退出时共享 GA_SpawnEffect 出现 still-active ensure，故不宣称完整死亡/退出生命周期通过。首次范围夹具将碰撞放大到 3 倍，850 单位仍可能命中 500 单位球内的表面，未构成范围外前提；该次外部销毁断言也因此无效。原始记录保留 pie-lifecycle-first-attempt.json / Evidence/LifecycleFirstAttempt.log，修正为 2000 单位后复测通过：范围外连续 F 不新增物品；靠近后两客户端均有提示，服务器外部销毁目标后提示清零，再按 F 不发物品；Pawn 更换后唯一交互能力恢复且测试物品不重复。详见 pie-lifecycle.json、lifecycle-checks.json、Evidence/Lifecycle.log。该扩展检查的九项快照断言全部通过，但退出共享 SpawnEffect ensure 仍存在。未列为通过的测试不得由静态检查推定通过。未执行打包、跨进程网络、高延迟/丢包、多人目标自带 ASC、真实角色死亡动画流程及完整关卡反复进入回归。
+
+复现命令（从工程根运行）：`./Development/Interaction/run.ps1 Build`、`Readback`、`Automation`、`Singleplayer`、`Multiplayer`、`Lifecycle`；最后 `python Development/Interaction/check_pie.py` 核对运行快照。只有 `Assets` 模式会重新生成并保存资源，其余验证模式不写地图资源。
