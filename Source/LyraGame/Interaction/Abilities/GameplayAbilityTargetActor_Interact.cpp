@@ -5,6 +5,8 @@
 #include "DrawDebugHelpers.h"
 #include "CollisionQueryParams.h"
 #include "GameFramework/LightWeightInstanceSubsystem.h"
+#include "GameFramework/Pawn.h"
+#include "Interaction/InteractionStatics.h"
 
 #include UE_INLINE_GENERATED_CPP_BY_NAME(GameplayAbilityTargetActor_Interact)
 
@@ -15,6 +17,6 @@ AGameplayAbilityTargetActor_Interact::AGameplayAbilityTargetActor_Interact(const
 
 FHitResult AGameplayAbilityTargetActor_Interact::PerformTrace(AActor* InSourceActor)
 {
-	// BENCHMARK(interaction): implement the behavior required by Benchmarks/interaction/TASK.md.
-	return FHitResult();
+	APawn* Pawn = Cast<APawn>(InSourceActor);
+	return UInteractionStatics::TraceInteraction(InSourceActor, Pawn ? Pawn->GetController() : nullptr, MaxRange);
 }

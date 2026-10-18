@@ -10,6 +10,8 @@
 class UIndicatorDescriptor;
 class UObject;
 class UUserWidget;
+class UAbilityTask_WaitForInteractableTargets_SingleLineTrace;
+class UAbilityTask_WaitInputPress;
 struct FFrame;
 struct FGameplayAbilityActorInfo;
 struct FGameplayEventData;
@@ -35,6 +37,16 @@ public:
 
 	UFUNCTION(BlueprintCallable)
 	void TriggerInteraction();
+	virtual void EndAbility(const FGameplayAbilitySpecHandle Handle, const FGameplayAbilityActorInfo* ActorInfo, const FGameplayAbilityActivationInfo ActivationInfo, bool bReplicateEndAbility, bool bWasCancelled) override;
+	UFUNCTION()
+	void OnInteractionPressed(float TimeWaited);
+	void WaitForInput();
+	UPROPERTY()
+	TObjectPtr<UAbilityTask_WaitForInteractableTargets_SingleLineTrace> ScanTask;
+	UPROPERTY()
+	TObjectPtr<UAbilityTask_WaitInputPress> InputTask;
+	void OnTargetData(const FGameplayAbilityTargetDataHandle& Data, FGameplayTag ApplicationTag);
+	TWeakObjectPtr<AActor> RequestedTarget;
 
 protected:
 	UPROPERTY(BlueprintReadWrite)

@@ -10,15 +10,15 @@ struct FInteractionQuery;
 
 ALyraWorldCollectable::ALyraWorldCollectable()
 {
+	bReplicates = true;
 }
 
 void ALyraWorldCollectable::GatherInteractionOptions(const FInteractionQuery& InteractQuery, FInteractionOptionBuilder& InteractionBuilder)
 {
-	// BENCHMARK(interaction): implement the behavior required by Benchmarks/interaction/TASK.md.
+	if (!IsActorBeingDestroyed() && !Tags.Contains(TEXT("Interaction.Claimed"))) InteractionBuilder.AddInteractionOption(Option);
 }
 
 FInventoryPickup ALyraWorldCollectable::GetPickupInventory() const
 {
-	// BENCHMARK(interaction): implement the behavior required by Benchmarks/interaction/TASK.md.
-	return FInventoryPickup();
+	return StaticInventory;
 }

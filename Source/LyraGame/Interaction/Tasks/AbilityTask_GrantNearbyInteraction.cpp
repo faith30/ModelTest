@@ -6,6 +6,7 @@
 #include "Engine/OverlapResult.h"
 #include "Engine/World.h"
 #include "GameFramework/Controller.h"
+#include "GameFramework/Pawn.h"
 #include "Interaction/IInteractableTarget.h"
 #include "Interaction/InteractionOption.h"
 #include "Interaction/InteractionQuery.h"
@@ -33,7 +34,8 @@ void UAbilityTask_GrantNearbyInteraction::Activate()
 	SetWaitingOnAvatar();
 
 	UWorld* World = GetWorld();
-	World->GetTimerManager().SetTimer(QueryTimerHandle, this, &ThisClass::QueryInteractables, InteractionScanRate, true);
+	World->GetTimerManager().SetTimer(QueryTimerHandle, this, &ThisClass::QueryInteractables, FMath::Max(0.02f, InteractionScanRate), true);
+	QueryInteractables();
 }
 
 void UAbilityTask_GrantNearbyInteraction::OnDestroy(bool AbilityEnded)
@@ -43,11 +45,39 @@ void UAbilityTask_GrantNearbyInteraction::OnDestroy(bool AbilityEnded)
 		World->GetTimerManager().ClearTimer(QueryTimerHandle);
 	}
 
+	if (UAbilitySystemComponent* ASC = AbilitySystemComponent.Get())
+		for (const auto& Entry : InteractionAbilityCache) ASC->SetRemoveAbilityOnEnd(Entry.Value);
+	InteractionAbilityCache.Reset();
 	Super::OnDestroy(AbilityEnded);
 }
 
 void UAbilityTask_GrantNearbyInteraction::QueryInteractables()
 {
-	// BENCHMARK(interaction): implement the behavior required by Benchmarks/interaction/TASK.md.
+	AActor* Avatar = GetAvatarActor();
+	UAbilitySystemComponent* ASC = AbilitySystemComponent.Get();
+	if (!IsValid(Avatar) || !Avatar->HasAuthority() || !ASC) return;
+	TArray<FOverlapResult> Overlaps;
+	FCollisionQueryParams Params(SCENE_QUERY_STAT(GrantInteraction), false, Avatar);
+	GetWorld()->OverlapMultiByObjectType(Overlaps, Avatar->GetActorLocation(), FQuat::Identity,
+		FCollisionObjectQueryParams(FCollisionObjectQueryParams::AllObjects), FCollisionShape::MakeSphere(InteractionScanRange), Params);
+	TArray<TScriptInterface<IInteractableTarget>> Targets;
+	UInteractionStatics::AppendInteractableTargetsFromOverlapResults(Overlaps, Targets);
+	FInteractionQuery Query;
+	Query.RequestingAvatar = Avatar;
+	Query.RequestingController = Cast<APawn>(Avatar) ? Cast<APawn>(Avatar)->GetController() : nullptr;
+	for (const auto& Target : Targets)
+	{
+		TArray<FInteractionOption> Options;
+		FInteractionOptionBuilder Builder(Target, Options);
+		Target->GatherInteractionOptions(Query, Builder);
+		for (const auto& Option : Options)
+		{
+			UClass* Class = Option.InteractionAbilityToGrant;
+			// GiveAbility may be deferred while GAS holds its ability-list lock (including
+			// our initial activation). Check our pending grants as well as installed specs.
+			if (!Class || InteractionAbilityCache.Contains(FObjectKey(Class)) || ASC->FindAbilitySpecFromClass(Class)) continue;
+			InteractionAbilityCache.Add(FObjectKey(Class), ASC->GiveAbility(FGameplayAbilitySpec(Class, 1)));
+		}
+	}
 }
 

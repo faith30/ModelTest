@@ -9,6 +9,7 @@
 template <typename InterfaceType> class TScriptInterface;
 
 class AActor;
+class AController;
 class IInteractableTarget;
 class UObject;
 struct FFrame;
@@ -33,4 +34,7 @@ public:
 
 	static void AppendInteractableTargetsFromOverlapResults(const TArray<FOverlapResult>& OverlapResults, TArray<TScriptInterface<IInteractableTarget>>& OutInteractableTargets);
 	static void AppendInteractableTargetsFromHitResult(const FHitResult& HitResult, TArray<TScriptInterface<IInteractableTarget>>& OutInteractableTargets);
+
+	// Shared by the preview and the authoritative input handler. Never trusts a cached target.
+	static FHitResult TraceInteraction(AActor* Avatar, AController* Controller, float Range);
 };

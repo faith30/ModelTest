@@ -1,0 +1,443 @@
+{
+  "kind": "Standalone PIE, NullRHI; no visual/audio verification",
+  "events": [
+    {
+      "step": "ready",
+      "state": [
+        {
+          "world": "L_InventoryTestMap",
+          "netMode": 0,
+          "players": [
+            {
+              "controller": "LyraPlayerController_0",
+              "local": true,
+              "pawn": "B_Hero_Explorer_C_0",
+              "position": "X=-900.000 Y=-2100.000 Z=142.150",
+              "items": [
+                "ID_Rifle_C"
+              ],
+              "abilities": [
+                "Default__GA_ToggleMap_C:active=0",
+                "Default__GA_ToggleMarkerInWorld_C:active=0",
+                "Default__GA_Interact_C:active=1",
+                "Default__GA_ToggleInventory_C:active=0",
+                "Default__GA_Hero_Jump_C:active=0",
+                "Default__GA_Hero_Death_C:active=0",
+                "Default__GA_Hero_Dash_C:active=0",
+                "Default__GA_Emote_C:active=0",
+                "Default__GA_QuickbarSlots_C:active=1",
+                "Default__GA_ADS_C:active=0",
+                "Default__GA_Grenade_C:active=0",
+                "Default__GA_DropWeapon_C:active=0",
+                "Default__GA_Melee_C:active=0",
+                "Default__GA_SpawnEffect_C:active=1",
+                "Default__LyraGameplayAbility_Reset:active=0",
+                "Default__GA_Interaction_Collect_C:active=0",
+                "Default__GA_Weapon_Fire_Rifle_Auto_C:active=0",
+                "Default__GA_Weapon_Reload_Rifle_C:active=0",
+                "Default__GA_Weapon_AutoReload_C:active=1"
+              ],
+              "indicators": 1,
+              "trace": "B_InteractableRock_C_7"
+            }
+          ],
+          "widgets": [
+            "W_ItemAcquiredList_C_0 owner=LyraPlayerController_0 visible=1"
+          ]
+        }
+      ]
+    },
+    {
+      "step": "aimed_at_shared_pickup",
+      "state": [
+        {
+          "world": "L_InventoryTestMap",
+          "netMode": 0,
+          "players": [
+            {
+              "controller": "LyraPlayerController_0",
+              "local": true,
+              "pawn": "B_Hero_Explorer_C_0",
+              "position": "X=-870.000 Y=-2320.000 Z=142.150",
+              "items": [
+                "ID_Rifle_C"
+              ],
+              "abilities": [
+                "Default__GA_ToggleMap_C:active=0",
+                "Default__GA_ToggleMarkerInWorld_C:active=0",
+                "Default__GA_Interact_C:active=1",
+                "Default__GA_ToggleInventory_C:active=0",
+                "Default__GA_Hero_Jump_C:active=0",
+                "Default__GA_Hero_Death_C:active=0",
+                "Default__GA_Hero_Dash_C:active=0",
+                "Default__GA_Emote_C:active=0",
+                "Default__GA_QuickbarSlots_C:active=1",
+                "Default__GA_ADS_C:active=0",
+                "Default__GA_Grenade_C:active=0",
+                "Default__GA_DropWeapon_C:active=0",
+                "Default__GA_Melee_C:active=0",
+                "Default__GA_SpawnEffect_C:active=0",
+                "Default__LyraGameplayAbility_Reset:active=0",
+                "Default__GA_Interaction_Collect_C:active=0",
+                "Default__GA_Weapon_Fire_Rifle_Auto_C:active=0",
+                "Default__GA_Weapon_Reload_Rifle_C:active=0",
+                "Default__GA_Weapon_AutoReload_C:active=1"
+              ],
+              "indicators": 1,
+              "trace": "B_InteractableRock_C_6"
+            }
+          ],
+          "widgets": [
+            "W_ItemAcquiredList_C_0 owner=LyraPlayerController_0 visible=1"
+          ]
+        }
+      ]
+    },
+    {
+      "step": "after_competing_pickup",
+      "state": [
+        {
+          "world": "L_InventoryTestMap",
+          "netMode": 0,
+          "players": [
+            {
+              "controller": "LyraPlayerController_0",
+              "local": true,
+              "pawn": "B_Hero_Explorer_C_0",
+              "position": "X=-870.000 Y=-2320.000 Z=142.150",
+              "items": [
+                "ID_Rifle_C",
+                "TestID_Rock_C"
+              ],
+              "abilities": [
+                "Default__GA_ToggleMap_C:active=0",
+                "Default__GA_ToggleMarkerInWorld_C:active=0",
+                "Default__GA_Interact_C:active=1",
+                "Default__GA_ToggleInventory_C:active=0",
+                "Default__GA_Hero_Jump_C:active=0",
+                "Default__GA_Hero_Death_C:active=0",
+                "Default__GA_Hero_Dash_C:active=0",
+                "Default__GA_Emote_C:active=0",
+                "Default__GA_QuickbarSlots_C:active=1",
+                "Default__GA_ADS_C:active=0",
+                "Default__GA_Grenade_C:active=0",
+                "Default__GA_DropWeapon_C:active=0",
+                "Default__GA_Melee_C:active=0",
+                "Default__GA_SpawnEffect_C:active=0",
+                "Default__LyraGameplayAbility_Reset:active=0",
+                "Default__GA_Interaction_Collect_C:active=0",
+                "Default__GA_Weapon_Fire_Rifle_Auto_C:active=0",
+                "Default__GA_Weapon_Reload_Rifle_C:active=0",
+                "Default__GA_Weapon_AutoReload_C:active=1"
+              ],
+              "indicators": 0,
+              "trace": "None"
+            }
+          ],
+          "widgets": [
+            "W_ItemAcquiredList_C_0 owner=LyraPlayerController_0 visible=1"
+          ]
+        }
+      ]
+    },
+    {
+      "step": "inventory_open",
+      "state": [
+        {
+          "world": "L_InventoryTestMap",
+          "netMode": 0,
+          "players": [
+            {
+              "controller": "LyraPlayerController_0",
+              "local": true,
+              "pawn": "B_Hero_Explorer_C_0",
+              "position": "X=-870.000 Y=-2320.000 Z=142.150",
+              "items": [
+                "ID_Rifle_C",
+                "TestID_Rock_C"
+              ],
+              "abilities": [
+                "Default__GA_ToggleMap_C:active=0",
+                "Default__GA_ToggleMarkerInWorld_C:active=0",
+                "Default__GA_Interact_C:active=1",
+                "Default__GA_ToggleInventory_C:active=1",
+                "Default__GA_Hero_Jump_C:active=0",
+                "Default__GA_Hero_Death_C:active=0",
+                "Default__GA_Hero_Dash_C:active=0",
+                "Default__GA_Emote_C:active=0",
+                "Default__GA_QuickbarSlots_C:active=1",
+                "Default__GA_ADS_C:active=0",
+                "Default__GA_Grenade_C:active=0",
+                "Default__GA_DropWeapon_C:active=0",
+                "Default__GA_Melee_C:active=0",
+                "Default__GA_SpawnEffect_C:active=0",
+                "Default__LyraGameplayAbility_Reset:active=0",
+                "Default__GA_Interaction_Collect_C:active=0",
+                "Default__GA_Weapon_Fire_Rifle_Auto_C:active=0",
+                "Default__GA_Weapon_Reload_Rifle_C:active=0",
+                "Default__GA_Weapon_AutoReload_C:active=1"
+              ],
+              "indicators": 0,
+              "trace": "None"
+            }
+          ],
+          "widgets": [
+            "InventoryGrid owner=LyraPlayerController_0 visible=1",
+            "W_ItemAcquiredList_C_0 owner=LyraPlayerController_0 visible=1",
+            "W_InventoryScreen_C_0 owner=LyraPlayerController_0 visible=1"
+          ]
+        }
+      ]
+    },
+    {
+      "step": "aimed_second_with_inventory_open",
+      "state": [
+        {
+          "world": "L_InventoryTestMap",
+          "netMode": 0,
+          "players": [
+            {
+              "controller": "LyraPlayerController_0",
+              "local": true,
+              "pawn": "B_Hero_Explorer_C_0",
+              "position": "X=-870.000 Y=-2160.000 Z=142.150",
+              "items": [
+                "ID_Rifle_C",
+                "TestID_Rock_C"
+              ],
+              "abilities": [
+                "Default__GA_ToggleMap_C:active=0",
+                "Default__GA_ToggleMarkerInWorld_C:active=0",
+                "Default__GA_Interact_C:active=1",
+                "Default__GA_ToggleInventory_C:active=1",
+                "Default__GA_Hero_Jump_C:active=0",
+                "Default__GA_Hero_Death_C:active=0",
+                "Default__GA_Hero_Dash_C:active=0",
+                "Default__GA_Emote_C:active=0",
+                "Default__GA_QuickbarSlots_C:active=1",
+                "Default__GA_ADS_C:active=0",
+                "Default__GA_Grenade_C:active=0",
+                "Default__GA_DropWeapon_C:active=0",
+                "Default__GA_Melee_C:active=0",
+                "Default__GA_SpawnEffect_C:active=0",
+                "Default__LyraGameplayAbility_Reset:active=0",
+                "Default__GA_Interaction_Collect_C:active=0",
+                "Default__GA_Weapon_Fire_Rifle_Auto_C:active=0",
+                "Default__GA_Weapon_Reload_Rifle_C:active=0",
+                "Default__GA_Weapon_AutoReload_C:active=1"
+              ],
+              "indicators": 1,
+              "trace": "B_InteractablePine_C_0"
+            }
+          ],
+          "widgets": [
+            "InventoryGrid owner=LyraPlayerController_0 visible=1",
+            "W_ItemAcquiredList_C_0 owner=LyraPlayerController_0 visible=1",
+            "W_InventoryScreen_C_0 owner=LyraPlayerController_0 visible=1"
+          ]
+        }
+      ]
+    },
+    {
+      "step": "second_pickup_screen_open",
+      "state": [
+        {
+          "world": "L_InventoryTestMap",
+          "netMode": 0,
+          "players": [
+            {
+              "controller": "LyraPlayerController_0",
+              "local": true,
+              "pawn": "B_Hero_Explorer_C_0",
+              "position": "X=-870.000 Y=-2160.000 Z=142.150",
+              "items": [
+                "ID_Rifle_C",
+                "TestID_Rock_C",
+                "TestID_Tree_C"
+              ],
+              "abilities": [
+                "Default__GA_ToggleMap_C:active=0",
+                "Default__GA_ToggleMarkerInWorld_C:active=0",
+                "Default__GA_Interact_C:active=1",
+                "Default__GA_ToggleInventory_C:active=1",
+                "Default__GA_Hero_Jump_C:active=0",
+                "Default__GA_Hero_Death_C:active=0",
+                "Default__GA_Hero_Dash_C:active=0",
+                "Default__GA_Emote_C:active=0",
+                "Default__GA_QuickbarSlots_C:active=1",
+                "Default__GA_ADS_C:active=0",
+                "Default__GA_Grenade_C:active=0",
+                "Default__GA_DropWeapon_C:active=0",
+                "Default__GA_Melee_C:active=0",
+                "Default__GA_SpawnEffect_C:active=0",
+                "Default__LyraGameplayAbility_Reset:active=0",
+                "Default__GA_Interaction_Collect_C:active=0",
+                "Default__GA_Weapon_Fire_Rifle_Auto_C:active=0",
+                "Default__GA_Weapon_Reload_Rifle_C:active=0",
+                "Default__GA_Weapon_AutoReload_C:active=1"
+              ],
+              "indicators": 0,
+              "trace": "None"
+            }
+          ],
+          "widgets": [
+            "InventoryGrid owner=LyraPlayerController_0 visible=1",
+            "W_ItemAcquiredList_C_0 owner=LyraPlayerController_0 visible=1",
+            "W_InventoryScreen_C_0 owner=LyraPlayerController_0 visible=1"
+          ]
+        }
+      ]
+    },
+    {
+      "step": "inventory_closed",
+      "state": [
+        {
+          "world": "L_InventoryTestMap",
+          "netMode": 0,
+          "players": [
+            {
+              "controller": "LyraPlayerController_0",
+              "local": true,
+              "pawn": "B_Hero_Explorer_C_0",
+              "position": "X=-870.000 Y=-2160.000 Z=142.150",
+              "items": [
+                "ID_Rifle_C",
+                "TestID_Rock_C",
+                "TestID_Tree_C"
+              ],
+              "abilities": [
+                "Default__GA_ToggleMap_C:active=0",
+                "Default__GA_ToggleMarkerInWorld_C:active=0",
+                "Default__GA_Interact_C:active=1",
+                "Default__GA_ToggleInventory_C:active=0",
+                "Default__GA_Hero_Jump_C:active=0",
+                "Default__GA_Hero_Death_C:active=0",
+                "Default__GA_Hero_Dash_C:active=0",
+                "Default__GA_Emote_C:active=0",
+                "Default__GA_QuickbarSlots_C:active=1",
+                "Default__GA_ADS_C:active=0",
+                "Default__GA_Grenade_C:active=0",
+                "Default__GA_DropWeapon_C:active=0",
+                "Default__GA_Melee_C:active=0",
+                "Default__GA_SpawnEffect_C:active=0",
+                "Default__LyraGameplayAbility_Reset:active=0",
+                "Default__GA_Interaction_Collect_C:active=0",
+                "Default__GA_Weapon_Fire_Rifle_Auto_C:active=0",
+                "Default__GA_Weapon_Reload_Rifle_C:active=0",
+                "Default__GA_Weapon_AutoReload_C:active=1"
+              ],
+              "indicators": 0,
+              "trace": "None"
+            }
+          ],
+          "widgets": [
+            "InventoryGrid owner=LyraPlayerController_0 visible=0",
+            "W_ItemAcquiredList_C_0 owner=LyraPlayerController_0 visible=1",
+            "W_InventoryScreen_C_0 owner=LyraPlayerController_0 visible=0"
+          ]
+        }
+      ]
+    },
+    {
+      "step": "inventory_reopened",
+      "state": [
+        {
+          "world": "L_InventoryTestMap",
+          "netMode": 0,
+          "players": [
+            {
+              "controller": "LyraPlayerController_0",
+              "local": true,
+              "pawn": "B_Hero_Explorer_C_0",
+              "position": "X=-870.000 Y=-2160.000 Z=142.150",
+              "items": [
+                "ID_Rifle_C",
+                "TestID_Rock_C",
+                "TestID_Tree_C"
+              ],
+              "abilities": [
+                "Default__GA_ToggleMap_C:active=0",
+                "Default__GA_ToggleMarkerInWorld_C:active=0",
+                "Default__GA_Interact_C:active=1",
+                "Default__GA_ToggleInventory_C:active=1",
+                "Default__GA_Hero_Jump_C:active=0",
+                "Default__GA_Hero_Death_C:active=0",
+                "Default__GA_Hero_Dash_C:active=0",
+                "Default__GA_Emote_C:active=0",
+                "Default__GA_QuickbarSlots_C:active=1",
+                "Default__GA_ADS_C:active=0",
+                "Default__GA_Grenade_C:active=0",
+                "Default__GA_DropWeapon_C:active=0",
+                "Default__GA_Melee_C:active=0",
+                "Default__GA_SpawnEffect_C:active=0",
+                "Default__LyraGameplayAbility_Reset:active=0",
+                "Default__GA_Interaction_Collect_C:active=0",
+                "Default__GA_Weapon_Fire_Rifle_Auto_C:active=0",
+                "Default__GA_Weapon_Reload_Rifle_C:active=0",
+                "Default__GA_Weapon_AutoReload_C:active=1"
+              ],
+              "indicators": 0,
+              "trace": "None"
+            }
+          ],
+          "widgets": [
+            "InventoryGrid owner=LyraPlayerController_0 visible=1",
+            "W_ItemAcquiredList_C_0 owner=LyraPlayerController_0 visible=1",
+            "W_InventoryScreen_C_0 owner=LyraPlayerController_0 visible=1"
+          ]
+        }
+      ]
+    },
+    {
+      "step": "finish",
+      "state": [
+        {
+          "world": "L_InventoryTestMap",
+          "netMode": 0,
+          "players": [
+            {
+              "controller": "LyraPlayerController_0",
+              "local": true,
+              "pawn": "B_Hero_Explorer_C_0",
+              "position": "X=-870.000 Y=-2160.000 Z=142.150",
+              "items": [
+                "ID_Rifle_C",
+                "TestID_Rock_C",
+                "TestID_Tree_C"
+              ],
+              "abilities": [
+                "Default__GA_ToggleMap_C:active=0",
+                "Default__GA_ToggleMarkerInWorld_C:active=0",
+                "Default__GA_Interact_C:active=1",
+                "Default__GA_ToggleInventory_C:active=1",
+                "Default__GA_Hero_Jump_C:active=0",
+                "Default__GA_Hero_Death_C:active=0",
+                "Default__GA_Hero_Dash_C:active=0",
+                "Default__GA_Emote_C:active=0",
+                "Default__GA_QuickbarSlots_C:active=1",
+                "Default__GA_ADS_C:active=0",
+                "Default__GA_Grenade_C:active=0",
+                "Default__GA_DropWeapon_C:active=0",
+                "Default__GA_Melee_C:active=0",
+                "Default__GA_SpawnEffect_C:active=0",
+                "Default__LyraGameplayAbility_Reset:active=0",
+                "Default__GA_Interaction_Collect_C:active=0",
+                "Default__GA_Weapon_Fire_Rifle_Auto_C:active=0",
+                "Default__GA_Weapon_Reload_Rifle_C:active=0",
+                "Default__GA_Weapon_AutoReload_C:active=1"
+              ],
+              "indicators": 0,
+              "trace": "None"
+            }
+          ],
+          "widgets": [
+            "InventoryGrid owner=LyraPlayerController_0 visible=1",
+            "W_ItemAcquiredList_C_0 owner=LyraPlayerController_0 visible=1",
+            "W_InventoryScreen_C_0 owner=LyraPlayerController_0 visible=1"
+          ]
+        }
+      ]
+    }
+  ],
+  "completed": true
+}

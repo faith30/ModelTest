@@ -86,4 +86,7 @@ public:
 
 	UFUNCTION(BlueprintCallable, BlueprintAuthorityOnly, meta = (WorldContext = "Ability"))
 	static void AddPickupToInventory(ULyraInventoryManagerComponent* InventoryComponent, TScriptInterface<IPickupable> Pickup);
+	// Server transaction: validates all templates before claiming, rolls back failed adds,
+	// then destroys the replicated world actor only after all items have been added.
+	static bool TryAddPickupToInventory(ULyraInventoryManagerComponent* InventoryComponent, TScriptInterface<IPickupable> Pickup);
 };

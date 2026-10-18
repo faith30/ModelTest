@@ -18,6 +18,7 @@ class UAbilityTask_WaitForInteractableTargets_SingleLineTrace : public UAbilityT
 	GENERATED_UCLASS_BODY()
 
 	virtual void Activate() override;
+	void RefreshTargets() { PerformTrace(); }
 
 	/** Wait until we trace new set of interactables.  This task automatically loops. */
 	UFUNCTION(BlueprintCallable, Category="Ability|Tasks", meta = (HidePin = "OwningAbility", DefaultToSelf = "OwningAbility", BlueprintInternalUseOnly = "TRUE"))

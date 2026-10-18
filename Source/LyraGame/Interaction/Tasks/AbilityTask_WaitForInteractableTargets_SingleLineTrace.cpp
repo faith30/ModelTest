@@ -2,6 +2,7 @@
 
 #include "AbilityTask_WaitForInteractableTargets_SingleLineTrace.h"
 #include "Interaction/InteractionStatics.h"
+#include "Interaction/IInteractableTarget.h"
 #include "DrawDebugHelpers.h"
 #include "Engine/World.h"
 #include "TimerManager.h"
@@ -31,7 +32,8 @@ void UAbilityTask_WaitForInteractableTargets_SingleLineTrace::Activate()
 	SetWaitingOnAvatar();
 
 	UWorld* World = GetWorld();
-	World->GetTimerManager().SetTimer(TimerHandle, this, &ThisClass::PerformTrace, InteractionScanRate, true);
+	World->GetTimerManager().SetTimer(TimerHandle, this, &ThisClass::PerformTrace, FMath::Max(0.02f, InteractionScanRate), true);
+	PerformTrace();
 }
 
 void UAbilityTask_WaitForInteractableTargets_SingleLineTrace::OnDestroy(bool AbilityEnded)
@@ -46,6 +48,9 @@ void UAbilityTask_WaitForInteractableTargets_SingleLineTrace::OnDestroy(bool Abi
 
 void UAbilityTask_WaitForInteractableTargets_SingleLineTrace::PerformTrace()
 {
-	// BENCHMARK(interaction): implement the behavior required by Benchmarks/interaction/TASK.md.
+	TArray<TScriptInterface<IInteractableTarget>> Targets;
+	const FHitResult Hit = UInteractionStatics::TraceInteraction(InteractionQuery.RequestingAvatar.Get(), InteractionQuery.RequestingController.Get(), InteractionScanRange);
+	UInteractionStatics::AppendInteractableTargetsFromHitResult(Hit, Targets);
+	UpdateInteractableOptions(InteractionQuery, Targets);
 }
 

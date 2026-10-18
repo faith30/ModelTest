@@ -1,0 +1,70 @@
+{
+  "checks": [
+    {
+      "check": "driver completed",
+      "passed": true
+    },
+    {
+      "check": "two independent clients connected",
+      "passed": true
+    },
+    {
+      "check": "single server winner",
+      "passed": true
+    },
+    {
+      "check": "owning client replication matches winner",
+      "passed": true
+    },
+    {
+      "check": "server/client item sets agree",
+      "passed": true
+    },
+    {
+      "check": "unique interact spec world0 player0",
+      "passed": true
+    },
+    {
+      "check": "unique collect spec world0 player0",
+      "passed": true
+    },
+    {
+      "check": "unique interact spec world0 player1",
+      "passed": true
+    },
+    {
+      "check": "unique collect spec world0 player1",
+      "passed": true
+    },
+    {
+      "check": "unique interact spec world1 player0",
+      "passed": true
+    },
+    {
+      "check": "unique collect spec world1 player0",
+      "passed": true
+    },
+    {
+      "check": "unique interact spec world2 player0",
+      "passed": true
+    },
+    {
+      "check": "unique collect spec world2 player0",
+      "passed": true
+    },
+    {
+      "check": "second configured definition acquired",
+      "passed": true
+    },
+    {
+      "check": "second replication matches owners",
+      "passed": true
+    },
+    {
+      "check": "reopen does not add items",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "note": "Input injected at PlayerController, through saved Enhanced Input mappings. NullRHI does not validate rendering or audio."
+}

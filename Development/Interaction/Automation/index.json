@@ -1,0 +1,44 @@
+﻿{
+	"devices": [
+		{
+			"deviceName": "HUAQIJIANG-PC0",
+			"instance": "52EE6D9B460A0D0CCB13BA864823DEB0",
+			"instanceName": "HUAQIJIANG-PC0-25120",
+			"platform": "WindowsEditor",
+			"oSVersion": "Windows 11 (23H2) [10.0.22631.6199] ",
+			"model": "Default",
+			"gPU": "Microsoft Remote Display Adapter",
+			"cPUModel": "AMD Ryzen Threadripper PRO 5955WX 16-Cores     ",
+			"rAMInGB": 128,
+			"renderMode": "SM6",
+			"rHI": "",
+			"appInstanceLog": ""
+		}
+	],
+	"reportCreatedOn": "2026.10.18-02.51.24",
+	"succeeded": 1,
+	"succeededWithWarnings": 0,
+	"failed": 0,
+	"notRun": 0,
+	"inProcess": 0,
+	"totalDuration": 0.038197197020053864,
+	"comparisonExported": false,
+	"comparisonExportDirectory": "",
+	"tests": [
+		{
+			"testDisplayName": "AuthorityAndTargets",
+			"fullTestPath": "Lyra.Explorer.Interaction.AuthorityAndTargets",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"52EE6D9B460A0D0CCB13BA864823DEB0"
+			],
+			"duration": 0.038197197020053864,
+			"dateTime": "2026.10.18-02.51.24",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		}
+	]
+}
