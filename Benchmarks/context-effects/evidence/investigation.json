@@ -1,0 +1,1910 @@
+{
+  "/Game/Effects/Blueprints/B_FootStep": {
+    "class": "<class 'Actor'>",
+    "props": "<Object '/Game/Effects/Blueprints/B_FootStep.Default__B_FootStep_C' (0x000001FE7D18E000) Class 'B_FootStep_C'>",
+    "dir": [
+      "acquire_editor_element_handle",
+      "actor_guid",
+      "actor_has_tag",
+      "actor_instance_guid",
+      "add_actor_local_offset",
+      "add_actor_local_rotation",
+      "add_actor_local_transform",
+      "add_actor_world_offset",
+      "add_actor_world_rotation",
+      "add_actor_world_transform",
+      "add_actor_world_transform_keep_scale",
+      "add_tick_prerequisite_actor",
+      "add_tick_prerequisite_component",
+      "always_relevant",
+      "attach_to_actor",
+      "attach_to_component",
+      "auto_destroy_when_finished",
+      "call_method",
+      "can_be_damaged",
+      "can_trigger_resimulation",
+      "cast",
+      "content_bundle_guid",
+      "create_input_component",
+      "create_pcg_data_from_actor",
+      "custom_time_dilation",
+      "data_layers",
+      "destroy_actor",
+      "detach_from_actor",
+      "disable_input",
+      "enable_auto_lod_generation",
+      "enable_input",
+      "find_camera_component_when_view_target",
+      "find_component_by_tag",
+      "flush_net_dormancy",
+      "force_net_update",
+      "generate_overlap_events_during_level_streaming",
+      "get_actor_bounds",
+      "get_actor_bounds_pcg",
+      "get_actor_enable_collision",
+      "get_actor_eyes_view_point",
+      "get_actor_forward_vector",
+      "get_actor_label",
+      "get_actor_local_bounds_pcg",
+      "get_actor_location",
+      "get_actor_relative_scale3d",
+      "get_actor_right_vector",
+      "get_actor_rotation",
+      "get_actor_scale3d",
+      "get_actor_tick_interval",
+      "get_actor_time_dilation",
+      "get_actor_transform",
+      "get_actor_up_vector",
+      "get_all_child_actors",
+      "get_attach_parent_actor",
+      "get_attach_parent_socket_name",
+      "get_attached_actors",
+      "get_class",
+      "get_component_by_class",
+      "get_components_by_class",
+      "get_components_by_interface",
+      "get_components_by_tag",
+      "get_default_actor_label",
+      "get_default_object",
+      "get_distance_to",
+      "get_dot_product_to",
+      "get_editor_property",
+      "get_fname",
+      "get_folder_path",
+      "get_full_name",
+      "get_game_time_since_creation",
+      "get_horizontal_distance_to",
+      "get_horizontal_dot_product_to",
+      "get_instigator",
+      "get_instigator_controller",
+      "get_level",
+      "get_level_transform",
+      "get_life_span",
+      "get_local_role",
+      "get_name",
+      "get_outer",
+      "get_outermost",
+      "get_overlapping_actors",
+      "get_overlapping_components",
+      "get_owner",
+      "get_package",
+      "get_parent_actor",
+      "get_parent_component",
+      "get_path_name",
+      "get_physics_replication_mode",
+      "get_ray_tracing_group_id",
+      "get_remote_role",
+      "get_resimulation_threshold",
+      "get_squared_distance_to",
+      "get_squared_horizontal_distance_to",
+      "get_tickable_when_paused",
+      "get_touching_actors",
+      "get_touching_components",
+      "get_typed_outer",
+      "get_velocity",
+      "get_vertical_distance_to",
+      "get_world",
+      "has_authority",
+      "has_tag",
+      "hidden",
+      "initial_life_span",
+      "instigator",
+      "is_actor_being_destroyed",
+      "is_actor_tick_enabled",
+      "is_child_actor",
+      "is_editable",
+      "is_editor_property_overridden",
+      "is_hidden_ed",
+      "is_hidden_ed_at_startup",
+      "is_overlapping_actor",
+      "is_package_external",
+      "is_selectable",
+      "is_spatially_loaded",
+      "is_temporarily_hidden_in_editor",
+      "life_span",
+      "make_noise",
+      "min_net_update_frequency",
+      "modify",
+      "net_cull_distance_squared",
+      "net_dormancy",
+      "net_priority",
+      "net_update_frequency",
+      "net_use_owner_relevancy",
+      "on_actor_begin_overlap",
+      "on_actor_end_overlap",
+      "on_actor_hit",
+      "on_actor_touch",
+      "on_actor_un_touch",
+      "on_become_view_target",
+      "on_begin_cursor_over",
+      "on_clicked",
+      "on_destroyed",
+      "on_end_cursor_over",
+      "on_end_play",
+      "on_end_view_target",
+      "on_input_touch_begin",
+      "on_input_touch_end",
+      "on_input_touch_enter",
+      "on_input_touch_leave",
+      "on_released",
+      "on_reset",
+      "on_take_any_damage",
+      "on_take_point_damage",
+      "on_take_radial_damage",
+      "only_relevant_to_owner",
+      "pivot_offset",
+      "prestream_textures",
+      "receive_actor_begin_cursor_over",
+      "receive_actor_begin_overlap",
+      "receive_actor_end_cursor_over",
+      "receive_actor_end_overlap",
+      "receive_actor_on_clicked",
+      "receive_actor_on_input_touch_begin",
+      "receive_actor_on_input_touch_end",
+      "receive_actor_on_input_touch_enter",
+      "receive_actor_on_input_touch_leave",
+      "receive_actor_on_released",
+      "receive_actor_touch",
+      "receive_actor_untouch",
+      "receive_any_damage",
+      "receive_async_physics_tick",
+      "receive_begin_play",
+      "receive_destroyed",
+      "receive_end_play",
+      "receive_hit",
+      "receive_point_damage",
+      "receive_radial_damage",
+      "receive_tick",
+      "register_as_focal_point_in_physics_replication_lod",
+      "remove_tick_prerequisite_actor",
+      "remove_tick_prerequisite_component",
+      "rename",
+      "replicate_using_registered_sub_object_list",
+      "replicates",
+      "reset_editor_property",
+      "root_component",
+      "runtime_grid",
+      "set_actor_enable_collision",
+      "set_actor_hidden",
+      "set_actor_hidden_in_game",
+      "set_actor_label",
+      "set_actor_location",
+      "set_actor_location_and_rotation",
+      "set_actor_relative_location",
+      "set_actor_relative_rotation",
+      "set_actor_relative_scale3d",
+      "set_actor_relative_transform",
+      "set_actor_rotation",
+      "set_actor_scale3d",
+      "set_actor_tick_enabled",
+      "set_actor_tick_interval",
+      "set_actor_transform",
+      "set_editor_properties",
+      "set_editor_property",
+      "set_folder_path",
+      "set_is_temporarily_hidden_in_editor",
+      "set_life_span",
+      "set_net_dormancy",
+      "set_owner",
+      "set_physics_replication_mode",
+      "set_ray_tracing_group_id",
+      "set_replicate_movement",
+      "set_replicates",
+      "set_tick_enabled",
+      "set_tick_group",
+      "set_tick_prerequisite",
+      "set_tickable_when_paused",
+      "spawn_collision_handling_method",
+      "sprite_scale",
+      "static_class",
+      "tags",
+      "tear_off",
+      "teleport",
+      "unregister_as_focal_point_in_physics_replication_lod",
+      "was_recently_rendered"
+    ],
+    "graphs": {
+      "UserConstructionScript": [
+        {
+          "name": "K2Node_FunctionEntry_0",
+          "pins": [
+            [
+              "then",
+              ""
+            ]
+          ]
+        }
+      ],
+      "EventGraph": []
+    }
+  },
+  "/Game/Characters/Heroes/Mannequin/Animations/AnimModifiers/FootstepEffectTagModifier": {
+    "class": "<class 'AnimationModifier'>",
+    "props": "<Object '/Game/Characters/Heroes/Mannequin/Animations/AnimModifiers/FootstepEffectTagModifier.Default__FootstepEffectTagModifier_C' (0x000001FE7EA18700) Class 'FootstepEffectTagModifier_C'>",
+    "dir": [
+      "acquire_editor_element_handle",
+      "call_method",
+      "cast",
+      "get_class",
+      "get_default_object",
+      "get_editor_property",
+      "get_fname",
+      "get_full_name",
+      "get_name",
+      "get_outer",
+      "get_outermost",
+      "get_package",
+      "get_path_name",
+      "get_typed_outer",
+      "get_world",
+      "is_editor_property_overridden",
+      "is_package_external",
+      "modify",
+      "on_apply",
+      "on_revert",
+      "rename",
+      "reset_editor_property",
+      "set_editor_properties",
+      "set_editor_property",
+      "static_class"
+    ],
+    "graphs": {
+      "RemoveExistingNotifies": [
+        {
+          "name": "K2Node_FunctionEntry_0",
+          "pins": [
+            [
+              "then",
+              ""
+            ],
+            [
+              "AnimSequence",
+              ""
+            ]
+          ]
+        }
+      ],
+      "AddNotifyTrack": [
+        {
+          "name": "K2Node_FunctionEntry_0",
+          "pins": [
+            [
+              "then",
+              ""
+            ],
+            [
+              "AnimSequence",
+              ""
+            ]
+          ]
+        }
+      ],
+      "AddEffectNotifyAndSetParams": [
+        {
+          "name": "K2Node_FunctionEntry_0",
+          "pins": [
+            [
+              "then",
+              ""
+            ],
+            [
+              "AnimSequence",
+              ""
+            ],
+            [
+              "StartTime",
+              ""
+            ],
+            [
+              "SocketName",
+              ""
+            ]
+          ]
+        }
+      ],
+      "EventGraph": []
+    }
+  },
+  "/Game/Characters/Heroes/B_Hero_Default": {
+    "class": "<class 'LyraCharacter'>",
+    "props": "<Object '/Game/Characters/Heroes/B_Hero_Default.Default__B_Hero_Default_C' (0x000001FE7C7E6400) Class 'B_Hero_Default_C'>",
+    "dir": [
+      "acquire_editor_element_handle",
+      "actor_guid",
+      "actor_has_tag",
+      "actor_instance_guid",
+      "add_actor_local_offset",
+      "add_actor_local_rotation",
+      "add_actor_local_transform",
+      "add_actor_world_offset",
+      "add_actor_world_rotation",
+      "add_actor_world_transform",
+      "add_actor_world_transform_keep_scale",
+      "add_controller_pitch_input",
+      "add_controller_roll_input",
+      "add_controller_yaw_input",
+      "add_look_up_input",
+      "add_movement_input",
+      "add_pitch_input",
+      "add_roll_input",
+      "add_tick_prerequisite_actor",
+      "add_tick_prerequisite_component",
+      "add_turn_input",
+      "add_yaw_input",
+      "ai_controller_class",
+      "always_relevant",
+      "attach_to_actor",
+      "attach_to_component",
+      "auto_destroy_when_finished",
+      "base_eye_height",
+      "cache_initial_mesh_offset",
+      "call_method",
+      "camera_component",
+      "can_affect_navigation_generation",
+      "can_be_damaged",
+      "can_crouch",
+      "can_jump",
+      "can_jump_internal",
+      "can_trigger_resimulation",
+      "capsule_component",
+      "cast",
+      "character_movement",
+      "consume_movement_input_vector",
+      "content_bundle_guid",
+      "controller_class",
+      "create_input_component",
+      "create_pcg_data_from_actor",
+      "crouch",
+      "crouched_eye_height",
+      "custom_time_dilation",
+      "data_layers",
+      "destroy_actor",
+      "detach_from_actor",
+      "detach_from_controller_pending_destroy",
+      "disable_input",
+      "enable_auto_lod_generation",
+      "enable_input",
+      "find_camera_component_when_view_target",
+      "find_component_by_tag",
+      "flush_net_dormancy",
+      "force_net_update",
+      "forward_gameplay_cue_to_parent",
+      "generate_overlap_events_during_level_streaming",
+      "get_actor_bounds",
+      "get_actor_bounds_pcg",
+      "get_actor_enable_collision",
+      "get_actor_eyes_view_point",
+      "get_actor_forward_vector",
+      "get_actor_label",
+      "get_actor_local_bounds_pcg",
+      "get_actor_location",
+      "get_actor_relative_scale3d",
+      "get_actor_right_vector",
+      "get_actor_rotation",
+      "get_actor_scale3d",
+      "get_actor_tick_interval",
+      "get_actor_time_dilation",
+      "get_actor_transform",
+      "get_actor_up_vector",
+      "get_all_child_actors",
+      "get_anim_root_motion_translation_scale",
+      "get_attach_parent_actor",
+      "get_attach_parent_socket_name",
+      "get_attached_actors",
+      "get_base_aim_rotation",
+      "get_base_rotation_offset",
+      "get_base_translation_offset",
+      "get_class",
+      "get_component_by_class",
+      "get_components_by_class",
+      "get_components_by_interface",
+      "get_components_by_tag",
+      "get_control_rotation",
+      "get_controller",
+      "get_current_montage",
+      "get_default_actor_label",
+      "get_default_object",
+      "get_distance_to",
+      "get_dot_product_to",
+      "get_editor_property",
+      "get_fname",
+      "get_folder_path",
+      "get_full_name",
+      "get_game_time_since_creation",
+      "get_horizontal_distance_to",
+      "get_horizontal_dot_product_to",
+      "get_instigator",
+      "get_instigator_controller",
+      "get_last_movement_input_vector",
+      "get_level",
+      "get_level_transform",
+      "get_life_span",
+      "get_local_role",
+      "get_local_viewing_player_controller",
+      "get_lyra_ability_system_component",
+      "get_lyra_player_controller",
+      "get_lyra_player_state",
+      "get_movement_base_actor",
+      "get_movement_base_owner",
+      "get_movement_component",
+      "get_name",
+      "get_nav_agent_location",
+      "get_outer",
+      "get_outermost",
+      "get_overlapping_actors",
+      "get_overlapping_components",
+      "get_override_input_component_class",
+      "get_owner",
+      "get_package",
+      "get_parent_actor",
+      "get_parent_component",
+      "get_path_name",
+      "get_pending_movement_input_vector",
+      "get_physics_replication_mode",
+      "get_platform_user_id",
+      "get_ray_tracing_group_id",
+      "get_remote_role",
+      "get_resimulation_threshold",
+      "get_squared_distance_to",
+      "get_squared_horizontal_distance_to",
+      "get_tickable_when_paused",
+      "get_touching_actors",
+      "get_touching_components",
+      "get_typed_outer",
+      "get_velocity",
+      "get_vertical_distance_to",
+      "get_world",
+      "has_all_matching_gameplay_tags",
+      "has_any_matching_gameplay_tags",
+      "has_any_root_motion",
+      "has_authority",
+      "has_matching_gameplay_tag",
+      "has_tag",
+      "health_component",
+      "hidden",
+      "initial_life_span",
+      "instigator",
+      "is_actor_being_destroyed",
+      "is_actor_tick_enabled",
+      "is_bot_controlled",
+      "is_child_actor",
+      "is_controlled",
+      "is_crouched",
+      "is_editable",
+      "is_editor_property_overridden",
+      "is_hidden_ed",
+      "is_hidden_ed_at_startup",
+      "is_jump_providing_force",
+      "is_jumping",
+      "is_locally_controlled",
+      "is_locally_viewed",
+      "is_move_input_ignored",
+      "is_overlapping_actor",
+      "is_package_external",
+      "is_pawn_controlled",
+      "is_player_controlled",
+      "is_playing_networked_root_motion_montage",
+      "is_playing_root_motion",
+      "is_selectable",
+      "is_spatially_loaded",
+      "is_temporarily_hidden_in_editor",
+      "jump",
+      "jump_current_count",
+      "jump_current_count_pre_jump",
+      "jump_force_time_remaining",
+      "jump_key_hold_time",
+      "jump_max_count",
+      "jump_max_hold_time",
+      "k2_on_death_finished",
+      "landed_delegate",
+      "last_hit_by",
+      "launch",
+      "launch_character",
+      "life_span",
+      "make_noise",
+      "mesh",
+      "min_net_update_frequency",
+      "modify",
+      "movement_mode_changed_delegate",
+      "net_cull_distance_squared",
+      "net_dormancy",
+      "net_priority",
+      "net_update_frequency",
+      "net_use_owner_relevancy",
+      "on_actor_begin_overlap",
+      "on_actor_end_overlap",
+      "on_actor_hit",
+      "on_actor_touch",
+      "on_actor_un_touch",
+      "on_become_view_target",
+      "on_begin_cursor_over",
+      "on_character_movement_updated",
+      "on_clicked",
+      "on_destroyed",
+      "on_end_crouch",
+      "on_end_cursor_over",
+      "on_end_play",
+      "on_end_view_target",
+      "on_input_touch_begin",
+      "on_input_touch_end",
+      "on_input_touch_enter",
+      "on_input_touch_leave",
+      "on_jumped",
+      "on_landed",
+      "on_launched",
+      "on_movement_mode_changed",
+      "on_reached_jump_apex",
+      "on_released",
+      "on_reset",
+      "on_start_crouch",
+      "on_take_any_damage",
+      "on_take_point_damage",
+      "on_take_radial_damage",
+      "on_walking_off_ledge",
+      "only_relevant_to_owner",
+      "pawn_ext_component",
+      "pawn_make_noise",
+      "pivot_offset",
+      "play_anim_montage",
+      "player_replication_info",
+      "player_state",
+      "pressed_jump",
+      "prestream_textures",
+      "proxy_jump_force_started_time",
+      "receive_actor_begin_cursor_over",
+      "receive_actor_begin_overlap",
+      "receive_actor_end_cursor_over",
+      "receive_actor_end_overlap",
+      "receive_actor_on_clicked",
+      "receive_actor_on_input_touch_begin",
+      "receive_actor_on_input_touch_end",
+      "receive_actor_on_input_touch_enter",
+      "receive_actor_on_input_touch_leave",
+      "receive_actor_on_released",
+      "receive_actor_touch",
+      "receive_actor_untouch",
+      "receive_any_damage",
+      "receive_async_physics_tick",
+      "receive_begin_play",
+      "receive_controller_changed",
+      "receive_controller_changed_delegate",
+      "receive_destroyed",
+      "receive_end_play",
+      "receive_hit",
+      "receive_point_damage",
+      "receive_possessed",
+      "receive_radial_damage",
+      "receive_restarted",
+      "receive_restarted_delegate",
+      "receive_tick",
+      "receive_unpossessed",
+      "register_as_focal_point_in_physics_replication_lod",
+      "remove_tick_prerequisite_actor",
+      "remove_tick_prerequisite_component",
+      "rename",
+      "replicate_using_registered_sub_object_list",
+      "replicates",
+      "reset_editor_property",
+      "root_component",
+      "runtime_grid",
+      "set_actor_enable_collision",
+      "set_actor_hidden",
+      "set_actor_hidden_in_game",
+      "set_actor_label",
+      "set_actor_location",
+      "set_actor_location_and_rotation",
+      "set_actor_relative_location",
+      "set_actor_relative_rotation",
+      "set_actor_relative_scale3d",
+      "set_actor_relative_transform",
+      "set_actor_rotation",
+      "set_actor_scale3d",
+      "set_actor_tick_enabled",
+      "set_actor_tick_interval",
+      "set_actor_transform",
+      "set_can_affect_navigation_generation",
+      "set_editor_properties",
+      "set_editor_property",
+      "set_folder_path",
+      "set_is_temporarily_hidden_in_editor",
+      "set_life_span",
+      "set_net_dormancy",
+      "set_owner",
+      "set_physics_replication_mode",
+      "set_ray_tracing_group_id",
+      "set_replicate_movement",
+      "set_replicates",
+      "set_tick_enabled",
+      "set_tick_group",
+      "set_tick_prerequisite",
+      "set_tickable_when_paused",
+      "spawn_collision_handling_method",
+      "spawn_default_controller",
+      "sprite_scale",
+      "static_class",
+      "stop_anim_montage",
+      "stop_jumping",
+      "tags",
+      "tear_off",
+      "teleport",
+      "un_crouch",
+      "unregister_as_focal_point_in_physics_replication_lod",
+      "update_custom_movement",
+      "use_controller_rotation_pitch",
+      "use_controller_rotation_roll",
+      "use_controller_rotation_yaw",
+      "was_jumping",
+      "was_recently_rendered"
+    ],
+    "graphs": {
+      "UserConstructionScript": [
+        {
+          "name": "K2Node_FunctionEntry_0",
+          "pins": [
+            [
+              "then",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallParentFunction_0",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "then",
+              ""
+            ]
+          ]
+        }
+      ],
+      "Ragdoll": [
+        {
+          "name": "K2Node_FunctionEntry_0",
+          "pins": [
+            [
+              "then",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_1",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "self",
+              ""
+            ],
+            [
+              "Impulse",
+              "0, 0, 0"
+            ],
+            [
+              "BoneName",
+              "None"
+            ],
+            [
+              "bVelChange",
+              "true"
+            ],
+            [
+              "then",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_3",
+          "pins": [
+            [
+              "A",
+              "0, 0, 0"
+            ],
+            [
+              "B",
+              "0.0"
+            ],
+            [
+              "ReturnValue",
+              "0, 0, 0"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_VariableGet_5",
+          "pins": [
+            [
+              "RagdollImpulseStrength",
+              "0.0"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CommutativeAssociativeBinaryOperator_2",
+          "pins": [
+            [
+              "A",
+              "0, 0, 0"
+            ],
+            [
+              "B",
+              "0, 0, 0"
+            ],
+            [
+              "ReturnValue",
+              "0, 0, 0"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_16",
+          "pins": [
+            [
+              "A",
+              "0, 0, 0"
+            ],
+            [
+              "Tolerance",
+              "0.000100"
+            ],
+            [
+              "ReturnValue",
+              "0, 0, 0"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_4",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "self",
+              ""
+            ],
+            [
+              "InCollisionProfileName",
+              "Ragdoll"
+            ],
+            [
+              "bUpdateOverlaps",
+              "true"
+            ],
+            [
+              "then",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_9",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "self",
+              ""
+            ],
+            [
+              "InBoneName",
+              "None"
+            ],
+            [
+              "bNewSimulate",
+              "true"
+            ],
+            [
+              "bIncludeSelf",
+              "true"
+            ],
+            [
+              "then",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_VariableGet_6",
+          "pins": [
+            [
+              "RagdollImpulseBone",
+              "None"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_15",
+          "pins": [
+            [
+              "self",
+              ""
+            ],
+            [
+              "ReturnValue",
+              "0, 0, 0"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_VariableGet_4",
+          "pins": [
+            [
+              "Mesh",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_VariableGet_8",
+          "pins": [
+            [
+              "CharacterMovement",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_Knot_1",
+          "pins": [
+            [
+              "InputPin",
+              ""
+            ],
+            [
+              "OutputPin",
+              ""
+            ]
+          ]
+        }
+      ],
+      "Death": [
+        {
+          "name": "K2Node_FunctionEntry_0",
+          "pins": [
+            [
+              "then",
+              ""
+            ]
+          ]
+        }
+      ],
+      "HideEquippedWeapons": [
+        {
+          "name": "K2Node_FunctionEntry_0",
+          "pins": [
+            [
+              "then",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_13",
+          "pins": [
+            [
+              "self",
+              ""
+            ],
+            [
+              "ComponentClass",
+              "/Script/LyraGame.LyraEquipmentManagerComponent"
+            ],
+            [
+              "ReturnValue",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_16",
+          "pins": [
+            [
+              "self",
+              ""
+            ],
+            [
+              "InstanceType",
+              "/Script/LyraGame.LyraWeaponInstance"
+            ],
+            [
+              "ReturnValue",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_MacroInstance_1",
+          "pins": [
+            [
+              "Exec",
+              ""
+            ],
+            [
+              "Array",
+              ""
+            ],
+            [
+              "LoopBody",
+              ""
+            ],
+            [
+              "Array Element",
+              ""
+            ],
+            [
+              "Array Index",
+              ""
+            ],
+            [
+              "Completed",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_19",
+          "pins": [
+            [
+              "self",
+              ""
+            ],
+            [
+              "ReturnValue",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_MacroInstance_3",
+          "pins": [
+            [
+              "Exec",
+              ""
+            ],
+            [
+              "Array",
+              ""
+            ],
+            [
+              "LoopBody",
+              ""
+            ],
+            [
+              "Array Element",
+              ""
+            ],
+            [
+              "Array Index",
+              ""
+            ],
+            [
+              "Completed",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_20",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "self",
+              ""
+            ],
+            [
+              "bNewHidden",
+              "true"
+            ],
+            [
+              "then",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_MacroInstance_0",
+          "pins": [
+            [
+              "exec",
+              ""
+            ],
+            [
+              "InputObject",
+              ""
+            ],
+            [
+              "Is Valid",
+              ""
+            ],
+            [
+              "Is Not Valid",
+              ""
+            ]
+          ]
+        }
+      ],
+      "UpdateCustomStencilFromTeamID": [
+        {
+          "name": "K2Node_FunctionEntry_0",
+          "pins": [
+            [
+              "then",
+              ""
+            ],
+            [
+              "TeamId",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_0",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "self",
+              ""
+            ],
+            [
+              "Value",
+              "0"
+            ],
+            [
+              "then",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_23",
+          "pins": [
+            [
+              "self",
+              ""
+            ],
+            [
+              "ReturnValue",
+              "false"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_Select_0",
+          "pins": [
+            [
+              "Option 0",
+              "0"
+            ],
+            [
+              "Option 1",
+              "0"
+            ],
+            [
+              "Index",
+              "false"
+            ],
+            [
+              "ReturnValue",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_1",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "TargetActor",
+              ""
+            ],
+            [
+              "ComponentClass",
+              "/Script/Engine.PrimitiveComponent"
+            ],
+            [
+              "bIncludeChildActors",
+              "true"
+            ],
+            [
+              "then",
+              ""
+            ],
+            [
+              "ReturnValue",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_VariableSet_1",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "StencilValue",
+              "0"
+            ],
+            [
+              "then",
+              ""
+            ],
+            [
+              "Output_Get",
+              "0"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_MacroInstance_0",
+          "pins": [
+            [
+              "Exec",
+              ""
+            ],
+            [
+              "Array",
+              ""
+            ],
+            [
+              "LoopBody",
+              ""
+            ],
+            [
+              "Array Element",
+              ""
+            ],
+            [
+              "Array Index",
+              ""
+            ],
+            [
+              "Completed",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_VariableGet_1",
+          "pins": [
+            [
+              "StencilValue",
+              "0"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_Knot_0",
+          "pins": [
+            [
+              "InputPin",
+              ""
+            ],
+            [
+              "OutputPin",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CommutativeAssociativeBinaryOperator_2",
+          "pins": [
+            [
+              "A",
+              "false"
+            ],
+            [
+              "B",
+              "false"
+            ],
+            [
+              "ReturnValue",
+              "false"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_7",
+          "pins": [
+            [
+              "self",
+              ""
+            ],
+            [
+              "ReturnValue",
+              "false"
+            ]
+          ]
+        }
+      ],
+      "EventGraph": [
+        {
+          "name": "K2Node_ComponentBoundEvent_0",
+          "pins": [
+            [
+              "OutputDelegate",
+              ""
+            ],
+            [
+              "then",
+              ""
+            ],
+            [
+              "OwningActor",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_1",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "self",
+              ""
+            ],
+            [
+              "then",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_3",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "self",
+              ""
+            ],
+            [
+              "then",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_VariableGet_3",
+          "pins": [
+            [
+              "Death Montages",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_4",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "self",
+              ""
+            ],
+            [
+              "AnimMontage",
+              ""
+            ],
+            [
+              "InPlayRate",
+              "1.000000"
+            ],
+            [
+              "StartSectionName",
+              "None"
+            ],
+            [
+              "then",
+              ""
+            ],
+            [
+              "ReturnValue",
+              "0.0"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_GetArrayItem_0",
+          "pins": [
+            [
+              "Array",
+              ""
+            ],
+            [
+              "Dimension 1",
+              "0"
+            ],
+            [
+              "Output",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallArrayFunction_0",
+          "pins": [
+            [
+              "TargetArray",
+              ""
+            ],
+            [
+              "ReturnValue",
+              "0"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_PromotableOperator_0",
+          "pins": [
+            [
+              "A",
+              ""
+            ],
+            [
+              "B",
+              "1"
+            ],
+            [
+              "ReturnValue",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_5",
+          "pins": [
+            [
+              "Min",
+              "0"
+            ],
+            [
+              "Max",
+              "0"
+            ],
+            [
+              "ReturnValue",
+              "0"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_6",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "Duration",
+              "0.2"
+            ],
+            [
+              "then",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_12",
+          "pins": [
+            [
+              "Min",
+              "0.100000"
+            ],
+            [
+              "Max",
+              "0.600000"
+            ],
+            [
+              "ReturnValue",
+              "0.0"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_SpawnActorFromClass_0",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "Class",
+              "/Game/Effects/Blueprints/B_FootStep.B_FootStep_C"
+            ],
+            [
+              "SpawnTransform",
+              ""
+            ],
+            [
+              "CollisionHandlingOverride",
+              "Undefined"
+            ],
+            [
+              "TransformScaleMethod",
+              "OverrideRootScale"
+            ],
+            [
+              "Owner",
+              ""
+            ],
+            [
+              "Skeletal Mesh Component",
+              ""
+            ],
+            [
+              "FootStepRightFootBone",
+              "foot_r"
+            ],
+            [
+              "Instigator",
+              ""
+            ],
+            [
+              "then",
+              ""
+            ],
+            [
+              "ReturnValue",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_10",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "self",
+              ""
+            ],
+            [
+              "Parent",
+              ""
+            ],
+            [
+              "SocketName",
+              "None"
+            ],
+            [
+              "LocationRule",
+              "KeepRelative"
+            ],
+            [
+              "RotationRule",
+              "KeepRelative"
+            ],
+            [
+              "ScaleRule",
+              "KeepRelative"
+            ],
+            [
+              "bWeldSimulatedBodies",
+              "TRUE"
+            ],
+            [
+              "then",
+              ""
+            ],
+            [
+              "ReturnValue",
+              "false"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_11",
+          "pins": [
+            [
+              "Location",
+              "0, 0, 0"
+            ],
+            [
+              "Rotation",
+              "0, 0, 0"
+            ],
+            [
+              "Scale",
+              "1.000000,1.000000,1.000000"
+            ],
+            [
+              "ReturnValue",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_MacroInstance_1",
+          "pins": [
+            [
+              "exec",
+              ""
+            ],
+            [
+              "InputObject",
+              ""
+            ],
+            [
+              "Is Valid",
+              ""
+            ],
+            [
+              "Is Not Valid",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_VariableGet_12",
+          "pins": [
+            [
+              "Mesh",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_VariableSet_2",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "FootStep",
+              ""
+            ],
+            [
+              "then",
+              ""
+            ],
+            [
+              "Output_Get",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_VariableGet_14",
+          "pins": [
+            [
+              "Mesh",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_VariableGet_17",
+          "pins": [
+            [
+              "FootStep",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_ExecutionSequence_4",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "then_0",
+              ""
+            ],
+            [
+              "then_1",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_Knot_3",
+          "pins": [
+            [
+              "InputPin",
+              ""
+            ],
+            [
+              "OutputPin",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_Knot_4",
+          "pins": [
+            [
+              "InputPin",
+              ""
+            ],
+            [
+              "OutputPin",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_26",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "self",
+              ""
+            ],
+            [
+              "then",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_VariableGet_1",
+          "pins": [
+            [
+              "AIPerceptionStimuliSource",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_19",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "self",
+              ""
+            ],
+            [
+              "SenseClass",
+              "/Script/AIModule.AISense_Sight"
+            ],
+            [
+              "then",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_Event_0",
+          "pins": [
+            [
+              "OutputDelegate",
+              ""
+            ],
+            [
+              "then",
+              ""
+            ],
+            [
+              "Bone",
+              "None"
+            ],
+            [
+              "MotionEffect",
+              ""
+            ],
+            [
+              "StaticMeshComponent",
+              ""
+            ],
+            [
+              "LocationOffset",
+              "0, 0, 0"
+            ],
+            [
+              "RotationOffset",
+              "0, 0, 0"
+            ],
+            [
+              "AnimationSequence",
+              ""
+            ],
+            [
+              "bHitSuccess",
+              "false"
+            ],
+            [
+              "HitResult",
+              ""
+            ],
+            [
+              "Contexts",
+              ""
+            ],
+            [
+              "VFXScale",
+              "0, 0, 0"
+            ],
+            [
+              "AudioVolume",
+              "0.0"
+            ],
+            [
+              "AudioPitch",
+              "0.0"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_7",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "self",
+              ""
+            ],
+            [
+              "Bone",
+              "None"
+            ],
+            [
+              "MotionEffect",
+              ""
+            ],
+            [
+              "StaticMeshComponent",
+              ""
+            ],
+            [
+              "LocationOffset",
+              "0, 0, 0"
+            ],
+            [
+              "RotationOffset",
+              "0, 0, 0"
+            ],
+            [
+              "AnimationSequence",
+              ""
+            ],
+            [
+              "bHitSuccess",
+              "false"
+            ],
+            [
+              "HitResult",
+              ""
+            ],
+            [
+              "Contexts",
+              ""
+            ],
+            [
+              "VFXScale",
+              "1.000000,1.000000,1.000000"
+            ],
+            [
+              "AudioVolume",
+              "1.000000"
+            ],
+            [
+              "AudioPitch",
+              "1.000000"
+            ],
+            [
+              "then",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_IfThenElse_0",
+          "pins": [
+            [
+              "execute",
+              ""
+            ],
+            [
+              "Condition",
+              "true"
+            ],
+            [
+              "then",
+              ""
+            ],
+            [
+              "else",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_CallFunction_24",
+          "pins": [
+            [
+              "ReturnValue",
+              "false"
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_VariableGet_2",
+          "pins": [
+            [
+              "FootStep",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "K2Node_Knot_2",
+          "pins": [
+            [
+              "InputPin",
+              ""
+            ],
+            [
+              "OutputPin",
+              ""
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "/Game/ContextEffects/DT_AnimEffectTags": "[\r\n\t{\r\n\t\t\"Name\": \"Walk\",\r\n\t\t\"Tag\": \"AnimEffect.Footstep.Walk\",\r\n\t\t\"DevComment\": \"\"\r\n\t},\r\n\t{\r\n\t\t\"Name\": \"Land\",\r\n\t\t\"Tag\": \"AnimEffect.Footstep.Land\",\r\n\t\t\"DevComment\": \"\"\r\n\t},\r\n\t{\r\n\t\t\"Name\": \"Jump\",\r\n\t\t\"Tag\": \"AnimEffect.Footstep.Jump\",\r\n\t\t\"DevComment\": \"\"\r\n\t},\r\n\t{\r\n\t\t\"Name\": \"Jog\",\r\n\t\t\"Tag\": \"AnimEffect.Footstep.Jog\",\r\n\t\t\"DevComment\": \"\"\r\n\t}\r\n]",
+  "/Game/ContextEffects/DT_SurfaceTypes": "[\r\n\t{\r\n\t\t\"Name\": \"Default\",\r\n\t\t\"Tag\": \"SurfaceType.Default\",\r\n\t\t\"DevComment\": \"\"\r\n\t},\r\n\t{\r\n\t\t\"Name\": \"Character\",\r\n\t\t\"Tag\": \"SurfaceType.Character\",\r\n\t\t\"DevComment\": \"\"\r\n\t},\r\n\t{\r\n\t\t\"Name\": \"Concrete\",\r\n\t\t\"Tag\": \"SurfaceType.Concrete\",\r\n\t\t\"DevComment\": \"\"\r\n\t},\r\n\t{\r\n\t\t\"Name\": \"Glass\",\r\n\t\t\"Tag\": \"SurfaceType.Glass\",\r\n\t\t\"DevComment\": \"\"\r\n\t}\r\n]"
+}

@@ -1,0 +1,6 @@
+{
+  "get_world_subsystem": false,
+  "AudioMixerLibrary": true,
+  "AudioRecordingExportType": true,
+  "EditorPythonScripting": true
+}

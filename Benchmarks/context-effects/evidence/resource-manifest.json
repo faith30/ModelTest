@@ -1,0 +1,62 @@
+[
+  {
+    "path": "Content/Benchmarks/ContextEffects/A_ContextLand.uasset",
+    "bytes": 189466,
+    "sha256": "03a039bffa941540c061829386ec3b454bc54b9195627a6e184a6d483beb3bf6"
+  },
+  {
+    "path": "Content/Benchmarks/ContextEffects/A_ContextWalk.uasset",
+    "bytes": 443010,
+    "sha256": "8921c5319b981e9e27d0032822f7b0dca22bc970c05df4ae20cd32b33f0531d6"
+  },
+  {
+    "path": "Content/Benchmarks/ContextEffects/B_ContextEffectsValidation.uasset",
+    "bytes": 102359,
+    "sha256": "b2b347e4b5db1b36cf39ad93862ca45e9833fd6b2d3323ccd5ad2353b4363710"
+  },
+  {
+    "path": "Content/Benchmarks/ContextEffects/CFX_AlternateSkin.uasset",
+    "bytes": 3963,
+    "sha256": "4898c97709a4468bf3120f8887abacf95ad1d47a7b9519436390160ec2285782"
+  },
+  {
+    "path": "Content/Benchmarks/ContextEffects/L_ContextEffectsValidation.umap",
+    "bytes": 39850,
+    "sha256": "ae66c8e7660695209218c4dad1ce9bf6173f219cf8299759554191c8ad09e2dd"
+  },
+  {
+    "path": "Content/Benchmarks/ContextEffects/M_Validation_Concrete.uasset",
+    "bytes": 4651,
+    "sha256": "2081e54e311d4d2fe7d71e42df6068d27e689931c866b5a905d0ce4534d9ccdd"
+  },
+  {
+    "path": "Content/Benchmarks/ContextEffects/M_Validation_Default.uasset",
+    "bytes": 4646,
+    "sha256": "b264936b0bdcaea7984ace22fbcc3abc6715dfb0932f1a623d5dd79a87600861"
+  },
+  {
+    "path": "Content/Benchmarks/ContextEffects/M_Validation_Glass.uasset",
+    "bytes": 4636,
+    "sha256": "bb29c6503fbf6a5f0ad599d5d5b03f71264f7e4cee58fa53f0c42b2c603d5670"
+  },
+  {
+    "path": "Content/Characters/Heroes/B_Hero_Default.uasset",
+    "bytes": 229600,
+    "sha256": "768880e1d4e13c34817aa6d21d4a70c8fe3aa9f947d86d9ec8bec96a2cb14cce"
+  },
+  {
+    "path": "Content/Characters/Heroes/Mannequin/Animations/AnimModifiers/FootstepEffectTagModifier.uasset",
+    "bytes": 92530,
+    "sha256": "97a40bd90d247babe0173047d191a729190c8a573fbcb360b633b72de336e55e"
+  },
+  {
+    "path": "Content/ContextEffects/CFX_DefaultSkin.uasset",
+    "bytes": 4466,
+    "sha256": "f853922552c9b5778a4b55339369d6eea465a4796b1e92ce57166b721baf5207"
+  },
+  {
+    "path": "Content/Effects/Blueprints/B_FootStep.uasset",
+    "bytes": 141132,
+    "sha256": "388569ec3b29754f89b8a94a0d464a16d4c93e1a4ee26cf83f8afea11c45fbee"
+  }
+]

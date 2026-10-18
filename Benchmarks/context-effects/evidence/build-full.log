@@ -1,0 +1,180 @@
+Log started at 10/18/2026 12:41:47 (2026-10-18T04:41:47Z)
+Resolved project argument D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace/Lyra.uproject to D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace\Lyra.uproject
+No config file at C:\Users\huaqijiang\Documents\Study\UE5\Engine\Restricted\NotForLicensees\Programs\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\ProgramData\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\huaqijiang\AppData\Local\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\huaqijiang\Documents\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Configuration will be read from:
+  C:\Users\huaqijiang\Documents\Study\UE5\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
+  C:\Users\huaqijiang\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace\Intermediate\Build\XmlConfigCache.bin): C:\Users\huaqijiang\Documents\Study\UE5\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace\Intermediate\Build\XmlConfigCache.bin): C:\Users\huaqijiang\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace\Intermediate\Build\XmlConfigCache.bin): D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace\Saved\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace\Intermediate\Build\XmlConfigCache.bin): C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\UnrealBuildTool.Env.BuildConfiguration.xml
+Log file: D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace\Benchmarks\context-effects\evidence\build-full.log
+
+Setting temp directory to 'D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace\Saved\BenchmarkTemp\UnrealBuildTool\28800c49'
+    Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+Unable to find valid SDK(s) for Android:
+  Found Sdk Version, MinRequired=r27c, MaxRequired=r29.
+  Found AutoSdk Version, Required=r27c.
+        Registering build platform: Android - buildable: False
+    Registering build platform: UnrealBuildTool.IOSPlatformFactory
+Unable to find valid SDK(s) for IOS:
+  Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+  Found AutoSdk Version, Required=26.1.1.
+        Registering build platform: IOS - buildable: False
+    Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+Unable to find valid SDK(s) for Linux:
+  Found Sdk Version, Required=v26_clang-20.1.8-rockylinux8.
+  Found AutoSdk Version, Required=v26_clang-20.1.8-rockylinux8.
+        Registering build platform: Linux - buildable: False
+Unable to find valid SDK(s) for LinuxArm64:
+  Found Sdk Version, Required=v26_clang-20.1.8-rockylinux8.
+  Found AutoSdk Version, Required=v26_clang-20.1.8-rockylinux8.
+        Registering build platform: LinuxArm64 - buildable: False
+    Registering build platform: UnrealBuildTool.MacPlatformFactory
+Unable to find valid SDK(s) for Mac:
+  Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+  Found AutoSdk Version, Required=26.1.1.
+        Registering build platform: Mac - buildable: False
+    Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+Unable to find valid SDK(s) for TVOS:
+  Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+  Found AutoSdk Version, Required=26.1.1.
+        Registering build platform: TVOS - buildable: False
+    Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (1)
+Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (2)
+Found Windows 10 SDK version 10.0.18362.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.18362.0 at C:\Program Files (x86)\Windows Kits\10
+Found Windows 10 SDK version 10.0.19041.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.19041.0 at C:\Program Files (x86)\Windows Kits\10
+Found Windows 10 SDK version 10.0.22621.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.22621.0 at C:\Program Files (x86)\Windows Kits\10
+Found Windows 10 SDK version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
+Win64 Installed SDK(s): MinVersion_Sdk=10.0.19041.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.22621.0, Version_AutoSdk=10.0.22621.0, CurrentVersion_AutoSdk=
+        Registering build platform: Win64 - buildable: True
+    Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+        Registering build platform: VisionOS - buildable: False
+Command line: C:\Users\huaqijiang\Documents\Study\UE5\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll LyraEditor Win64 Development -Project=D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace/Lyra.uproject -WaitMutex -NoHotReloadFromIDE -MaxParallelActions=16 -Log=D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace/Benchmarks/context-effects/evidence/build-full.log
+Executing up to 16 actions based on MaxProcessorCount override
+Using 'git status' to determine working set for adaptive non-unity build (C:\Users\huaqijiang\Documents\Study\UE5).
+Using 'git status' to determine working set for adaptive non-unity build (D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace).
+Ignoring unknown platform 'XB1' (referenced via a project's plugin descriptor for 'PlayFabParty')
+Ignoring unknown platform 'XSX' (referenced via a project's plugin descriptor for 'PlayFabParty')
+Ignoring unknown platform 'WinGDK' (referenced via a project's plugin descriptor for 'PlayFabParty')
+Ignoring unknown platform 'WinGDK' (referenced via a project's plugin descriptor for 'XInputDevice')
+Ignoring unknown platform 'WinGDK' (referenced via a project's plugin descriptor for 'GameInputWindows')
+UbaStorageServer - Database loaded from C:\ProgramData\Epic\UnrealBuildAccelerator\cas\casdb (v32) in 3ms (contained 0 entries estimated to 0b)
+UbaServer - Listening on 0.0.0.0:1345
+Compiling GameFeaturePlugins in branch UE5
+ConfigureGameFeaturePlugins() has decided to ignore feature ShooterCore
+ConfigureGameFeaturePlugins() has decided to ignore feature ShooterExplorer
+ConfigureGameFeaturePlugins() has decided to ignore feature ShooterMaps
+ConfigureGameFeaturePlugins() has decided to ignore feature ShooterTests
+ConfigureGameFeaturePlugins() has decided to ignore feature TopDownArena
+Waiting for 'git status' command to complete
+Building UnrealEditor - LyraEditor - Win64 - Development
+Generated code is up to date.
+Building LyraEditor...
+===== Toolchain Information =====
+Using ISPC compiler (C:\Users\huaqijiang\Documents\Study\UE5\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.44.35222 toolchain (C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from LyraEditor unity file: LyraContextEffectsAuthoringLibrary.cpp
+[Adaptive Build] Excluded from LyraGame unity file: AnimNotify_LyraContextEffects.cpp, LyraContextEffectComponent.cpp, LyraContextEffectsInterface.cpp, LyraContextEffectsLibrary.cpp, LyraContextEffectsSubsystem.cpp, LyraContextEffectsTests.cpp, LyraContextEffectsValidationActor.cpp
+=================================
+Using Unreal Build Accelerator local executor to run 28 action(s)
+  CPU 16 physical cores, 32 logical cores
+  Memory 127.85 GB physical, 74.43 GB/135.85 GB committed
+  UBA Storage capacity 40 GB
+  UBA RootDir C:\ProgramData\Epic\UnrealBuildAccelerator
+Cache bucket 2267464914 used. Action: Compile [x64] Module.CommonStartupLoadingScreen.cpp ()
+Cache bucket 416513229 used. Action: Link [x64] UnrealEditor-CommonStartupLoadingScreen.dll ()
+All processes queued
+[1/28] Link [x64] UnrealEditor-ModularGameplayActors.dll
+[2/28] Link [x64] UnrealEditor-AsyncMixin.dll
+[3/28] Link [x64] UnrealEditor-CommonUser.dll
+[4/28] Link [x64] UnrealEditor-UIExtension.dll
+[5/28] Link [x64] UnrealEditor-GameplayMessageRuntime.dll
+[6/28] Link [x64] UnrealEditor-GameSubtitles.dll
+[7/28] Link [x64] UnrealEditor-GameSettings.dll
+[8/28] Link [x64] UnrealEditor-CommonLoadingScreen.dll
+[9/28] Link [x64] UnrealEditor-CommonGame.dll
+[10/28] Compile [x64] Module.LyraExtTool.cpp
+[11/28] Link [x64] UnrealEditor-LyraExtTool.lib
+  正在创建库 D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Plugins/LyraExtTool/Intermediate/Build/Win64/x64/UnrealEditor/Development/LyraExtTool/UnrealEditor-LyraExtTool.lib 和对象 D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Plugins/LyraExtTool/Intermediate/Build/Win64/x64/UnrealEditor/Development/LyraExtTool/UnrealEditor-LyraExtTool.exp
+[12/28] Compile [x64] Module.CommonStartupLoadingScreen.cpp
+[13/28] Link [x64] UnrealEditor-CommonStartupLoadingScreen.lib
+  正在创建库 D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Plugins/CommonStartupLoadingScreen/Intermediate/Build/Win64/x64/UnrealEditor/Development/CommonStartupLoadingScreen/UnrealEditor-CommonStartupLoadingScreen.lib 和对象 D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Plugins/CommonStartupLoadingScreen/Intermediate/Build/Win64/x64/UnrealEditor/Development/CommonStartupLoadingScreen/UnrealEditor-CommonStartupLoadingScreen.exp
+[14/28] Compile [x64] Module.PocketWorlds.cpp
+[15/28] Compile [x64] Module.GameplayMessageNodes.cpp
+[16/28] Link [x64] UnrealEditor-LyraExtTool.dll
+[17/28] Link [x64] UnrealEditor-PocketWorlds.lib
+  正在创建库 D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Plugins/PocketWorlds/Intermediate/Build/Win64/x64/UnrealEditor/Development/PocketWorlds/UnrealEditor-PocketWorlds.lib 和对象 D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Plugins/PocketWorlds/Intermediate/Build/Win64/x64/UnrealEditor/Development/PocketWorlds/UnrealEditor-PocketWorlds.exp
+[18/28] Link [x64] UnrealEditor-GameplayMessageNodes.lib
+  正在创建库 D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Plugins/GameplayMessageRouter/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameplayMessageNodes/UnrealEditor-GameplayMessageNodes.lib 和对象 D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Plugins/GameplayMessageRouter/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameplayMessageNodes/UnrealEditor-GameplayMessageNodes.exp
+[19/28] Link [x64] UnrealEditor-CommonStartupLoadingScreen.dll
+[20/28] Link [x64] UnrealEditor-PocketWorlds.dll
+[21/28] Link [x64] UnrealEditor-GameplayMessageNodes.dll
+[22/28] Compile [x64] Module.TopDownArenaRuntime.cpp
+[23/28] Link [x64] UnrealEditor-TopDownArenaRuntime.lib
+  正在创建库 D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Plugins/GameFeatures/TopDownArena/Intermediate/Build/Win64/x64/UnrealEditor/Development/TopDownArenaRuntime/UnrealEditor-TopDownArenaRuntime.lib 和对象 D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Plugins/GameFeatures/TopDownArena/Intermediate/Build/Win64/x64/UnrealEditor/Development/TopDownArenaRuntime/UnrealEditor-TopDownArenaRuntime.exp
+[24/28] Link [x64] UnrealEditor-TopDownArenaRuntime.dll
+[25/28] Compile [x64] Module.ShooterTestsRuntime.cpp
+[26/28] Link [x64] UnrealEditor-ShooterTestsRuntime.lib
+  正在创建库 D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Plugins/GameFeatures/ShooterTests/Intermediate/Build/Win64/x64/UnrealEditor/Development/ShooterTestsRuntime/UnrealEditor-ShooterTestsRuntime.lib 和对象 D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Plugins/GameFeatures/ShooterTests/Intermediate/Build/Win64/x64/UnrealEditor/Development/ShooterTestsRuntime/UnrealEditor-ShooterTestsRuntime.exp
+[27/28] Link [x64] UnrealEditor-ShooterTestsRuntime.dll
+[28/28] WriteMetadata LyraEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 11.18 seconds
+Output binary: C:\Users\huaqijiang\Documents\Study\UE5\Engine\Binaries\Win64\UnrealEditor.exe
+UbaStorageServer - Database saved in 1ms (0 file entries, 0 cas entries. deleted 0 dropped cas files)
+WriteFileIfChanged() wrote 0 changed files of 1 requested writes.
+
+Timeline:
+[  0.000]  +0.451 Main
+   0.132          [  0.132]  +0.096 Apply XmlConfig
+   0.235          [  0.235]  +0.055 AddTelemetry
+   0.306          [  0.306]  +0.145 RegisterPlatforms
+[  0.468]  +0.020 ParseCommandLine
+[  0.543]  +0.565 LoadMakefile
+   0.599          [  0.056]  +0.029 EngineRulesPlugins
+   0.632          [  0.088]  +0.006 EngineRulesFetchDirs
+   0.649          [  0.106]  +0.025 EngineRulesAssembly
+   0.675          [  0.131]  +0.004 ProgramRulesAssembly
+   0.679          [  0.135]  +0.005 ProjectRulesAssembly
+   0.685          [  0.141]  +0.458 CreateTargetRules
+   0.685             0.141          [  0.000]  +0.425 <unknown>
+   1.111             0.567          [  0.425]  +0.000 FindPlugins
+   1.119             0.575          [  0.433]  +6.782 MakefileValid
+[  1.109]  +6.793 <unknown>
+[  7.902]  +0.043 LyraEditor Win64 Development
+[  7.946]  +0.032 UHTWait
+   7.948          [  0.001]  +0.029 UHTManifest
+   7.977          [  0.030]  +0.016 UHTTimestamps
+[  8.000]  +0.000 CppDependencyCache
+[  8.000]  +0.209 Preparing ActionGraph
+   8.034          [  0.033]  +0.036 LinkActions
+   8.042             0.042          [  0.008]  +0.016 DetectActionGraphCycles
+   8.071          [  0.070]  +0.004 GatherPrerequisiteActions
+   8.077          [  0.076]  +0.000 CppDependencyCacheWait
+   8.078          [  0.077]  +0.106 GatherOutdatedActions
+   8.187          [  0.187]  +0.007 LinkActions
+   8.187             0.187          [  0.000]  +0.000 DetectActionGraphCycles
+   8.196          [  0.195]  +0.000 DeleteOutdatedProducedItems
+   8.196          [  0.196]  +0.012 SaveActionHistory
+   8.209          [  0.209]  +0.000 CreateDirectoriesForProducedItems
+[  8.221]  +0.124 GarbageCollect
+[  8.346] +11.054 <unknown>
+[ 19.400]  +0.000 Deploying targets
+[ 19.402]  +0.000 DisconnectCache
+[ 19.411]  +0.012 SaveCasTable
+[ 19.426]  +0.011 Saving caches
+[ 19.439]  +0.002 TelemetryService.FlushEvents
+[ 19.442]
+
+Result: Succeeded
+Total execution time: 19.44 seconds

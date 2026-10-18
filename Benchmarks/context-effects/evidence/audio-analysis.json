@@ -1,0 +1,11 @@
+{
+  "channels": 2,
+  "sample_rate": 48000,
+  "sample_width": 2,
+  "frames": 967936,
+  "duration_seconds": 20.165333333333333,
+  "peak": 9377,
+  "rms": 1850.3822920211985,
+  "nonzero_samples": 1831027,
+  "non_silent": true
+}

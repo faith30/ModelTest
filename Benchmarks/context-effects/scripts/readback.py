@@ -43,6 +43,13 @@ try:
         seq=u.load_asset('/Game/Benchmarks/ContextEffects/'+name)
         snapshot=list(u.LyraContextEffectsAuthoringLibrary.describe_notify_events(seq))
         out[name]=snapshot; check('saved notify count '+name,len(snapshot)==count,snapshot)
+        preview_paths=[]
+        for event in u.AnimationLibrary.get_animation_notify_events(seq):
+            notify=event.get_editor_property('notify')
+            if isinstance(notify,u.AnimNotify_LyraContextEffects):
+                preview_paths.append(notify.get_editor_property('preview_properties').get_editor_property('preview_context_effects_library').export_text())
+        out[name+'_preview_libraries']=preview_paths
+        check('saved editor preview library '+name,all('CFX_DefaultSkin' in p for p in preview_paths))
     scratch=u.new_object(u.LyraContextEffectsLibrary)
     good='/Game/Audio/Sounds/Movement/Movement_Footstep-Default_L_01.Movement_Footstep-Default_L_01'
     scratch.set_editor_property('context_effects',[u.LyraContextEffects(effect_tag=a.tag('AnimEffect.Footstep.Walk'),context=a.tags(),effects=[u.SoftObjectPath('/Game/Benchmarks/ContextEffects/IntentionallyMissing.IntentionallyMissing'),u.SoftObjectPath('/Engine/BasicShapes/Cube.Cube'),u.SoftObjectPath(good)])])
@@ -63,6 +70,3 @@ try:
     out['passed']=True
 finally:
     (a.EVIDENCE/'readback.json').write_text(json.dumps(out,indent=2),encoding='utf8')
-
-
-

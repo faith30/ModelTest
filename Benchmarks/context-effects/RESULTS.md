@@ -30,12 +30,12 @@ C++ 负责 Notify/Trace、接口分发及转发去重、精确查询、软引用
 | C++ 编译 | **通过**。完整 LyraEditor 目标曾成功；最终源码的三个项目模块编译成功，见 `evidence/build-delivery-modules.log`（13 actions，Succeeded）。使用本机 VS 工具链，非初始 DLL。 |
 | 原生自动化 | **2/2 通过**，零错误/警告，`evidence/native-tests.json`。测试涵盖精确事件/上下文、空上下文正反例、双匹配、错误类型、重复加载/清空、嵌套分发去重、两 Actor 注册隔离、替换/清空、未映射表面清空输出、销毁及 World 清理。 |
 | 蓝图编译 | **通过**。B_FootStep、Modifier、验证蓝图、Hero 及未改动的 B_WeaponDecals 在独立进程重新编译；`evidence/readback.json` 含完整节点、引脚和连线回读。 |
-| 资产回读/库查询 | **通过**。两库各六组合、双匹配、重复加载、父标签不匹配、空条目规则、错误软路径/错误类型不阻断有效资源；设置映射、两动画及地图加载检查见 `evidence/readback.json`，`passed=true`。 |
+| 资产回读/库查询 | **通过**。两库各六组合、双匹配、重复加载、父标签不匹配、空条目规则、错误软路径/错误类型不阻断有效资源；设置映射、两动画及地图加载检查见 `evidence/readback.json`，`passed=true`。最终回读日志为 `evidence/readback-delivery-2.log`，包含预览库的保存路径检查；`resource-manifest.json` 记录所有交付资产的大小与 SHA-256。 |
 | Modifier 实际应用 | **通过**。通过标准 `ApplyToAnimationSequence` 连续应用两次，Walk 2 个、Land 1 个 Notify，时间和参数完全一致；`evidence/validation-authoring.json`。 |
 | 单机 Game，NullRHI，无声 | **执行完成**。真实动画驱动 Notify，三表面 Trace 命中、两脚、上下文变化执行完成；该模式不证明音频或视觉。`evidence/standalone-nullrhi.log`。 |
 | 单机 Game，NullRHI，AudioMixer | **执行完成并生成音频**。32 次有效分发、每角色 16 次，无 Actor 转发导致的额外播放；A 清库后声音数 0，B 保持 1；A Concrete+Character 生成 2 个声音。`evidence/standalone-analysis.json` 所有检查为 true；原始日志 `standalone-audio-2.log`。 |
 | 实际音频录制 | **非静音 WAV 已保存**。`evidence/StandaloneContextEffects.wav` 为实际游戏主输出录音；48 kHz 双声道，约 20.17 秒，峰值 9377、RMS 1850.38，见 `audio-analysis.json`。这证明实际输出信号，不代替人工音色质量评价。 |
-| 渲染/PIE/视觉 | 仍在验证，最终状态见本文末尾。NullRHI 中 Niagara 生成数量为 0 是环境条件，不能当作视觉通过。 |
+| 渲染/PIE/视觉 | 尚未完成，最终状态见本文末尾。NullRHI 中 Niagara 生成数量为 0 是环境条件，不能当作视觉通过。 |
 
 ## 复现操作
 
@@ -60,7 +60,7 @@ $env:UE_SKIP_UBT_SDK_SETUP='1'
 
 ## 失败、限制与未验证项
 
-- 资源制作中修正了脚本反射名称、实例可编辑标志和 BlueprintEditorLibrary 对自身函数调用的生成崩溃；最终蓝图编译/资产回读通过。失败尝试的日志仍保留在工作区。
+- 资源制作中修正了脚本反射名称、实例可编辑标志和 BlueprintEditorLibrary 对自身函数调用的生成崩溃；最终蓝图编译/资产回读通过。失败尝试的日志仍保留在工作区及 evidence。新增预览库回读第一次错误地使用 Python Struct 的 str 表示，改用 export_text 后再次独立回读通过；保留两次日志。
 - 首次普通无渲染 Editor 自动化启动遇到 `Null assigned to TNotNull`；带渲染但禁止 ShaderCompile 的尝试触发 `AllowShaderCompiling()` 断言。原生测试最终通过独立 commandlet 调用同一自动化测试框架执行。
 - 中途出现引擎/项目 BuildId 不一致，常规完整目标构建成功后恢复。不是使用初始二进制替代实现。
 - `-game` 下引擎公共 Toolset 的 Python 启动脚本报告缺少 Editor-only 类型；游戏仍完成所有步骤。该环境错误与 Context Effects 脚本错误区别记录，未掩盖日志。
@@ -70,4 +70,6 @@ $env:UE_SKIP_UBT_SDK_SETUP='1'
 
 ## 最终渲染状态
 
-待运行结束前更新。当前不宣称满足视觉完成门槛。
+截至 2026-10-18 05:06 UTC，D3D11/SM5 Editor 自 04:55 启动后仍在首次全局 Shader 编译阶段，尚未进入 PIE。`evidence/runtime-pie.log` 保留启动命令和 Shader 编译进度，`scripts/runtime_pie.py` 保留待执行的渲染验证步骤。没有截图或视觉通过结论。
+
+代码、蓝图、地图打开和六组合的单机声音反馈已有执行证据；Niagara 的实际渲染、动画编辑器预览和完整游戏回归没有完成验证，因此不宣称全部完成门槛均已满足。

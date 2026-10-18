@@ -15,16 +15,23 @@ started=time.monotonic(); stage=-1; deadline=started+5; world=None; fixtures=[];
 def save(): (OUT/'runtime-pie.json').write_text(json.dumps(report,indent=2),encoding='utf8')
 def snapshot(label):
     state={'label':label,'time':time.monotonic()-started,'actors':[]}
-    subsystem=u.get_world_subsystem(world,u.LyraContextEffectsSubsystem)
-    state['registered_actors']=len(subsystem.get_editor_property('ActiveActorEffectsMap'))
+    try:
+        subsystem=u.SubsystemBlueprintLibrary.get_world_subsystem(world,u.LyraContextEffectsSubsystem)
+        state['registered_actors']=len(subsystem.get_editor_property('ActiveActorEffectsMap'))
+    except Exception as error:
+        state['registration_readback_error']=str(error)
     for actor in fixtures:
         if not actor: continue
         comp=actor.context_effects
-        audio=comp.get_editor_property('ActiveAudioComponents')
-        fx=comp.get_editor_property('ActiveNiagaraComponents')
+        def read(name,default):
+            try:return comp.get_editor_property(name)
+            except Exception as error:
+                state.setdefault('property_readback_errors',[]).append(name+': '+str(error));return default
+        audio=read('ActiveAudioComponents',[])
+        fx=read('ActiveNiagaraComponents',[])
         visual=actor.footsteps.get_child_actor()
-        item={'actor':actor.get_name(),'second':actor.second_character,'libraries':[str(x) for x in comp.get_editor_property('CurrentContextEffectsLibraries')],
-              'contexts':comp.get_editor_property('CurrentContexts').export_text(),
+        item={'actor':actor.get_name(),'second':actor.second_character,'libraries':[str(x) for x in read('CurrentContextEffectsLibraries',[])],
+              'contexts':read('CurrentContexts',u.GameplayTagContainer()).export_text(),
               'audio':[x.get_name() for x in audio if x], 'niagara':[x.get_name() for x in fx if x]}
         if visual:
             item['foot_hit']=str(visual.get_editor_property('FootStepHitLocation'))

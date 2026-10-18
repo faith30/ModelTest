@@ -1,0 +1,301 @@
+{
+  "checks": {
+    "32_dispatches": true,
+    "all_traces_hit": true,
+    "16_events_per_actor": true,
+    "A_clear_zero_B_unchanged": true,
+    "A_context_accent_contributes_twice": true,
+    "smoke_completed": true
+  },
+  "events": [
+    {
+      "actor": "B_ContextEffectsValidation_C_0",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Default",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_1",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Default",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_1",
+      "bone": "foot_r",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Default",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_0",
+      "bone": "foot_r",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Default",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_0",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Land",
+      "hit": "1",
+      "contexts": "SurfaceType.Default",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_1",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Land",
+      "hit": "1",
+      "contexts": "SurfaceType.Default",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_1",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Concrete",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_0",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Concrete",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_0",
+      "bone": "foot_r",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Concrete",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_1",
+      "bone": "foot_r",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Concrete",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_0",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Land",
+      "hit": "1",
+      "contexts": "SurfaceType.Concrete",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_1",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Land",
+      "hit": "1",
+      "contexts": "SurfaceType.Concrete",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_1",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Glass",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_0",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Glass",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_1",
+      "bone": "foot_r",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Glass",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_0",
+      "bone": "foot_r",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Glass",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_0",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Land",
+      "hit": "1",
+      "contexts": "SurfaceType.Glass",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_1",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Land",
+      "hit": "1",
+      "contexts": "SurfaceType.Glass",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_1",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Glass",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_0",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Glass",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_1",
+      "bone": "foot_r",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Glass",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_0",
+      "bone": "foot_r",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Glass",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_0",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Land",
+      "hit": "1",
+      "contexts": "SurfaceType.Glass",
+      "audio": "0",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_1",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Land",
+      "hit": "1",
+      "contexts": "SurfaceType.Glass",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_0",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Character, SurfaceType.Concrete",
+      "audio": "2",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_1",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Glass",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_0",
+      "bone": "foot_r",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Character, SurfaceType.Concrete",
+      "audio": "2",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_1",
+      "bone": "foot_r",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Glass",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_1",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Glass",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_0",
+      "bone": "foot_l",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Concrete",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_1",
+      "bone": "foot_r",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Glass",
+      "audio": "1",
+      "niagara": "0"
+    },
+    {
+      "actor": "B_ContextEffectsValidation_C_0",
+      "bone": "foot_r",
+      "event": "AnimEffect.Footstep.Walk",
+      "hit": "1",
+      "contexts": "SurfaceType.Concrete",
+      "audio": "1",
+      "niagara": "0"
+    }
+  ],
+  "scope": "Standalone game, NullRHI, real AudioMixer; no visual verification"
+}

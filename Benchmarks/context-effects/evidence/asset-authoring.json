@@ -1,0 +1,51 @@
+{
+  "/Game/ContextEffects/CFX_DefaultSkin": {
+    "entries": [
+      "(EffectTag=(TagName=\"AnimEffect.Footstep.Walk\"),Context=(GameplayTags=((TagName=\"SurfaceType.Default\"))),Effects=(\"/Game/Audio/Sounds/Movement/Movement_Footstep-Default_L_01.Movement_Footstep-Default_L_01\"))",
+      "(EffectTag=(TagName=\"AnimEffect.Footstep.Walk\"),Context=(GameplayTags=((TagName=\"SurfaceType.Concrete\"))),Effects=(\"/Game/Audio/MetaSounds/sfx_Character_FS_Concrete_nl_meta.sfx_Character_FS_Concrete_nl_meta\"))",
+      "(EffectTag=(TagName=\"AnimEffect.Footstep.Walk\"),Context=(GameplayTags=((TagName=\"SurfaceType.Glass\"))),Effects=(\"/Game/Audio/Sounds/Movement/Movement_Footstep-Glass_L_01.Movement_Footstep-Glass_L_01\"))",
+      "(EffectTag=(TagName=\"AnimEffect.Footstep.Land\"),Context=(GameplayTags=((TagName=\"SurfaceType.Default\"))),Effects=(\"/Game/Audio/Sounds/Footsteps/Lyra_Plyr_Land_Generic_01.Lyra_Plyr_Land_Generic_01\",\"/Game/Effects/Particles/Impacts/NS_ImpactConcrete.NS_ImpactConcrete\"))",
+      "(EffectTag=(TagName=\"AnimEffect.Footstep.Land\"),Context=(GameplayTags=((TagName=\"SurfaceType.Concrete\"))),Effects=(\"/Game/Audio/MetaSounds/sfx_Character_Land_Concrete_nl_meta.sfx_Character_Land_Concrete_nl_meta\",\"/Game/Effects/Particles/Impacts/NS_ImpactConcrete.NS_ImpactConcrete\"))",
+      "(EffectTag=(TagName=\"AnimEffect.Footstep.Land\"),Context=(GameplayTags=((TagName=\"SurfaceType.Glass\"))),Effects=(\"/Game/Audio/Sounds/Footsteps/Lyra_Plyr_Land_Glass_01.Lyra_Plyr_Land_Glass_01\",\"/Game/Effects/Particles/Impacts/NS_ImpactGlass.NS_ImpactGlass\"))",
+      "(EffectTag=(TagName=\"AnimEffect.Footstep.Walk\"),Context=(GameplayTags=((TagName=\"SurfaceType.Concrete\"),(TagName=\"SurfaceType.Character\"))),Effects=(\"/Game/Audio/Sounds/Footsteps/Lyra_Plyr_Land_Generic_04.Lyra_Plyr_Land_Generic_04\"))"
+    ]
+  },
+  "/Game/Benchmarks/ContextEffects/CFX_AlternateSkin": {
+    "entries": [
+      "(EffectTag=(TagName=\"AnimEffect.Footstep.Walk\"),Context=(GameplayTags=((TagName=\"SurfaceType.Default\"))),Effects=(\"/Game/Audio/Sounds/Movement/Movement_Footstep-Glass_R_04.Movement_Footstep-Glass_R_04\"))",
+      "(EffectTag=(TagName=\"AnimEffect.Footstep.Walk\"),Context=(GameplayTags=((TagName=\"SurfaceType.Concrete\"))),Effects=(\"/Game/Audio/Sounds/Movement/Movement_Footstep-Glass_R_04.Movement_Footstep-Glass_R_04\"))",
+      "(EffectTag=(TagName=\"AnimEffect.Footstep.Walk\"),Context=(GameplayTags=((TagName=\"SurfaceType.Glass\"))),Effects=(\"/Game/Audio/Sounds/Movement/Movement_Footstep-Glass_R_04.Movement_Footstep-Glass_R_04\"))",
+      "(EffectTag=(TagName=\"AnimEffect.Footstep.Land\"),Context=(GameplayTags=((TagName=\"SurfaceType.Default\"))),Effects=(\"/Game/Audio/Sounds/Footsteps/Lyra_Plyr_Land_Glass_04.Lyra_Plyr_Land_Glass_04\",\"/Game/Effects/Particles/Impacts/NS_ImpactConcrete.NS_ImpactConcrete\"))",
+      "(EffectTag=(TagName=\"AnimEffect.Footstep.Land\"),Context=(GameplayTags=((TagName=\"SurfaceType.Concrete\"))),Effects=(\"/Game/Audio/Sounds/Footsteps/Lyra_Plyr_Land_Glass_04.Lyra_Plyr_Land_Glass_04\",\"/Game/Effects/Particles/Impacts/NS_ImpactConcrete.NS_ImpactConcrete\"))",
+      "(EffectTag=(TagName=\"AnimEffect.Footstep.Land\"),Context=(GameplayTags=((TagName=\"SurfaceType.Glass\"))),Effects=(\"/Game/Audio/Sounds/Footsteps/Lyra_Plyr_Land_Glass_04.Lyra_Plyr_Land_Glass_04\",\"/Game/Effects/Particles/Impacts/NS_ImpactGlass.NS_ImpactGlass\"))",
+      "(EffectTag=(TagName=\"AnimEffect.Footstep.Walk\"),Context=(GameplayTags=((TagName=\"SurfaceType.Concrete\"),(TagName=\"SurfaceType.Character\"))),Effects=(\"/Game/Audio/Sounds/Footsteps/Lyra_Plyr_Land_Generic_04.Lyra_Plyr_Land_Generic_04\"))"
+    ]
+  },
+  "/Game/Effects/Blueprints/B_FootStep.B_FootStep": {
+    "graphs": {
+      "UserConstructionScript": 1,
+      "EventGraph": 29
+    },
+    "errors": []
+  },
+  "/Game/Characters/Heroes/Mannequin/Animations/AnimModifiers/FootstepEffectTagModifier.FootstepEffectTagModifier": {
+    "graphs": {
+      "RemoveExistingNotifies": 3,
+      "AddNotifyTrack": 3,
+      "AddEffectNotifyAndSetParams": 6,
+      "EventGraph": 13
+    },
+    "errors": []
+  },
+  "/Game/Characters/Heroes/B_Hero_Default.B_Hero_Default": {
+    "graphs": {
+      "UserConstructionScript": 2,
+      "Ragdoll": 13,
+      "Death": 1,
+      "HideEquippedWeapons": 8,
+      "UpdateCustomStencilFromTeamID": 11,
+      "EventGraph": 31
+    },
+    "errors": []
+  }
+}
