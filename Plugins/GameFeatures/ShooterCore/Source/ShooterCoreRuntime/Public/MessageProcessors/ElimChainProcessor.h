@@ -10,7 +10,13 @@ USTRUCT()
 struct FPlayerElimChainInfo
 {
 	GENERATED_BODY()
+
+	int32 ChainLength = 0;
+	double LastEliminationTime = -DBL_MAX;
 };
+
+class APlayerState;
+struct FLyraVerbMessage;
 
 // Tracks a chain of eliminations (X eliminations without more than Y seconds passing between each one)
 UCLASS(Abstract)
@@ -20,6 +26,7 @@ class UElimChainProcessor : public UGameplayMessageProcessor
 
 public:
 	virtual void StartListening() override;
+	virtual void StopListening() override;
 
 protected:
 	UPROPERTY(EditDefaultsOnly)
@@ -29,5 +36,9 @@ protected:
 	UPROPERTY(EditDefaultsOnly)
 	TMap<int32, FGameplayTag> ElimChainTags;
 
-	// Runtime behavior and state are intentionally absent from this benchmark starter.
+private:
+	void OnEliminationMessage(FGameplayTag Channel, const FLyraVerbMessage& Payload);
+
+	// Weak keys ensure disconnected players are never retained by accolade history.
+	TMap<TWeakObjectPtr<APlayerState>, FPlayerElimChainInfo> PlayerChainHistory;
 };
