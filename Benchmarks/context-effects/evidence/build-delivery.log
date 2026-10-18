@@ -1,0 +1,16 @@
+Log started at 10/18/2026 12:50:36 (2026-10-18T04:50:36Z)
+Resolved project argument D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace/Lyra.uproject to D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace\Lyra.uproject
+No config file at C:\Users\huaqijiang\Documents\Study\UE5\Engine\Restricted\NotForLicensees\Programs\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\ProgramData\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\huaqijiang\AppData\Local\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\huaqijiang\Documents\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Configuration will be read from:
+  C:\Users\huaqijiang\Documents\Study\UE5\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
+  C:\Users\huaqijiang\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace\Intermediate\Build\XmlConfigCache.bin): C:\Users\huaqijiang\Documents\Study\UE5\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace\Intermediate\Build\XmlConfigCache.bin): C:\Users\huaqijiang\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace\Intermediate\Build\XmlConfigCache.bin): D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace\Saved\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace\Intermediate\Build\XmlConfigCache.bin): C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\UnrealBuildTool.Env.BuildConfiguration.xml
+Log file: D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace\Benchmarks\context-effects\evidence\build-delivery.log
+
+Setting temp directory to 'D:\ModelEvaluations\20261018\runs\context-effects-r1\workspace\Saved\BenchmarkTemp\UnrealBuildTool\28800c49'

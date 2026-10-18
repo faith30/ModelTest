@@ -1,0 +1,7 @@
+{
+  "kind": "rendered single-player PIE",
+  "steps": [],
+  "errors": [
+    "Traceback (most recent call last):\n  File \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Benchmarks/context-effects/scripts/runtime_pie.py\", line 83, in tick\n    snapshot('BeginPlay'); setup_actions(); stage=1; deadline=now+2;return\n    ^^^^^^^^^^^^^^^^^^^^^\n  File \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Benchmarks/context-effects/scripts/runtime_pie.py\", line 32, in snapshot\n    visual=actor.footsteps.get_child_actor()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'ChildActorComponent' object has no attribute 'get_child_actor'\n"
+  ]
+}

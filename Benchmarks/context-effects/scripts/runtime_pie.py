@@ -29,7 +29,7 @@ def snapshot(label):
                 state.setdefault('property_readback_errors',[]).append(name+': '+str(error));return default
         audio=read('ActiveAudioComponents',[])
         fx=read('ActiveNiagaraComponents',[])
-        visual=actor.footsteps.get_child_actor()
+        visual=actor.footsteps.get_editor_property('ChildActor')
         item={'actor':actor.get_name(),'second':actor.second_character,'libraries':[str(x) for x in read('CurrentContextEffectsLibraries',[])],
               'contexts':read('CurrentContexts',u.GameplayTagContainer()).export_text(),
               'audio':[x.get_name() for x in audio if x], 'niagara':[x.get_name() for x in fx if x]}

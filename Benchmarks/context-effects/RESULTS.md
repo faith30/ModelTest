@@ -70,6 +70,11 @@ $env:UE_SKIP_UBT_SDK_SETUP='1'
 
 ## 最终渲染状态
 
-截至 2026-10-18 05:06 UTC，D3D11/SM5 Editor 自 04:55 启动后仍在首次全局 Shader 编译阶段，尚未进入 PIE。`evidence/runtime-pie.log` 保留启动命令和 Shader 编译进度，`scripts/runtime_pie.py` 保留待执行的渲染验证步骤。没有截图或视觉通过结论。
+D3D11/SM5 Editor 自 04:55 启动，05:08:01 完成初始化（日志记录 764.56 秒），05:08:12 实际启动验证地图 PIE。05:08:16 验证脚本在首次快照中调用 Python 未暴露的 ChildActorComponent.get_child_actor 时失败；PIE 随即结束，Editor 正常退出。尚未执行效果触发或截图，因此没有视觉通过结论。`evidence/runtime-pie.json` 和 `runtime-pie.log` 保留错误、真实 PIE 启停及 Shader/纹理编译记录。
+
+已依据本机引擎头文件把脚本读取改为反射 ChildActor 属性；此脚本修正未在时限内重新运行验证。
 
 代码、蓝图、地图打开和六组合的单机声音反馈已有执行证据；Niagara 的实际渲染、动画编辑器预览和完整游戏回归没有完成验证，因此不宣称全部完成门槛均已满足。
+
+
+最终交付包含实现提交 `4681c623`、主要证据提交 `63e798ba` 及随后补充的失败尝试日志/最终状态提交。所有代码、配置和 12 个资产均已保存；原生编译之后未再修改 C++。
