@@ -50,6 +50,7 @@ public class LyraEditor : ModuleRules
 				"CollectionManager",
 				"SourceControl",
 				"Chaos"
+				,"BlueprintGraph", "KismetCompiler", "AnimationModifiers", "AnimationBlueprintLibrary", "Niagara"
 			}
         );
 

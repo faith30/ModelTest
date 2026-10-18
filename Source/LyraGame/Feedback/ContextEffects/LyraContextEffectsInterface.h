@@ -15,6 +15,14 @@ class UObject;
 class USceneComponent;
 struct FFrame;
 
+// A dispatch scope lasts only for one notify, including synchronous Blueprint forwarding.
+namespace LyraContextDispatch
+{
+	UE_API void Begin();
+	UE_API void End();
+	UE_API bool Visit(const UObject* Receiver);
+}
+
 /**
  *
  */

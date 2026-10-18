@@ -59,6 +59,8 @@ class ULyraContextEffectsSubsystem : public UWorldSubsystem
 	
 public:
 	/** */
+	UE_API virtual void Deinitialize() override;
+
 	UFUNCTION(BlueprintCallable, Category = "ContextEffects")
 	UE_API void SpawnContextEffects(
 		const AActor* SpawningActor
@@ -87,6 +89,11 @@ public:
 	UE_API void UnloadAndRemoveContextEffectsLibraries(AActor* OwningActor);
 
 private:
+	friend class FLyraContextLifecycleTest;
+	UFUNCTION()
+	void OnActorEndPlay(AActor* Actor, EEndPlayReason::Type Reason);
+	UFUNCTION()
+	void OnActorDestroyed(AActor* Actor);
 
 	UPROPERTY(Transient)
 	TMap<TObjectPtr<AActor>, TObjectPtr<ULyraContextEffectsSet>> ActiveActorEffectsMap;

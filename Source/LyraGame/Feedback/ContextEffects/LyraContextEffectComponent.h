@@ -63,6 +63,7 @@ public:
 	UE_API void UpdateLibraries(TSet<TSoftObjectPtr<ULyraContextEffectsLibrary>> NewContextEffectsLibraries);
 
 private:
+	void StopActiveEffects();
 	UPROPERTY(Transient)
 	FGameplayTagContainer CurrentContexts;
 
