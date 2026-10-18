@@ -1,0 +1,14 @@
+[2026.10.18-03.55.38:070][  0]LogTemp: Display: AccoladeCombatProbe scheduled count=5 human=0
+[2026.10.18-03.55.41:429][157]LogLyraExperience: EXPERIENCE: OnExperienceLoadComplete(CurrentExperience = LyraExperienceDefinition:B_ShooterGame_Elimination, Server)
+[2026.10.18-03.56.23:596][150]LogTemp: Display: AccoladeCombatProbe rifle damage killer=HUAQIJIANG-PC0-01B1C victim=Tinplate health=100.0->0.0 kills=1
+[2026.10.18-03.56.24:597][707]LogTemp: Display: Accolade server award player=HUAQIJIANG-PC0-01B1C tag=Lyra.ShooterGame.Accolade.EliminationChain.2x mode=0 local=1
+[2026.10.18-03.56.24:597][707]LogTemp: Display: AccoladeCombatProbe rifle damage killer=HUAQIJIANG-PC0-01B1C victim=Hubert health=100.0->0.0 kills=2
+[2026.10.18-03.56.24:651][734]LogTemp: Display: Accolade presented player=LyraPlayerState_0 tag=Lyra.ShooterGame.Accolade.EliminationChain.2x widget=W_AccoladeToast_C_0
+[2026.10.18-03.56.31:595][511]LogTemp: Display: AccoladeCombatProbe rifle damage killer=HUAQIJIANG-PC0-01B1C victim=Tinplate health=100.0->0.0 kills=3
+[2026.10.18-03.56.32:596][131]LogTemp: Display: Accolade server award player=HUAQIJIANG-PC0-01B1C tag=Lyra.ShooterGame.Accolade.EliminationChain.2x mode=0 local=1
+[2026.10.18-03.56.32:596][131]LogTemp: Display: AccoladeCombatProbe rifle damage killer=HUAQIJIANG-PC0-01B1C victim=Hubert health=100.0->0.0 kills=4
+[2026.10.18-03.56.32:601][133]LogTemp: Display: Accolade presented player=LyraPlayerState_0 tag=Lyra.ShooterGame.Accolade.EliminationChain.2x widget=W_AccoladeToast_C_1
+[2026.10.18-03.56.39:594][ 31]LogTemp: Display: Accolade server award player=HUAQIJIANG-PC0-01B1C tag=Lyra.ShooterGame.Accolade.EliminationStreak.5 mode=0 local=1
+[2026.10.18-03.56.39:594][ 31]LogTemp: Display: AccoladeCombatProbe rifle damage killer=HUAQIJIANG-PC0-01B1C victim=Tinplate health=100.0->0.0 kills=5
+[2026.10.18-03.56.39:651][ 60]LogTemp: Display: Accolade presented player=LyraPlayerState_0 tag=Lyra.ShooterGame.Accolade.EliminationStreak.5 widget=W_AccoladeToast_C_2
+[2026.10.18-03.56.40:599][428]LogTemp: Display: AccoladeCombatProbe finished real kills=5 requested=5 attempts=46

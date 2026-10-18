@@ -10,6 +10,8 @@ USTRUCT()
 struct FPlayerElimChainInfo
 {
 	GENERATED_BODY()
+	int32 Count = 0;
+	double LastTime = 0;
 };
 
 // Tracks a chain of eliminations (X eliminations without more than Y seconds passing between each one)
@@ -19,7 +21,9 @@ class UElimChainProcessor : public UGameplayMessageProcessor
 	GENERATED_BODY()
 
 public:
+	friend class FAccoladeRulesTest;
 	virtual void StartListening() override;
+	virtual void StopListening() override;
 
 protected:
 	UPROPERTY(EditDefaultsOnly)
@@ -29,5 +33,8 @@ protected:
 	UPROPERTY(EditDefaultsOnly)
 	TMap<int32, FGameplayTag> ElimChainTags;
 
-	// Runtime behavior and state are intentionally absent from this benchmark starter.
+	void OnElimination(FGameplayTag Channel, const struct FLyraVerbMessage& Message);
+	void ProcessAtTime(const struct FLyraVerbMessage& Message, double Now);
+	TMap<TWeakObjectPtr<class APlayerState>, FPlayerElimChainInfo> History;
+	FGameplayMessageListenerHandle EliminationListener;
 };

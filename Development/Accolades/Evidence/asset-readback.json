@@ -1,0 +1,689 @@
+{
+  "kind": "candidate-independent-readback",
+  "checks": [
+    {
+      "name": "load /ShooterCore/Accolades/B_ElimChainProcessor",
+      "passed": true
+    },
+    {
+      "name": "B_ElimChainProcessor exact thresholds",
+      "passed": true
+    },
+    {
+      "name": "B_ElimChainProcessor nonempty tags",
+      "passed": true
+    },
+    {
+      "name": "inclusive window configured 4.5",
+      "passed": true
+    },
+    {
+      "name": "load /ShooterCore/Accolades/B_ElimStreakProcessor",
+      "passed": true
+    },
+    {
+      "name": "B_ElimStreakProcessor exact thresholds",
+      "passed": true
+    },
+    {
+      "name": "B_ElimStreakProcessor nonempty tags",
+      "passed": true
+    },
+    {
+      "name": "load /ShooterCore/Accolades/B_ElimChainProcessor",
+      "passed": true
+    },
+    {
+      "name": "blueprint compile /ShooterCore/Accolades/B_ElimChainProcessor",
+      "passed": true
+    },
+    {
+      "name": "load /ShooterCore/Accolades/B_ElimStreakProcessor",
+      "passed": true
+    },
+    {
+      "name": "blueprint compile /ShooterCore/Accolades/B_ElimStreakProcessor",
+      "passed": true
+    },
+    {
+      "name": "load /ShooterCore/Accolades/B_AccoladeRelay",
+      "passed": true
+    },
+    {
+      "name": "blueprint compile /ShooterCore/Accolades/B_AccoladeRelay",
+      "passed": true
+    },
+    {
+      "name": "load /ShooterCore/UserInterface/Notifications/Accolades/W_AccoladeHostWidget",
+      "passed": true
+    },
+    {
+      "name": "blueprint compile /ShooterCore/UserInterface/Notifications/Accolades/W_AccoladeHostWidget",
+      "passed": true
+    },
+    {
+      "name": "load /ShooterCore/UserInterface/Notifications/Accolades/W_AccoladeToast",
+      "passed": true
+    },
+    {
+      "name": "blueprint compile /ShooterCore/UserInterface/Notifications/Accolades/W_AccoladeToast",
+      "passed": true
+    },
+    {
+      "name": "load /ShooterCore/Accolades/DT_BasicShooterAccolades",
+      "passed": true
+    },
+    {
+      "name": "seven rows",
+      "passed": true
+    },
+    {
+      "name": "name Lyra.ShooterGame.Accolade.EliminationChain.2x",
+      "passed": true
+    },
+    {
+      "name": "duration Lyra.ShooterGame.Accolade.EliminationChain.2x",
+      "passed": true
+    },
+    {
+      "name": "resolve Icon Lyra.ShooterGame.Accolade.EliminationChain.2x",
+      "passed": true
+    },
+    {
+      "name": "resolve Sound Lyra.ShooterGame.Accolade.EliminationChain.2x",
+      "passed": true
+    },
+    {
+      "name": "name Lyra.ShooterGame.Accolade.EliminationChain.3x",
+      "passed": true
+    },
+    {
+      "name": "duration Lyra.ShooterGame.Accolade.EliminationChain.3x",
+      "passed": true
+    },
+    {
+      "name": "resolve Icon Lyra.ShooterGame.Accolade.EliminationChain.3x",
+      "passed": true
+    },
+    {
+      "name": "resolve Sound Lyra.ShooterGame.Accolade.EliminationChain.3x",
+      "passed": true
+    },
+    {
+      "name": "name Lyra.ShooterGame.Accolade.EliminationChain.4x",
+      "passed": true
+    },
+    {
+      "name": "duration Lyra.ShooterGame.Accolade.EliminationChain.4x",
+      "passed": true
+    },
+    {
+      "name": "resolve Icon Lyra.ShooterGame.Accolade.EliminationChain.4x",
+      "passed": true
+    },
+    {
+      "name": "resolve Sound Lyra.ShooterGame.Accolade.EliminationChain.4x",
+      "passed": true
+    },
+    {
+      "name": "name Lyra.ShooterGame.Accolade.EliminationStreak.5",
+      "passed": true
+    },
+    {
+      "name": "duration Lyra.ShooterGame.Accolade.EliminationStreak.5",
+      "passed": true
+    },
+    {
+      "name": "resolve Icon Lyra.ShooterGame.Accolade.EliminationStreak.5",
+      "passed": true
+    },
+    {
+      "name": "resolve Sound Lyra.ShooterGame.Accolade.EliminationStreak.5",
+      "passed": true
+    },
+    {
+      "name": "name Lyra.ShooterGame.Accolade.EliminationStreak.10",
+      "passed": true
+    },
+    {
+      "name": "duration Lyra.ShooterGame.Accolade.EliminationStreak.10",
+      "passed": true
+    },
+    {
+      "name": "resolve Icon Lyra.ShooterGame.Accolade.EliminationStreak.10",
+      "passed": true
+    },
+    {
+      "name": "resolve Sound Lyra.ShooterGame.Accolade.EliminationStreak.10",
+      "passed": true
+    },
+    {
+      "name": "name Lyra.ShooterGame.Accolade.EliminationStreak.15",
+      "passed": true
+    },
+    {
+      "name": "duration Lyra.ShooterGame.Accolade.EliminationStreak.15",
+      "passed": true
+    },
+    {
+      "name": "resolve Icon Lyra.ShooterGame.Accolade.EliminationStreak.15",
+      "passed": true
+    },
+    {
+      "name": "resolve Sound Lyra.ShooterGame.Accolade.EliminationStreak.15",
+      "passed": true
+    },
+    {
+      "name": "name Lyra.ShooterGame.Accolade.EliminationStreak.20",
+      "passed": true
+    },
+    {
+      "name": "duration Lyra.ShooterGame.Accolade.EliminationStreak.20",
+      "passed": true
+    },
+    {
+      "name": "resolve Icon Lyra.ShooterGame.Accolade.EliminationStreak.20",
+      "passed": true
+    },
+    {
+      "name": "resolve Sound Lyra.ShooterGame.Accolade.EliminationStreak.20",
+      "passed": true
+    },
+    {
+      "name": "load /ShooterCore/Accolades/AccoladeDataRegistry",
+      "passed": true
+    },
+    {
+      "name": "registry row type",
+      "passed": true
+    },
+    {
+      "name": "registry has one source",
+      "passed": true
+    },
+    {
+      "name": "load /ShooterCore/UserInterface/Notifications/Accolades/W_AccoladeHostWidget",
+      "passed": true
+    },
+    {
+      "name": "W_AccoladeHostWidget saved widget tree",
+      "passed": true
+    },
+    {
+      "name": "load /ShooterCore/UserInterface/Notifications/Accolades/W_AccoladeToast",
+      "passed": true
+    },
+    {
+      "name": "W_AccoladeToast saved widget tree",
+      "passed": true
+    },
+    {
+      "name": "host position",
+      "passed": true
+    },
+    {
+      "name": "host toast class",
+      "passed": true
+    },
+    {
+      "name": "load /ShooterCore/Accolades/EAS_BasicShooterAcolades",
+      "passed": true
+    },
+    {
+      "name": "load /ShooterCore/Experiences/LAS_ShooterGame_StandardHUD",
+      "passed": true
+    },
+    {
+      "name": "load /ShooterCore/ShooterCore",
+      "passed": true
+    },
+    {
+      "name": "load /ShooterCore/Experiences/B_ShooterGame_Elimination",
+      "passed": true
+    },
+    {
+      "name": "load /ShooterCore/Experiences/B_LyraShooterGame_ControlPoints",
+      "passed": true
+    }
+  ],
+  "assets": {
+    "B_ElimChainProcessor": {
+      "2": "(TagName=\"Lyra.ShooterGame.Accolade.EliminationChain.2x\")",
+      "3": "(TagName=\"Lyra.ShooterGame.Accolade.EliminationChain.3x\")",
+      "4": "(TagName=\"Lyra.ShooterGame.Accolade.EliminationChain.4x\")"
+    },
+    "B_ElimStreakProcessor": {
+      "5": "(TagName=\"Lyra.ShooterGame.Accolade.EliminationStreak.5\")",
+      "10": "(TagName=\"Lyra.ShooterGame.Accolade.EliminationStreak.10\")",
+      "15": "(TagName=\"Lyra.ShooterGame.Accolade.EliminationStreak.15\")",
+      "20": "(TagName=\"Lyra.ShooterGame.Accolade.EliminationStreak.20\")"
+    },
+    "/ShooterCore/Accolades/B_ElimChainProcessor": {
+      "graphs": {
+        "EventGraph": []
+      }
+    },
+    "/ShooterCore/Accolades/B_ElimStreakProcessor": {
+      "graphs": {
+        "EventGraph": []
+      }
+    },
+    "/ShooterCore/Accolades/B_AccoladeRelay": {
+      "graphs": {
+        "EventGraph": [
+          "Event RouteAward",
+          "SendAwardToOwner"
+        ]
+      }
+    },
+    "/ShooterCore/UserInterface/Notifications/Accolades/W_AccoladeHostWidget": {
+      "graphs": {
+        "CreateAccoladeWidget": [
+          "CreateAccoladeWidget",
+          "Return Node",
+          "PresentToast"
+        ],
+        "EventGraph": [
+          "Event DestroyAccoladeWidget",
+          "RemoveToast"
+        ]
+      }
+    },
+    "/ShooterCore/UserInterface/Notifications/Accolades/W_AccoladeToast": {
+      "graphs": {
+        "EventGraph": []
+      }
+    },
+    "W_AccoladeHostWidget": {
+      "widgets": [
+        "AccoladePanel"
+      ]
+    },
+    "W_AccoladeToast": {
+      "widgets": [
+        "AccoladeCard",
+        "AccoladeContent",
+        "AccoladeIcon",
+        "AccoladeName"
+      ]
+    },
+    "/ShooterCore/Accolades/EAS_BasicShooterAcolades": {
+      "Actions": "[\"/Script/GameFeatures.GameFeatureAction_AddComponents'/ShooterCore/Accolades/EAS_BasicShooterAcolades.EAS_BasicShooterAcolades:GameFeatureAction_AddComponents_0'\"]",
+      "GameFeatureAction_AddComponents_0.ComponentList": "[{}, {}, {}, {}]"
+    },
+    "/ShooterCore/Experiences/LAS_ShooterGame_StandardHUD": {
+      "Actions": "[\"/Script/LyraGame.GameFeatureAction_AddWidgets'/ShooterCore/Experiences/LAS_ShooterGame_StandardHUD.LAS_ShooterGame_StandardHUD:GameFeatureAction_AddWidgets_0'\"]",
+      "GameFeatureAction_AddWidgets_0.Widgets": "[{}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}]",
+      "GameFeatureAction_AddWidgets_0.Layout": "[{}]"
+    },
+    "/ShooterCore/ShooterCore": {
+      "Actions": "[\"/Script/GameFeatures.GameFeatureAction_AddComponents'/ShooterCore/ShooterCore.ShooterCore:GameFeatureAction_AddComponents_0'\", \"/Script/GameFeatures.GameFeatureAction_DataRegistry'/ShooterCore/ShooterCore.ShooterCore:GameFeatureAction_DataRegistry_0'\", \"/Script/LyraGame.GameFeatureAction_AddGameplayCuePath'/ShooterCore/ShooterCore.ShooterCore:GameFeatureAction_AddGameplayCuePath_0'\", \"/Script/LyraGame.GameFeatureAction_AddInputContextMapping'/ShooterCore/ShooterCore.ShooterCore:GameFeatureAction_AddInputContextMapping_0'\"]",
+      "GameFeatureAction_AddComponents_0.ComponentList": "[{}, {}, {}, {}, {}, {}, {}]",
+      "GameFeatureAction_DataRegistry_0.RegistriesToAdd": "[\"/ShooterCore/Accolades/AccoladeDataRegistry.AccoladeDataRegistry\"]"
+    },
+    "/ShooterCore/Experiences/B_ShooterGame_Elimination": {
+      "Actions": "[\"/Script/LyraGame.GameFeatureAction_AddAbilities'/ShooterCore/Experiences/B_ShooterGame_Elimination.Default__B_ShooterGame_Elimination_C:GameFeatureAction_AddAbilities_0'\", \"/Script/GameFeatures.GameFeatureAction_AddComponents'/ShooterCore/Experiences/B_ShooterGame_Elimination.Default__B_ShooterGame_Elimination_C:GameFeatureAction_AddComponents_0'\", \"/Script/LyraGame.GameFeatureAction_AddWidgets'/ShooterCore/Experiences/B_ShooterGame_Elimination.Default__B_ShooterGame_Elimination_C:GameFeatureAction_AddWidgets_1'\"]",
+      "GameFeatureAction_AddComponents_0.ComponentList": "[{}, {}, {}, {}, {}, {}]",
+      "GameFeatureAction_AddWidgets_1.Widgets": "[{}]",
+      "GameFeatureAction_AddWidgets_1.Layout": "[]",
+      "ActionSets": "[\"/Script/LyraGame.LyraExperienceActionSet'/ShooterCore/Experiences/LAS_ShooterGame_SharedInput.LAS_ShooterGame_SharedInput'\", \"/Script/LyraGame.LyraExperienceActionSet'/ShooterCore/Experiences/LAS_ShooterGame_StandardComponents.LAS_ShooterGame_StandardComponents'\", \"/Script/LyraGame.LyraExperienceActionSet'/ShooterCore/Experiences/LAS_ShooterGame_StandardHUD.LAS_ShooterGame_StandardHUD'\", \"/Script/LyraGame.LyraExperienceActionSet'/ShooterCore/Accolades/EAS_BasicShooterAcolades.EAS_BasicShooterAcolades'\"]"
+    },
+    "/ShooterCore/Experiences/B_LyraShooterGame_ControlPoints": {
+      "Actions": "[\"/Script/LyraGame.GameFeatureAction_AddWidgets'/ShooterCore/Experiences/B_LyraShooterGame_ControlPoints.Default__B_LyraShooterGame_ControlPoints_C:GameFeatureAction_AddWidgets_0'\", \"/Script/LyraGame.GameFeatureAction_AddAbilities'/ShooterCore/Experiences/B_LyraShooterGame_ControlPoints.Default__B_LyraShooterGame_ControlPoints_C:GameFeatureAction_AddAbilities_0'\", \"/Script/GameFeatures.GameFeatureAction_AddComponents'/ShooterCore/Experiences/B_LyraShooterGame_ControlPoints.Default__B_LyraShooterGame_ControlPoints_C:GameFeatureAction_AddComponents_0'\"]",
+      "GameFeatureAction_AddWidgets_0.Widgets": "[{}, {}]",
+      "GameFeatureAction_AddWidgets_0.Layout": "[]",
+      "GameFeatureAction_AddComponents_0.ComponentList": "[{}, {}, {}, {}, {}, {}]",
+      "ActionSets": "[\"/Script/LyraGame.LyraExperienceActionSet'/ShooterCore/Experiences/LAS_ShooterGame_SharedInput.LAS_ShooterGame_SharedInput'\", \"/Script/LyraGame.LyraExperienceActionSet'/ShooterCore/Experiences/LAS_ShooterGame_StandardComponents.LAS_ShooterGame_StandardComponents'\", \"/Script/LyraGame.LyraExperienceActionSet'/ShooterCore/Experiences/LAS_ShooterGame_StandardHUD.LAS_ShooterGame_StandardHUD'\", \"/Script/LyraGame.LyraExperienceActionSet'/ShooterCore/Accolades/EAS_BasicShooterAcolades.EAS_BasicShooterAcolades'\"]"
+    }
+  },
+  "errors": [],
+  "rows": [
+    {
+      "Name": "Lyra.ShooterGame.Accolade.EliminationChain.2x",
+      "DisplayName": "NSLOCTEXT(\"DT_BasicShooterAccolades [38BF71D14A237F3C3CEA288E9F8140EA]\", \"Lyra.ShooterGame.Accolade.EliminationChain.2x_DisplayName\", \"Double Elimination\")",
+      "Sound": "/Game/Audio/MetaSounds/sfx_KillingSpree_nl_meta_Preset.sfx_KillingSpree_nl_meta_Preset",
+      "Icon": "/Game/UI/Hud/Art/T_UI_Icon_Accolade_DoubleElimination.T_UI_Icon_Accolade_DoubleElimination",
+      "DisplayDuration": 2.8,
+      "LocationTag": {
+        "TagName": "HUD.Slot.TopAccolades"
+      },
+      "AccoladeTags": {
+        "GameplayTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationChain.2x"
+          }
+        ],
+        "ParentTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationChain"
+          },
+          {
+            "TagName": "Lyra.ShooterGame.Accolade"
+          },
+          {
+            "TagName": "Lyra.ShooterGame"
+          },
+          {
+            "TagName": "Lyra"
+          }
+        ]
+      },
+      "CancelAccoladesWithTag": {
+        "GameplayTags": [],
+        "ParentTags": []
+      }
+    },
+    {
+      "Name": "Lyra.ShooterGame.Accolade.EliminationChain.3x",
+      "DisplayName": "NSLOCTEXT(\"DT_BasicShooterAccolades [38BF71D14A237F3C3CEA288E9F8140EA]\", \"Lyra.ShooterGame.Accolade.EliminationChain.3x_DisplayName\", \"Triple Elimination\")",
+      "Sound": "/Game/Audio/MetaSounds/sfx_KillingSpree_nl_meta_Preset.sfx_KillingSpree_nl_meta_Preset",
+      "Icon": "/Game/UI/Hud/Art/T_UI_Icon_Accolade_TripleElimination.T_UI_Icon_Accolade_TripleElimination",
+      "DisplayDuration": 2.8,
+      "LocationTag": {
+        "TagName": "HUD.Slot.TopAccolades"
+      },
+      "AccoladeTags": {
+        "GameplayTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationChain.3x"
+          }
+        ],
+        "ParentTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationChain"
+          },
+          {
+            "TagName": "Lyra.ShooterGame.Accolade"
+          },
+          {
+            "TagName": "Lyra.ShooterGame"
+          },
+          {
+            "TagName": "Lyra"
+          }
+        ]
+      },
+      "CancelAccoladesWithTag": {
+        "GameplayTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationChain.2x"
+          }
+        ],
+        "ParentTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationChain"
+          },
+          {
+            "TagName": "Lyra.ShooterGame.Accolade"
+          },
+          {
+            "TagName": "Lyra.ShooterGame"
+          },
+          {
+            "TagName": "Lyra"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "Lyra.ShooterGame.Accolade.EliminationChain.4x",
+      "DisplayName": "NSLOCTEXT(\"DT_BasicShooterAccolades [38BF71D14A237F3C3CEA288E9F8140EA]\", \"Lyra.ShooterGame.Accolade.EliminationChain.4x_DisplayName\", \"Quadruple Elimination\")",
+      "Sound": "/Game/Audio/MetaSounds/sfx_KillingSpree_nl_meta_Preset.sfx_KillingSpree_nl_meta_Preset",
+      "Icon": "/Game/UI/Hud/Art/T_UI_Icon_Accolade_QuadrupleElimination.T_UI_Icon_Accolade_QuadrupleElimination",
+      "DisplayDuration": 2.8,
+      "LocationTag": {
+        "TagName": "HUD.Slot.TopAccolades"
+      },
+      "AccoladeTags": {
+        "GameplayTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationChain.4x"
+          }
+        ],
+        "ParentTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationChain"
+          },
+          {
+            "TagName": "Lyra.ShooterGame.Accolade"
+          },
+          {
+            "TagName": "Lyra.ShooterGame"
+          },
+          {
+            "TagName": "Lyra"
+          }
+        ]
+      },
+      "CancelAccoladesWithTag": {
+        "GameplayTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationChain.2x"
+          },
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationChain.3x"
+          }
+        ],
+        "ParentTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationChain"
+          },
+          {
+            "TagName": "Lyra.ShooterGame.Accolade"
+          },
+          {
+            "TagName": "Lyra.ShooterGame"
+          },
+          {
+            "TagName": "Lyra"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "Lyra.ShooterGame.Accolade.EliminationStreak.5",
+      "DisplayName": "NSLOCTEXT(\"DT_BasicShooterAccolades [38BF71D14A237F3C3CEA288E9F8140EA]\", \"Lyra.ShooterGame.Accolade.EliminationStreak.5_DisplayName\", \"Killing Spree\")",
+      "Sound": "/Game/Audio/MetaSounds/sfx_KillingSpree_nl_meta_Preset.sfx_KillingSpree_nl_meta_Preset",
+      "Icon": "/Game/UI/Hud/Art/T_UI_Icon_Accolade_Streak5.T_UI_Icon_Accolade_Streak5",
+      "DisplayDuration": 2.8,
+      "LocationTag": {
+        "TagName": "HUD.Slot.TopAccolades"
+      },
+      "AccoladeTags": {
+        "GameplayTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak.5"
+          }
+        ],
+        "ParentTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak"
+          },
+          {
+            "TagName": "Lyra.ShooterGame.Accolade"
+          },
+          {
+            "TagName": "Lyra.ShooterGame"
+          },
+          {
+            "TagName": "Lyra"
+          }
+        ]
+      },
+      "CancelAccoladesWithTag": {
+        "GameplayTags": [],
+        "ParentTags": []
+      }
+    },
+    {
+      "Name": "Lyra.ShooterGame.Accolade.EliminationStreak.10",
+      "DisplayName": "NSLOCTEXT(\"DT_BasicShooterAccolades [38BF71D14A237F3C3CEA288E9F8140EA]\", \"Lyra.ShooterGame.Accolade.EliminationStreak.10_DisplayName\", \"Rampage\")",
+      "Sound": "/Game/Audio/MetaSounds/sfx_KillingSpree_nl_meta_Preset.sfx_KillingSpree_nl_meta_Preset",
+      "Icon": "/Game/UI/Hud/Art/T_UI_Icon_Accolade_Streak10.T_UI_Icon_Accolade_Streak10",
+      "DisplayDuration": 2.8,
+      "LocationTag": {
+        "TagName": "HUD.Slot.TopAccolades"
+      },
+      "AccoladeTags": {
+        "GameplayTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak.10"
+          }
+        ],
+        "ParentTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak"
+          },
+          {
+            "TagName": "Lyra.ShooterGame.Accolade"
+          },
+          {
+            "TagName": "Lyra.ShooterGame"
+          },
+          {
+            "TagName": "Lyra"
+          }
+        ]
+      },
+      "CancelAccoladesWithTag": {
+        "GameplayTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak.5"
+          }
+        ],
+        "ParentTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak"
+          },
+          {
+            "TagName": "Lyra.ShooterGame.Accolade"
+          },
+          {
+            "TagName": "Lyra.ShooterGame"
+          },
+          {
+            "TagName": "Lyra"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "Lyra.ShooterGame.Accolade.EliminationStreak.15",
+      "DisplayName": "NSLOCTEXT(\"DT_BasicShooterAccolades [38BF71D14A237F3C3CEA288E9F8140EA]\", \"Lyra.ShooterGame.Accolade.EliminationStreak.15_DisplayName\", \"Unstoppable\")",
+      "Sound": "/Game/Audio/MetaSounds/sfx_KillingSpree_nl_meta_Preset.sfx_KillingSpree_nl_meta_Preset",
+      "Icon": "/Game/UI/Hud/Art/T_UI_Icon_Accolade_Streak15.T_UI_Icon_Accolade_Streak15",
+      "DisplayDuration": 2.8,
+      "LocationTag": {
+        "TagName": "HUD.Slot.TopAccolades"
+      },
+      "AccoladeTags": {
+        "GameplayTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak.15"
+          }
+        ],
+        "ParentTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak"
+          },
+          {
+            "TagName": "Lyra.ShooterGame.Accolade"
+          },
+          {
+            "TagName": "Lyra.ShooterGame"
+          },
+          {
+            "TagName": "Lyra"
+          }
+        ]
+      },
+      "CancelAccoladesWithTag": {
+        "GameplayTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak.5"
+          },
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak.10"
+          }
+        ],
+        "ParentTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak"
+          },
+          {
+            "TagName": "Lyra.ShooterGame.Accolade"
+          },
+          {
+            "TagName": "Lyra.ShooterGame"
+          },
+          {
+            "TagName": "Lyra"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "Lyra.ShooterGame.Accolade.EliminationStreak.20",
+      "DisplayName": "NSLOCTEXT(\"DT_BasicShooterAccolades [38BF71D14A237F3C3CEA288E9F8140EA]\", \"Lyra.ShooterGame.Accolade.EliminationStreak.20_DisplayName\", \"Legendary\")",
+      "Sound": "/Game/Audio/MetaSounds/sfx_KillingSpree_nl_meta_Preset.sfx_KillingSpree_nl_meta_Preset",
+      "Icon": "/Game/UI/Hud/Art/T_UI_Icon_Accolade_Streak20.T_UI_Icon_Accolade_Streak20",
+      "DisplayDuration": 2.8,
+      "LocationTag": {
+        "TagName": "HUD.Slot.TopAccolades"
+      },
+      "AccoladeTags": {
+        "GameplayTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak.20"
+          }
+        ],
+        "ParentTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak"
+          },
+          {
+            "TagName": "Lyra.ShooterGame.Accolade"
+          },
+          {
+            "TagName": "Lyra.ShooterGame"
+          },
+          {
+            "TagName": "Lyra"
+          }
+        ]
+      },
+      "CancelAccoladesWithTag": {
+        "GameplayTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak.5"
+          },
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak.10"
+          },
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak.15"
+          }
+        ],
+        "ParentTags": [
+          {
+            "TagName": "Lyra.ShooterGame.Accolade.EliminationStreak"
+          },
+          {
+            "TagName": "Lyra.ShooterGame.Accolade"
+          },
+          {
+            "TagName": "Lyra.ShooterGame"
+          },
+          {
+            "TagName": "Lyra"
+          }
+        ]
+      }
+    }
+  ],
+  "registry": {
+    "type": "Accolades",
+    "source": "<Object '/ShooterCore/Accolades/DT_BasicShooterAccolades.DT_BasicShooterAccolades' (0x000002C5F7792580) Class 'DataTable'>"
+  },
+  "complete": true
+}

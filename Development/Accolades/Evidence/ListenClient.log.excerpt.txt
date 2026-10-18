@@ -1,0 +1,5 @@
+[2026.10.18-03.59.47:083][ 51]LogLyraExperience: EXPERIENCE: OnExperienceLoadComplete(CurrentExperience = LyraExperienceDefinition:B_ShooterGame_Elimination, Client)
+[2026.10.18-04.00.14:819][ 12]LogTemp: Display: Accolade presented player=LyraPlayerState_9 tag=Lyra.ShooterGame.Accolade.EliminationChain.2x widget=W_AccoladeToast_C_0
+[2026.10.18-04.00.15:823][193]LogTemp: Display: Accolade presented player=LyraPlayerState_9 tag=Lyra.ShooterGame.Accolade.EliminationChain.3x widget=W_AccoladeToast_C_1
+[2026.10.18-04.00.16:823][375]LogTemp: Display: Accolade presented player=LyraPlayerState_9 tag=Lyra.ShooterGame.Accolade.EliminationChain.4x widget=W_AccoladeToast_C_2
+[2026.10.18-04.00.21:821][335]LogTemp: Display: Accolade presented player=LyraPlayerState_9 tag=Lyra.ShooterGame.Accolade.EliminationStreak.5 widget=W_AccoladeToast_C_3

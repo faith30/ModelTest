@@ -1,0 +1,67 @@
+{
+  "Build4.log": {
+    "sha256": "1f123d751d61b4a29fa9caa126c224a2311491cd53e93c353a9b8e1b3fbd1624",
+    "bytes": 11075,
+    "excerpt_lines": 4
+  },
+  "Automation.log": {
+    "sha256": "0bc2c54c862482fc1bac1366bb3ac8ea87477f0df87a8748e662687562e15ee7",
+    "bytes": 2395141,
+    "excerpt_lines": 2757
+  },
+  "Automation2.log": {
+    "sha256": "183cee0c9842231288c39bd0b838a631c1a4aa3d99d6f7d0c5a534f444c33f19",
+    "bytes": 336596,
+    "excerpt_lines": 3
+  },
+  "Readback.log": {
+    "sha256": "f0939b17a26b486253d46a6f6137886b49b9ceca89c68ad0f663b47caf6b5a6d",
+    "bytes": 338753,
+    "excerpt_lines": 0
+  },
+  "Standalone.log": {
+    "sha256": "fbafaf2b50c7dfdb2cda17b904a52e638c8fd8f262766de8b639a12df1a20c7b",
+    "bytes": 1632750,
+    "excerpt_lines": 14
+  },
+  "DedicatedServer.log": {
+    "sha256": "d5f82ee17d596bc9aa1a25d46ac5713cc6dce0c42402faabd15b0254b802e87e",
+    "bytes": 486954,
+    "excerpt_lines": 14
+  },
+  "DedicatedClientA.log": {
+    "sha256": "8a2dd296c6820115f7f6058974979faa4913c70f42ad09f0fcd31b1520b4ee9b",
+    "bytes": 4377201,
+    "excerpt_lines": 1
+  },
+  "DedicatedClientB.log": {
+    "sha256": "eee743a957955072da67b4d2b812b77a555ded1157de6c4162a52389b4b566c0",
+    "bytes": 4147325,
+    "excerpt_lines": 5
+  },
+  "ListenHost.log": {
+    "sha256": "4de85235dca227bda4a661090b1375e59ced96437a4d8212ac4950cbc0d6c51e",
+    "bytes": 5090437,
+    "excerpt_lines": 28
+  },
+  "ListenClient.log": {
+    "sha256": "2256b0b280c6811aff9147618cac64e449ad4a8a423fb5a86aa721b659497b70",
+    "bytes": 5426753,
+    "excerpt_lines": 5
+  },
+  "ControlPoints.log": {
+    "sha256": "bceb763f8839cb98919ae3c03f67e9444c2ce376293054a6f32d962b84f4b7d4",
+    "bytes": 7556816,
+    "excerpt_lines": 16
+  },
+  "VisualStandalone.log": {
+    "sha256": "adfa26f506b9af38892f6dfc73f028cd6cc1c1d00c09e9314a66d6357e46b683",
+    "bytes": 74934,
+    "excerpt_lines": 1
+  },
+  "VisualStandalone2.log": {
+    "sha256": "d929de22fedbbe38fb3c50228eaf665009d6ba77048863f718869f2aca1fa714",
+    "bytes": 299653,
+    "excerpt_lines": 0
+  }
+}

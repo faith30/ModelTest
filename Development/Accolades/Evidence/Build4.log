@@ -1,0 +1,149 @@
+Log started at 10/18/2026 11:54:07 (2026-10-18T03:54:07Z)
+Resolved project argument D:\ModelEvaluations\20261018\runs\accolades-r2\workspace\Lyra.uproject to D:\ModelEvaluations\20261018\runs\accolades-r2\workspace\Lyra.uproject
+No config file at C:\Users\huaqijiang\Documents\Study\UE5\Engine\Restricted\NotForLicensees\Programs\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\ProgramData\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\huaqijiang\AppData\Local\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\huaqijiang\Documents\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Configuration will be read from:
+  C:\Users\huaqijiang\Documents\Study\UE5\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
+  C:\Users\huaqijiang\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (D:\ModelEvaluations\20261018\runs\accolades-r2\workspace\Intermediate\Build\XmlConfigCache.bin): C:\Users\huaqijiang\Documents\Study\UE5\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (D:\ModelEvaluations\20261018\runs\accolades-r2\workspace\Intermediate\Build\XmlConfigCache.bin): C:\Users\huaqijiang\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (D:\ModelEvaluations\20261018\runs\accolades-r2\workspace\Intermediate\Build\XmlConfigCache.bin): D:\ModelEvaluations\20261018\runs\accolades-r2\workspace\Saved\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (D:\ModelEvaluations\20261018\runs\accolades-r2\workspace\Intermediate\Build\XmlConfigCache.bin): C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\UnrealBuildTool.Env.BuildConfiguration.xml
+Log file: D:\ModelEvaluations\20261018\runs\accolades-r2\workspace\Saved\Accolades\Build4.log
+
+Setting temp directory to 'D:\ModelEvaluations\20261018\runs\accolades-r2\workspace\Saved\BenchmarkTemp\UnrealBuildTool\28800c49'
+    Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+Unable to find valid SDK(s) for Android:
+  Found Sdk Version, MinRequired=r27c, MaxRequired=r29.
+  Found AutoSdk Version, Required=r27c.
+        Registering build platform: Android - buildable: False
+    Registering build platform: UnrealBuildTool.IOSPlatformFactory
+Unable to find valid SDK(s) for IOS:
+  Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+  Found AutoSdk Version, Required=26.1.1.
+        Registering build platform: IOS - buildable: False
+    Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+Unable to find valid SDK(s) for Linux:
+  Found Sdk Version, Required=v26_clang-20.1.8-rockylinux8.
+  Found AutoSdk Version, Required=v26_clang-20.1.8-rockylinux8.
+        Registering build platform: Linux - buildable: False
+Unable to find valid SDK(s) for LinuxArm64:
+  Found Sdk Version, Required=v26_clang-20.1.8-rockylinux8.
+  Found AutoSdk Version, Required=v26_clang-20.1.8-rockylinux8.
+        Registering build platform: LinuxArm64 - buildable: False
+    Registering build platform: UnrealBuildTool.MacPlatformFactory
+Unable to find valid SDK(s) for Mac:
+  Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+  Found AutoSdk Version, Required=26.1.1.
+        Registering build platform: Mac - buildable: False
+    Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+Unable to find valid SDK(s) for TVOS:
+  Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+  Found AutoSdk Version, Required=26.1.1.
+        Registering build platform: TVOS - buildable: False
+    Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (1)
+Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (2)
+Found Windows 10 SDK version 10.0.18362.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.18362.0 at C:\Program Files (x86)\Windows Kits\10
+Found Windows 10 SDK version 10.0.19041.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.19041.0 at C:\Program Files (x86)\Windows Kits\10
+Found Windows 10 SDK version 10.0.22621.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.22621.0 at C:\Program Files (x86)\Windows Kits\10
+Found Windows 10 SDK version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
+Win64 Installed SDK(s): MinVersion_Sdk=10.0.19041.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.22621.0, Version_AutoSdk=10.0.22621.0, CurrentVersion_AutoSdk=
+        Registering build platform: Win64 - buildable: True
+    Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+        Registering build platform: VisionOS - buildable: False
+Command line: C:\Users\huaqijiang\Documents\Study\UE5\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll LyraEditor Win64 Development -Project=D:\ModelEvaluations\20261018\runs\accolades-r2\workspace\Lyra.uproject -Module=LyraGame+LyraEditor+ShooterCoreRuntime -WaitMutex -NoHotReloadFromIDE -MaxParallelActions=16 -Log=D:\ModelEvaluations\20261018\runs\accolades-r2\workspace/Saved/Accolades/Build4.log
+Executing up to 16 actions based on MaxProcessorCount override
+Using 'git status' to determine working set for adaptive non-unity build (C:\Users\huaqijiang\Documents\Study\UE5).
+Using 'git status' to determine working set for adaptive non-unity build (D:\ModelEvaluations\20261018\runs\accolades-r2\workspace).
+Ignoring unknown platform 'XB1' (referenced via a project's plugin descriptor for 'PlayFabParty')
+Ignoring unknown platform 'XSX' (referenced via a project's plugin descriptor for 'PlayFabParty')
+Ignoring unknown platform 'WinGDK' (referenced via a project's plugin descriptor for 'PlayFabParty')
+Ignoring unknown platform 'WinGDK' (referenced via a project's plugin descriptor for 'XInputDevice')
+Ignoring unknown platform 'WinGDK' (referenced via a project's plugin descriptor for 'GameInputWindows')
+UbaStorageServer - Database loaded from C:\ProgramData\Epic\UnrealBuildAccelerator\cas\casdb (v32) in 1ms (contained 0 entries estimated to 0b)
+UbaServer - Listening on 0.0.0.0:1345
+Compiling GameFeaturePlugins in branch UE5
+ConfigureGameFeaturePlugins() has decided to ignore feature ShooterCore
+ConfigureGameFeaturePlugins() has decided to ignore feature ShooterExplorer
+ConfigureGameFeaturePlugins() has decided to ignore feature ShooterMaps
+ConfigureGameFeaturePlugins() has decided to ignore feature ShooterTests
+ConfigureGameFeaturePlugins() has decided to ignore feature TopDownArena
+Waiting for 'git status' command to complete
+Building UnrealEditor - LyraEditor - Win64 - Development
+Generated code is up to date.
+Building LyraEditor...
+===== Toolchain Information =====
+Using ISPC compiler (C:\Users\huaqijiang\Documents\Study\UE5\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.44.35222 toolchain (C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from ShooterCoreRuntime unity file: LyraAccoladeHostWidget.cpp, LyraAccoladeRelay.cpp, LyraAccoladeToast.cpp, ElimChainProcessor.cpp, ElimStreakProcessor.cpp, AccoladeCombatProbe.cpp, AccoladeTests.cpp
+=================================
+Using Unreal Build Accelerator local executor to run 3 action(s)
+  CPU 16 physical cores, 32 logical cores
+  Memory 127.85 GB physical, 72.95 GB/135.85 GB committed
+  UBA Storage capacity 40 GB
+  UBA RootDir C:\ProgramData\Epic\UnrealBuildAccelerator
+Cache bucket 3550970848 used. Action: Compile [x64] AccoladeCombatProbe.cpp ()
+Cache bucket 416513229 used. Action: Link [x64] UnrealEditor-ShooterCoreRuntime.dll ()
+All processes queued
+[1/3] Compile [x64] AccoladeCombatProbe.cpp
+[2/3] Link [x64] UnrealEditor-ShooterCoreRuntime.lib
+  正在创建库 D:/ModelEvaluations/20261018/runs/accolades-r2/workspace/Plugins/GameFeatures/ShooterCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/ShooterCoreRuntime/UnrealEditor-ShooterCoreRuntime.lib 和对象 D:/ModelEvaluations/20261018/runs/accolades-r2/workspace/Plugins/GameFeatures/ShooterCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/ShooterCoreRuntime/UnrealEditor-ShooterCoreRuntime.exp
+[3/3] Link [x64] UnrealEditor-ShooterCoreRuntime.dll
+
+Total time in Unreal Build Accelerator local executor: 5.32 seconds
+Output binary: C:\Users\huaqijiang\Documents\Study\UE5\Engine\Binaries\Win64\UnrealEditor.exe
+UbaStorageServer - Database saved in 2ms (0 file entries, 0 cas entries. deleted 0 dropped cas files)
+WriteFileIfChanged() wrote 0 changed files of 1 requested writes.
+
+Timeline:
+[  0.000]  +0.347 Main
+   0.020          [  0.019]  +0.092 Apply XmlConfig
+   0.119          [  0.119]  +0.067 AddTelemetry
+   0.205          [  0.204]  +0.142 RegisterPlatforms
+[  0.364]  +0.020 ParseCommandLine
+[  0.438]  +0.585 LoadMakefile
+   0.500          [  0.061]  +0.033 EngineRulesPlugins
+   0.538          [  0.099]  +0.012 EngineRulesFetchDirs
+   0.562          [  0.124]  +0.025 EngineRulesAssembly
+   0.588          [  0.149]  +0.004 ProgramRulesAssembly
+   0.592          [  0.153]  +0.004 ProjectRulesAssembly
+   0.597          [  0.158]  +0.516 CreateTargetRules
+   0.597             0.158          [  0.000]  +0.428 <unknown>
+   1.026             0.587          [  0.428]  +0.000 FindPlugins
+   1.034             0.595          [  0.436]  +6.407 MakefileValid
+[  1.024]  +6.417 <unknown>
+[  7.442]  +0.043 LyraEditor Win64 Development
+[  7.487]  +0.032 UHTWait
+   7.488          [  0.001]  +0.028 UHTManifest
+   7.517          [  0.030]  +0.015 UHTTimestamps
+[  7.538]  +0.000 CppDependencyCache
+[  7.538]  +0.147 Preparing ActionGraph
+   7.571          [  0.032]  +0.034 LinkActions
+   7.579             0.040          [  0.008]  +0.016 DetectActionGraphCycles
+   7.607          [  0.068]  +0.003 GatherPrerequisiteActions
+   7.611          [  0.072]  +0.000 CppDependencyCacheWait
+   7.612          [  0.073]  +0.061 GatherOutdatedActions
+   7.676          [  0.137]  +0.007 LinkActions
+   7.676             0.137          [  0.000]  +0.000 DetectActionGraphCycles
+   7.684          [  0.145]  +0.000 DeleteOutdatedProducedItems
+   7.685          [  0.146]  +0.000 SaveActionHistory
+   7.686          [  0.147]  +0.000 CreateDirectoriesForProducedItems
+[  7.698]  +0.190 GarbageCollect
+[  7.889]  +5.125 <unknown>
+[ 13.014]  +0.000 Deploying targets
+[ 13.016]  +0.000 DisconnectCache
+[ 13.024]  +0.009 SaveCasTable
+[ 13.036]  +0.014 Saving caches
+[ 13.051]  +0.002 TelemetryService.FlushEvents
+[ 13.055]
+
+Result: Succeeded
+Total execution time: 13.06 seconds

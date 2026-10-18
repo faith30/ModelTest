@@ -1,0 +1,59 @@
+﻿{
+	"devices": [
+		{
+			"deviceName": "HUAQIJIANG-PC0",
+			"instance": "A35077C144EE1E3D7D811D9081FB4A61",
+			"instanceName": "HUAQIJIANG-PC0-108324",
+			"platform": "WindowsEditor",
+			"oSVersion": "Windows 11 (23H2) [10.0.22631.6199] ",
+			"model": "Default",
+			"gPU": "Microsoft Remote Display Adapter",
+			"cPUModel": "AMD Ryzen Threadripper PRO 5955WX 16-Cores     ",
+			"rAMInGB": 128,
+			"renderMode": "SM6",
+			"rHI": "",
+			"appInstanceLog": ""
+		}
+	],
+	"reportCreatedOn": "2026.10.18-03.56.58",
+	"succeeded": 2,
+	"succeededWithWarnings": 0,
+	"failed": 0,
+	"notRun": 0,
+	"inProcess": 0,
+	"totalDuration": 0.042156599462032318,
+	"comparisonExported": false,
+	"comparisonExportDirectory": "",
+	"tests": [
+		{
+			"testDisplayName": "AsyncOrderAndReplacement",
+			"fullTestPath": "Lyra.Accolades.AsyncOrderAndReplacement",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"A35077C144EE1E3D7D811D9081FB4A61"
+			],
+			"duration": 0.015267599374055862,
+			"dateTime": "2026.10.18-03.56.58",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "RulesAndIsolation",
+			"fullTestPath": "Lyra.Accolades.RulesAndIsolation",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"A35077C144EE1E3D7D811D9081FB4A61"
+			],
+			"duration": 0.026889000087976456,
+			"dateTime": "2026.10.18-03.56.58",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		}
+	]
+}
