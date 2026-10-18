@@ -1,0 +1,28 @@
+{
+  "feature": "interaction",
+  "final_validation_date": "2026-10-18",
+  "cpp_module_build": {
+    "result": "passed",
+    "target": "LyraEditor Win64 Development",
+    "modules": ["LyraGame", "LyraEditor", "ShooterCoreRuntime"],
+    "log": "Saved/InteractionBuild.log",
+    "sha256": "1EAE2E2BA9E0D3C855BF3BDB1E9D9080D5C9C4B1C856A4AEDAB92D36475C7EDE"
+  },
+  "asset_write": {
+    "result": "passed",
+    "report": "Saved/InteractionAssetRestore.json",
+    "sha256": "42FB44F9F41FED12E79E7D23F5CE6DD767BC9DD5683F7175C8506699550B7D60"
+  },
+  "independent_asset_readback": {
+    "result": "passed",
+    "checks": 64,
+    "failed": 0,
+    "blueprints_compiled": 12,
+    "report": "Saved/InteractionImplementationReadback.json",
+    "sha256": "B9E7358FC622409A878B6F98372F1063579F5910F7C46C222483C023FA5DE2A9"
+  },
+  "static_diff_check": "passed with repository CRLF treated as end-of-line",
+  "single_player_runtime": "not_run",
+  "multiplayer_runtime": "not_run",
+  "packaging": "not_run"
+}

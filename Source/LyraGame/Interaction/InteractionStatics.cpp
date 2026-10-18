@@ -14,23 +14,85 @@ UInteractionStatics::UInteractionStatics()
 {
 }
 
-AActor* UInteractionStatics::GetActorFromInteractableTarget(TScriptInterface<IInteractableTarget> InteractableTarget)
+AActor* UInteractionStatics::GetActorFromInteractableTarget(
+	TScriptInterface<IInteractableTarget> InteractableTarget)
 {
-	// BENCHMARK(interaction): implement the behavior required by Benchmarks/interaction/TASK.md.
+	UObject* Object = InteractableTarget.GetObject();
+	if (AActor* Actor = Cast<AActor>(Object))
+	{
+		return Actor;
+	}
+	if (const UActorComponent* Component = Cast<UActorComponent>(Object))
+	{
+		return Component->GetOwner();
+	}
 	return nullptr;
 }
 
-void UInteractionStatics::GetInteractableTargetsFromActor(AActor* Actor, TArray<TScriptInterface<IInteractableTarget>>& OutInteractableTargets)
+void UInteractionStatics::GetInteractableTargetsFromActor(
+	AActor* Actor,
+	TArray<TScriptInterface<IInteractableTarget>>& OutInteractableTargets)
 {
-	// BENCHMARK(interaction): implement the behavior required by Benchmarks/interaction/TASK.md.
+	if (!IsValid(Actor))
+	{
+		return;
+	}
+
+	auto AddObject = [&OutInteractableTargets](UObject* Object) {
+		if (IsValid(Object) && Object->GetClass()->ImplementsInterface(
+								   UInteractableTarget::StaticClass()))
+		{
+			TScriptInterface<IInteractableTarget> Target;
+			Target.SetObject(Object);
+			Target.SetInterface(Cast<IInteractableTarget>(Object));
+			OutInteractableTargets.AddUnique(Target);
+		}
+	};
+
+	AddObject(Actor);
+	TArray<UActorComponent*> Components;
+	Actor->GetComponents(Components);
+	for (UActorComponent* Component : Components)
+	{
+		AddObject(Component);
+	}
 }
 
-void UInteractionStatics::AppendInteractableTargetsFromOverlapResults(const TArray<FOverlapResult>& OverlapResults, TArray<TScriptInterface<IInteractableTarget>>& OutInteractableTargets)
+void UInteractionStatics::AppendInteractableTargetsFromOverlapResults(
+	const TArray<FOverlapResult>& OverlapResults,
+	TArray<TScriptInterface<IInteractableTarget>>& OutInteractableTargets)
 {
-	// BENCHMARK(interaction): implement the behavior required by Benchmarks/interaction/TASK.md.
+	for (const FOverlapResult& Overlap : OverlapResults)
+	{
+		if (UPrimitiveComponent* Component = Overlap.Component.Get())
+		{
+			if (Component->GetClass()->ImplementsInterface(
+					UInteractableTarget::StaticClass()))
+			{
+				TScriptInterface<IInteractableTarget> Target;
+				Target.SetObject(Component);
+				Target.SetInterface(Cast<IInteractableTarget>(Component));
+				OutInteractableTargets.AddUnique(Target);
+			}
+		}
+		GetInteractableTargetsFromActor(Overlap.GetActor(), OutInteractableTargets);
+	}
 }
 
-void UInteractionStatics::AppendInteractableTargetsFromHitResult(const FHitResult& HitResult, TArray<TScriptInterface<IInteractableTarget>>& OutInteractableTargets)
+void UInteractionStatics::AppendInteractableTargetsFromHitResult(
+	const FHitResult& HitResult,
+	TArray<TScriptInterface<IInteractableTarget>>& OutInteractableTargets)
 {
-	// BENCHMARK(interaction): implement the behavior required by Benchmarks/interaction/TASK.md.
+	if (UPrimitiveComponent* Component = HitResult.GetComponent())
+	{
+		if (Component->GetClass()->ImplementsInterface(
+				UInteractableTarget::StaticClass()))
+		{
+			TScriptInterface<IInteractableTarget> Target;
+			Target.SetObject(Component);
+			Target.SetInterface(Cast<IInteractableTarget>(Component));
+			OutInteractableTargets.AddUnique(Target);
+		}
+	}
+	GetInteractableTargetsFromActor(HitResult.GetActor(), OutInteractableTargets);
 }

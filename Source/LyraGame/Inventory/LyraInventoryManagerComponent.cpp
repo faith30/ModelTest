@@ -103,6 +103,10 @@ ULyraInventoryItemInstance* FLyraInventoryList::AddEntry(TSubclassOf<ULyraInvent
 
 	//const ULyraInventoryItemDefinition* ItemCDO = GetDefault<ULyraInventoryItemDefinition>(ItemDef);
 	MarkItemDirty(NewEntry);
+	// Fast-array callbacks notify remote owners. Authority-local UI (standalone/listen host)
+	// needs the same one-shot message when the entry is created.
+	BroadcastChangeMessage(NewEntry, /*OldCount=*/ 0, /*NewCount=*/ StackCount);
+	NewEntry.LastObservedCount = StackCount;
 
 	return Result;
 }
@@ -316,5 +320,3 @@ bool ULyraInventoryManagerComponent::ReplicateSubobjects(UActorChannel* Channel,
 // public:
 // 	virtual bool PassesFilter(ULyraInventoryItemInstance* Instance) const { return true; }
 // };
-
-
