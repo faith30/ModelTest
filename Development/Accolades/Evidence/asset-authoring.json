@@ -2,9 +2,9 @@
   "B_ElimChainProcessor": "{2: {}, 3: {}, 4: {}}",
   "B_ElimStreakProcessor": "{5: {}, 10: {}, 15: {}, 20: {}}",
   "RegistryType": "Accolades",
-  "ItemStruct": "<Object '/Script/ShooterCoreRuntime.LyraAccoladeDefinitionRow' (0x00000235951B7D20) Class 'ScriptStruct'>",
+  "ItemStruct": "<Object '/Script/ShooterCoreRuntime.LyraAccoladeDefinitionRow' (0x000001CA6C9946E0) Class 'ScriptStruct'>",
   "DataSources": "[\"/Script/DataRegistry.DataRegistrySource_DataTable'/ShooterCore/Accolades/AccoladeDataRegistry.AccoladeDataRegistry:AccoladesTableSource'\"]",
-  "old_host_tree": "<Struct 'UMGWidgetTreeInfo' (0x00000235AB4FB460) {info: {parent_class: \"/Script/CoreUObject.Class'/Script/ShooterCoreRuntime.LyraAccoladeHostWidget'\", root_widget_class: \"/Script/UMG.WidgetBlueprintGeneratedClass'/ShooterCore/UserInterface/Notifications/Accolades/W_AccoladeToast.W_AccoladeToast_C'\", widget_count: 1, inherited_widget_count: 0, named_slot_count: 0}, widgets: ((Widget=\"/ShooterCore/UserInterface/Notifications/Accolades/W_AccoladeToast.W_AccoladeToast_C'/ShooterCore/UserInterface/Notifications/Accolades/W_AccoladeHostWidget.W_AccoladeHostWidget:WidgetTree.MyToast'\",WidgetClassPath=\"/ShooterCore/UserInterface/Notifications/Accolades/W_AccoladeToast.W_AccoladeToast\",WidgetName=\"MyToast\",bIsVariable=True))}>",
+  "old_host_tree": "<Struct 'UMGWidgetTreeInfo' (0x000001CA1FA058B0) {info: {parent_class: \"/Script/CoreUObject.Class'/Script/ShooterCoreRuntime.LyraAccoladeHostWidget'\", root_widget_class: \"/Script/CoreUObject.Class'/Script/UMG.Overlay'\", widget_count: 1, inherited_widget_count: 0, named_slot_count: 0}, widgets: ((Widget=\"/Script/UMG.Overlay'/ShooterCore/UserInterface/Notifications/Accolades/W_AccoladeHostWidget.W_AccoladeHostWidget:WidgetTree.AccoladePanel'\",WidgetClassPath=\"/Script/UMG.Overlay\",WidgetName=\"AccoladePanel\"))}>",
   "registry_type_final": "Accolades",
   "complete": true
 }

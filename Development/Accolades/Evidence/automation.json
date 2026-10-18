@@ -2,8 +2,8 @@
 	"devices": [
 		{
 			"deviceName": "HUAQIJIANG-PC0",
-			"instance": "A35077C144EE1E3D7D811D9081FB4A61",
-			"instanceName": "HUAQIJIANG-PC0-108324",
+			"instance": "F9307CE3461878959703578B162CC85E",
+			"instanceName": "HUAQIJIANG-PC0-111912",
 			"platform": "WindowsEditor",
 			"oSVersion": "Windows 11 (23H2) [10.0.22631.6199] ",
 			"model": "Default",
@@ -15,13 +15,13 @@
 			"appInstanceLog": ""
 		}
 	],
-	"reportCreatedOn": "2026.10.18-03.56.58",
-	"succeeded": 2,
+	"reportCreatedOn": "2026.10.18-04.20.58",
+	"succeeded": 3,
 	"succeededWithWarnings": 0,
 	"failed": 0,
 	"notRun": 0,
 	"inProcess": 0,
-	"totalDuration": 0.042156599462032318,
+	"totalDuration": 0.045585602521896362,
 	"comparisonExported": false,
 	"comparisonExportDirectory": "",
 	"tests": [
@@ -31,10 +31,25 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"A35077C144EE1E3D7D811D9081FB4A61"
+				"F9307CE3461878959703578B162CC85E"
 			],
-			"duration": 0.015267599374055862,
-			"dateTime": "2026.10.18-03.56.58",
+			"duration": 0.0080792009830474854,
+			"dateTime": "2026.10.18-04.20.58",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "AuthoredWidgetFallbackAndLifecycle",
+			"fullTestPath": "Lyra.Accolades.AuthoredWidgetFallbackAndLifecycle",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"F9307CE3461878959703578B162CC85E"
+			],
+			"duration": 0.018555101007223129,
+			"dateTime": "2026.10.18-04.20.58",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -46,10 +61,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"A35077C144EE1E3D7D811D9081FB4A61"
+				"F9307CE3461878959703578B162CC85E"
 			],
-			"duration": 0.026889000087976456,
-			"dateTime": "2026.10.18-03.56.58",
+			"duration": 0.018951300531625748,
+			"dateTime": "2026.10.18-04.20.58",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,

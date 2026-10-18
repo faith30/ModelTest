@@ -1,0 +1,26 @@
+[2026.10.18-04.09.16:455][  0]LogTemp: Display: AccoladeAimFireProbe scheduled normal weapon input
+[2026.10.18-04.09.17:063][ 12]LogLyraExperience: EXPERIENCE: OnExperienceLoadComplete(CurrentExperience = LyraExperienceDefinition:B_ShooterGame_Elimination, Server)
+[2026.10.18-04.09.50:969][246]LogTemp: Display: AccoladeAimFireProbe staged real enemy=B_Hero_ShooterMannequin_C_9
+[2026.10.18-04.09.51:317][273]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_9 health=100.0->82.0
+[2026.10.18-04.09.51:363][277]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_9 health=82.0->64.0
+[2026.10.18-04.09.51:463][279]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_9 health=64.0->46.0
+[2026.10.18-04.09.51:665][294]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_9 health=46.0->28.0
+[2026.10.18-04.09.51:771][303]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_9 health=28.0->10.0
+[2026.10.18-04.09.51:912][306]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_9 health=10.0->0.0
+[2026.10.18-04.09.51:912][306]LogTemp: Display: AccoladeAimFireProbe real score eliminations=1
+[2026.10.18-04.09.51:975][311]LogTemp: Display: AccoladeAimFireProbe staged real enemy=B_Hero_ShooterMannequin_C_14
+[2026.10.18-04.09.52:171][327]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_14 health=100.0->64.0
+[2026.10.18-04.09.52:263][335]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_14 health=64.0->46.0
+[2026.10.18-04.09.52:462][352]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_14 health=46.0->28.0
+[2026.10.18-04.09.52:561][360]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_14 health=28.0->10.0
+[2026.10.18-04.09.52:669][370]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_14 health=10.0->0.0
+[2026.10.18-04.09.52:669][370]LogTemp: Display: AccoladeAimFireProbe real score eliminations=1
+[2026.10.18-04.09.52:765][379]LogTemp: Display: AccoladeAimFireProbe staged real enemy=B_Hero_ShooterMannequin_C_15
+[2026.10.18-04.09.53:868][482]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_15 health=100.0->82.0
+[2026.10.18-04.09.54:170][511]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_15 health=82.0->64.0
+[2026.10.18-04.09.54:372][530]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_15 health=64.0->46.0
+[2026.10.18-04.09.54:571][549]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_15 health=46.0->28.0
+[2026.10.18-04.09.54:672][559]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_15 health=28.0->10.0
+[2026.10.18-04.09.54:761][568]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_15 health=10.0->0.0
+[2026.10.18-04.09.54:761][568]LogTemp: Display: AccoladeAimFireProbe real score eliminations=1
+[2026.10.18-04.09.54:865][578]LogTemp: Display: AccoladeAimFireProbe finished weapon-input kills=3 goal=3

@@ -1,6 +1,7 @@
 #include "Accolades/LyraAccoladeRelay.h"
 #include "GameFramework/PlayerController.h"
 #include "GameFramework/PlayerState.h"
+#include "GameFramework/Pawn.h"
 #include "NativeGameplayTags.h"
 #include "Engine/World.h"
 #include UE_INLINE_GENERATED_CPP_BY_NAME(LyraAccoladeRelay)
@@ -14,11 +15,23 @@ ALyraAccoladeCourier::ALyraAccoladeCourier()
 	NetPriority = 3;
 }
 
-void ALyraAccoladeCourier::ClientAward_Implementation(const FLyraVerbMessage& Award)
+void ALyraAccoladeCourier::BeginPlay()
+{
+	Super::BeginPlay();
+	if (HasAuthority() && GetOwner()) GetOwner()->OnDestroyed.AddDynamic(this, &ThisClass::OwnerDestroyed);
+}
+
+void ALyraAccoladeCourier::OwnerDestroyed(AActor* Actor)
+{
+	Destroy();
+}
+
+void ALyraAccoladeCourier::ClientAward_Implementation(const FLyraAccoladeNotification& Notification)
 {
 	APlayerController* PC = Cast<APlayerController>(GetOwner());
-	if (GetNetMode() != NM_DedicatedServer && PC && PC->IsLocalController() && PC->PlayerState == Award.Target)
-		UGameplayMessageSubsystem::Get(this).BroadcastMessage(TAG_Accolade_Notification, Award);
+	if (GetNetMode() != NM_DedicatedServer && PC && PC->IsLocalController() && PC->PlayerState == Notification.Award.Target &&
+		PC->GetPawn() == Notification.AwardPawn)
+		UGameplayMessageSubsystem::Get(this).BroadcastMessage(TAG_Accolade_Notification, Notification);
 }
 
 void ULyraAccoladeRelay::StartListening()
@@ -50,12 +63,15 @@ void ULyraAccoladeRelay::SendAwardToOwner(const FLyraVerbMessage& Award)
 	APlayerState* PS = Cast<APlayerState>(Award.Target);
 	APlayerController* PC = PS ? Cast<APlayerController>(PS->GetOwner()) : nullptr;
 	if (!PC || PS != Award.Instigator) return;
+	FLyraAccoladeNotification Notification;
+	Notification.Award = Award;
+	Notification.AwardPawn = PC->GetPawn();
 	UE_LOG(LogTemp, Display, TEXT("Accolade server award player=%s tag=%s mode=%d local=%d"), *PS->GetPlayerName(), *Award.Verb.ToString(), int32(GetNetMode()), PC->IsLocalController());
 	for (auto It = Couriers.CreateIterator(); It; ++It)
 		if (!It.Key().IsValid()) { if (It.Value().IsValid()) It.Value()->Destroy(); It.RemoveCurrent(); }
 	if (PC->IsLocalController())
 	{
-		if (GetNetMode() != NM_DedicatedServer) UGameplayMessageSubsystem::Get(this).BroadcastMessage(TAG_Accolade_Notification, Award);
+		if (GetNetMode() != NM_DedicatedServer) UGameplayMessageSubsystem::Get(this).BroadcastMessage(TAG_Accolade_Notification, Notification);
 		return;
 	}
 	auto& Courier = Couriers.FindOrAdd(PC);
@@ -65,5 +81,5 @@ void ULyraAccoladeRelay::SendAwardToOwner(const FLyraVerbMessage& Award)
 		Params.Owner = PC;
 		Courier = GetWorld()->SpawnActor<ALyraAccoladeCourier>(Params);
 	}
-	if (Courier.IsValid()) Courier->ClientAward(Award);
+	if (Courier.IsValid()) Courier->ClientAward(Notification);
 }

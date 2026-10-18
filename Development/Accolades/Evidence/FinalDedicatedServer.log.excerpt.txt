@@ -1,0 +1,14 @@
+[2026.10.18-04.10.31:540][  0]LogTemp: Display: AccoladeCombatProbe scheduled count=5 human=0
+[2026.10.18-04.10.33:659][ 54]LogLyraExperience: EXPERIENCE: OnExperienceLoadComplete(CurrentExperience = LyraExperienceDefinition:B_ShooterGame_Elimination, Server)
+[2026.10.18-04.10.37:817][176]LogNet: Join succeeded: HUAQIJIANG-PC0-C9FED
+[2026.10.18-04.10.41:105][267]LogNet: Join succeeded: HUAQIJIANG-PC0-D6447
+[2026.10.18-04.11.08:162][ 77]LogTemp: Display: AccoladeCombatProbe rifle damage killer=HUAQIJIANG-PC0-C9FED victim=Tinplate 353 health=100.0->0.0 kills=1
+[2026.10.18-04.11.09:164][107]LogTemp: Display: Accolade server award player=HUAQIJIANG-PC0-C9FED tag=Lyra.ShooterGame.Accolade.EliminationChain.2x mode=1 local=0
+[2026.10.18-04.11.09:165][107]LogTemp: Display: AccoladeCombatProbe rifle damage killer=HUAQIJIANG-PC0-C9FED victim=Tinplate 347 health=100.0->0.0 kills=2
+[2026.10.18-04.11.10:165][137]LogTemp: Display: Accolade server award player=HUAQIJIANG-PC0-C9FED tag=Lyra.ShooterGame.Accolade.EliminationChain.3x mode=1 local=0
+[2026.10.18-04.11.10:165][137]LogTemp: Display: AccoladeCombatProbe rifle damage killer=HUAQIJIANG-PC0-C9FED victim=Manny health=100.0->0.0 kills=3
+[2026.10.18-04.11.11:168][167]LogTemp: Display: Accolade server award player=HUAQIJIANG-PC0-C9FED tag=Lyra.ShooterGame.Accolade.EliminationChain.4x mode=1 local=0
+[2026.10.18-04.11.11:168][167]LogTemp: Display: AccoladeCombatProbe rifle damage killer=HUAQIJIANG-PC0-C9FED victim=Hubert health=100.0->0.0 kills=4
+[2026.10.18-04.11.16:162][317]LogTemp: Display: Accolade server award player=HUAQIJIANG-PC0-C9FED tag=Lyra.ShooterGame.Accolade.EliminationStreak.5 mode=1 local=0
+[2026.10.18-04.11.16:162][317]LogTemp: Display: AccoladeCombatProbe rifle damage killer=HUAQIJIANG-PC0-C9FED victim=Tinplate 353 health=100.0->0.0 kills=5
+[2026.10.18-04.11.17:165][347]LogTemp: Display: AccoladeCombatProbe finished real kills=5 requested=5 attempts=37

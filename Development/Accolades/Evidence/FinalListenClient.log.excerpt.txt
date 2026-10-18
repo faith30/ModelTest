@@ -1,0 +1,9 @@
+[2026.10.18-04.12.33:738][ 47]LogLyraExperience: EXPERIENCE: OnExperienceLoadComplete(CurrentExperience = LyraExperienceDefinition:B_ShooterGame_Elimination, Client)
+[2026.10.18-04.12.34:128][122]LogTemp: Display: Accolade sound=sfx_KillingSpree_nl_meta_Preset audio_component=None playing=0
+[2026.10.18-04.12.34:128][122]LogTemp: Display: Accolade presented player=LyraPlayerState_9 tag=Lyra.ShooterGame.Accolade.EliminationChain.2x widget=W_AccoladeToast_C_0
+[2026.10.18-04.12.35:129][429]LogTemp: Display: Accolade sound=sfx_KillingSpree_nl_meta_Preset audio_component=None playing=0
+[2026.10.18-04.12.35:129][429]LogTemp: Display: Accolade presented player=LyraPlayerState_9 tag=Lyra.ShooterGame.Accolade.EliminationChain.3x widget=W_AccoladeToast_C_1
+[2026.10.18-04.12.36:129][717]LogTemp: Display: Accolade sound=sfx_KillingSpree_nl_meta_Preset audio_component=None playing=0
+[2026.10.18-04.12.36:129][717]LogTemp: Display: Accolade presented player=LyraPlayerState_9 tag=Lyra.ShooterGame.Accolade.EliminationChain.4x widget=W_AccoladeToast_C_2
+[2026.10.18-04.12.41:129][258]LogTemp: Display: Accolade sound=sfx_KillingSpree_nl_meta_Preset audio_component=None playing=0
+[2026.10.18-04.12.41:129][258]LogTemp: Display: Accolade presented player=LyraPlayerState_9 tag=Lyra.ShooterGame.Accolade.EliminationStreak.5 widget=W_AccoladeToast_C_3

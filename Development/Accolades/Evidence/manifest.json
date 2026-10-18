@@ -4,6 +4,26 @@
     "bytes": 11075,
     "excerpt_lines": 4
   },
+  "Build5.log": {
+    "sha256": "4715ea80bb28fbbc88b9334c5ddcba3f485289677f06c8eb37436a05620eb66f",
+    "bytes": 18960,
+    "excerpt_lines": 4
+  },
+  "Build7.log": {
+    "sha256": "3476bfabf58d890419e84ff65103cfc6c522ade873fdd89e38094e4de4c0809a",
+    "bytes": 11512,
+    "excerpt_lines": 2
+  },
+  "Build8.log": {
+    "sha256": "3c14279c9cb2d94fa087d29919e710a9e5eb60ee05407e18db34383c656f0907",
+    "bytes": 15283,
+    "excerpt_lines": 4
+  },
+  "Build9.log": {
+    "sha256": "19bf9be96435268f082d2e585b5772eaf3cfa10e1fb0d048a55084ea9cc4ab93",
+    "bytes": 11504,
+    "excerpt_lines": 4
+  },
   "Automation.log": {
     "sha256": "0bc2c54c862482fc1bac1366bb3ac8ea87477f0df87a8748e662687562e15ee7",
     "bytes": 2395141,
@@ -14,9 +34,29 @@
     "bytes": 336596,
     "excerpt_lines": 3
   },
+  "AutomationFinal.log": {
+    "sha256": "826a0f4abc0d15a470acb9538ff23cc9c46ceb32728f23238b1c4ef5f38e2958",
+    "bytes": 335014,
+    "excerpt_lines": 3
+  },
+  "AutomationComplete.log": {
+    "sha256": "2b3e4d5fd65ad701e167eb0826b099dcedf638a35d37530da94f0affd7355a29",
+    "bytes": 357689,
+    "excerpt_lines": 4
+  },
+  "AutomationVerified.log": {
+    "sha256": "f94b57a89a096b02c5e0c8f260316f93a5c5dc2b0725548d99b84745654f08bf",
+    "bytes": 337537,
+    "excerpt_lines": 4
+  },
   "Readback.log": {
     "sha256": "f0939b17a26b486253d46a6f6137886b49b9ceca89c68ad0f663b47caf6b5a6d",
     "bytes": 338753,
+    "excerpt_lines": 0
+  },
+  "ReadbackFinal.log": {
+    "sha256": "6692813c904dda926396d17e0671b552b523d27bfd9f72dcf67b1a48b296f17d",
+    "bytes": 295735,
     "excerpt_lines": 0
   },
   "Standalone.log": {
@@ -40,18 +80,18 @@
     "excerpt_lines": 5
   },
   "ListenHost.log": {
-    "sha256": "4de85235dca227bda4a661090b1375e59ced96437a4d8212ac4950cbc0d6c51e",
-    "bytes": 5090437,
+    "sha256": "58cb27b2fc37ea809cbf0a3f68789f23830f3a6b2c0b22907586a4f2c50c761e",
+    "bytes": 5903734,
     "excerpt_lines": 28
   },
   "ListenClient.log": {
-    "sha256": "2256b0b280c6811aff9147618cac64e449ad4a8a423fb5a86aa721b659497b70",
-    "bytes": 5426753,
+    "sha256": "0b5034793cbafc680460824d286bf863413f3f2672c3afebb7f01eee8b6bb723",
+    "bytes": 6515820,
     "excerpt_lines": 5
   },
   "ControlPoints.log": {
-    "sha256": "bceb763f8839cb98919ae3c03f67e9444c2ce376293054a6f32d962b84f4b7d4",
-    "bytes": 7556816,
+    "sha256": "a4cb6827668007406627b9e85506d011e22cf31923e2ad449cf16c41c5449945",
+    "bytes": 8044311,
     "excerpt_lines": 16
   },
   "VisualStandalone.log": {
@@ -60,8 +100,68 @@
     "excerpt_lines": 1
   },
   "VisualStandalone2.log": {
-    "sha256": "d929de22fedbbe38fb3c50228eaf665009d6ba77048863f718869f2aca1fa714",
-    "bytes": 299653,
-    "excerpt_lines": 0
+    "sha256": "f73907c065344dd39b629a228cc0a1cebe58d8426badd8b633e27e3180a122dd",
+    "bytes": 1118866,
+    "excerpt_lines": 16
+  },
+  "AimFire.log": {
+    "sha256": "0d775ec1111c6b8ad1a18886460ca02fd5e111b77764286ef530886216b56938",
+    "bytes": 510960,
+    "excerpt_lines": 26
+  },
+  "AimFireIsolated.log": {
+    "sha256": "613d84412847b1127979a53e419f99f758bc3ab574e41b56a5a7d0d0365fd4c1",
+    "bytes": 506996,
+    "excerpt_lines": 23
+  },
+  "AimFireVerified.log": {
+    "sha256": "32dc88b77baef452a204602e63cd830cd8d3a14ec1ed9482b40502486edfcb47",
+    "bytes": 506952,
+    "excerpt_lines": 22
+  },
+  "FinalControlPoints.log": {
+    "sha256": "0c65aaf33fb897f75f44c0d6c5cae354647d7cef54dd37de3ce7ec9ba9b99109",
+    "bytes": 4910281,
+    "excerpt_lines": 20
+  },
+  "FinalDedicatedClientA.log": {
+    "sha256": "95f43d0e2b2d76878c163d7f6109441187bc02fbebfbe4ebf1ee4508bf8ac34b",
+    "bytes": 5549480,
+    "excerpt_lines": 1
+  },
+  "FinalDedicatedClientB.log": {
+    "sha256": "60c7df123372503f90dd4eb31018e098f4d04185c2b775a5c99f756043d645da",
+    "bytes": 5065891,
+    "excerpt_lines": 9
+  },
+  "FinalDedicatedServer.log": {
+    "sha256": "8c7a769b8bd99937904bc403b28779412379f7ec864aa732e1a96eed845af9c7",
+    "bytes": 482567,
+    "excerpt_lines": 14
+  },
+  "FinalListenClient-backup-2026.10.18-04.10.41.log": {
+    "sha256": "a8da11befb5313d37fcb44df0ee3aec0fcd94fcf947d8ea1cbf81bcce7dad3d8",
+    "bytes": 453408,
+    "excerpt_lines": 1
+  },
+  "FinalListenClient.log": {
+    "sha256": "b6d6b121a0587c853e180bbbf78c2e6a00a500dcf426130563449d0889757342",
+    "bytes": 2344803,
+    "excerpt_lines": 9
+  },
+  "FinalListenHost.log": {
+    "sha256": "b734a88c8a58122d66596773d69d4197349326e16944706eb5b53a95e3ff1f4c",
+    "bytes": 7073050,
+    "excerpt_lines": 32
+  },
+  "Build10.log": {
+    "sha256": "e4e7b0ce8f6720be32106c4bc64b4361495c975f628006f188741e8c365ba39b",
+    "bytes": 11452,
+    "excerpt_lines": 2
+  },
+  "AutomationFinalPass.log": {
+    "sha256": "d2ece078fd1241c98e56ad9c4de2a5acd6317b1be14e358d4f962f0f2e943d93",
+    "bytes": 336978,
+    "excerpt_lines": 6
   }
 }

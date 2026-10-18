@@ -1,1 +1,16 @@
-
+[2026.10.18-04.04.13:758][  0]LogTemp: Display: AccoladeCombatProbe scheduled count=5 human=0
+[2026.10.18-04.04.14:662][ 17]LogLyraExperience: EXPERIENCE: OnExperienceLoadComplete(CurrentExperience = LyraExperienceDefinition:B_ShooterGame_Elimination, Server)
+[2026.10.18-04.04.53:024][670]LogTemp: Display: AccoladeCombatProbe rifle damage killer=HUAQIJIANG-PC0-6EE5C victim=Manny health=100.0->0.0 kills=1
+[2026.10.18-04.04.53:849][692]LogTemp: Display: Accolade server award player=HUAQIJIANG-PC0-6EE5C tag=Lyra.ShooterGame.Accolade.EliminationChain.2x mode=0 local=1
+[2026.10.18-04.04.53:850][692]LogTemp: Display: AccoladeCombatProbe rifle damage killer=HUAQIJIANG-PC0-6EE5C victim=Eliza health=100.0->0.0 kills=2
+[2026.10.18-04.04.54:086][698]LogTemp: Display: Accolade presented player=LyraPlayerState_0 tag=Lyra.ShooterGame.Accolade.EliminationChain.2x widget=W_AccoladeToast_C_0
+[2026.10.18-04.04.55:079][709]LogTemp: Display: Accolade server award player=HUAQIJIANG-PC0-6EE5C tag=Lyra.ShooterGame.Accolade.EliminationChain.3x mode=0 local=1
+[2026.10.18-04.04.55:080][709]LogTemp: Display: AccoladeCombatProbe rifle damage killer=HUAQIJIANG-PC0-6EE5C victim=Tinplate 264 health=100.0->0.0 kills=3
+[2026.10.18-04.04.55:193][711]LogTemp: Display: Accolade presented player=LyraPlayerState_0 tag=Lyra.ShooterGame.Accolade.EliminationChain.3x widget=W_AccoladeToast_C_1
+[2026.10.18-04.04.56:095][738]LogTemp: Display: Accolade server award player=HUAQIJIANG-PC0-6EE5C tag=Lyra.ShooterGame.Accolade.EliminationChain.4x mode=0 local=1
+[2026.10.18-04.04.56:095][738]LogTemp: Display: AccoladeCombatProbe rifle damage killer=HUAQIJIANG-PC0-6EE5C victim=Hubert health=100.0->0.0 kills=4
+[2026.10.18-04.04.56:193][741]LogTemp: Display: Accolade presented player=LyraPlayerState_0 tag=Lyra.ShooterGame.Accolade.EliminationChain.4x widget=W_AccoladeToast_C_2
+[2026.10.18-04.05.01:096][888]LogTemp: Display: Accolade server award player=HUAQIJIANG-PC0-6EE5C tag=Lyra.ShooterGame.Accolade.EliminationStreak.5 mode=0 local=1
+[2026.10.18-04.05.01:097][888]LogTemp: Display: AccoladeCombatProbe rifle damage killer=HUAQIJIANG-PC0-6EE5C victim=Manny health=100.0->0.0 kills=5
+[2026.10.18-04.05.01:199][891]LogTemp: Display: Accolade presented player=LyraPlayerState_0 tag=Lyra.ShooterGame.Accolade.EliminationStreak.5 widget=W_AccoladeToast_C_3
+[2026.10.18-04.05.02:093][918]LogTemp: Display: AccoladeCombatProbe finished real kills=5 requested=5 attempts=36

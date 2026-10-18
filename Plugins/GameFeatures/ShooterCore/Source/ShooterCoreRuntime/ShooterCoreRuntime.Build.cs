@@ -7,21 +7,25 @@ public class ShooterCoreRuntime : ModuleRules
 	public ShooterCoreRuntime(ReadOnlyTargetRules Target) : base(Target)
 	{
 		PCHUsage = ModuleRules.PCHUsageMode.UseExplicitOrSharedPCHs;
-		
+		// Keep independent translation units: public HealthSet tag externs used by the
+		// combat verification fixtures collide with AssistProcessor's private static tag
+		// names when UBT folds both files into a unity source. Preserve AssistProcessor.
+		bUseUnity = false;
+
 		PublicIncludePaths.AddRange(
 			new string[] {
 				// ... add public include paths required here ...
 			}
 			);
-				
-		
+
+
 		PrivateIncludePaths.AddRange(
 			new string[] {
 				// ... add other private include paths required here ...
 			}
 			);
-			
-		
+
+
 		PublicDependencyModuleNames.AddRange(
 			new string[]
 			{
@@ -32,8 +36,8 @@ public class ShooterCoreRuntime : ModuleRules
 				// ... add other public dependencies that you statically link with here ...
 			}
 			);
-			
-		
+
+
 		PrivateDependencyModuleNames.AddRange(
 			new string[]
 			{
@@ -53,11 +57,11 @@ public class ShooterCoreRuntime : ModuleRules
 				"GameSubtitles",
 				"DeveloperSettings",
 				"AIModule"
-				// ... add private dependencies that you statically link with here ...	
+				// ... add private dependencies that you statically link with here ...
 			}
 			);
-		
-		
+
+
 		DynamicallyLoadedModuleNames.AddRange(
 			new string[]
 			{

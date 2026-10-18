@@ -47,6 +47,7 @@ class ULyraAccoladeHostWidget : public UCommonUserWidget, public FAsyncMixin
 public:
 	// The location tag (used to filter incoming messages to only display the appropriate accolades in a given location)
 	friend class FAccoladeQueueTest;
+	friend class FAccoladePresentationTest;
 	UPROPERTY(EditAnywhere, BlueprintReadOnly)
 	FGameplayTag LocationName;
 
@@ -68,9 +69,11 @@ public:
 	UFUNCTION(BlueprintCallable, Category="Accolades")
 	UUserWidget* PresentToast(const FPendingAccoladeEntry& Entry);
 	UFUNCTION(BlueprintCallable, Category="Accolades")
+	UUserWidget* AttachToast(UUserWidget* Widget, const FPendingAccoladeEntry& Entry);
+	UFUNCTION(BlueprintCallable, Category="Accolades")
 	void RemoveToast(UUserWidget* Widget);
 private:
-	void OnAward(FGameplayTag Channel, const struct FLyraVerbMessage& Award);
+	void OnAward(FGameplayTag Channel, const struct FLyraAccoladeNotification& Notification);
 	void RowReady(int64 Sequence, uint32 Generation, const FLyraAccoladeDefinitionRow* Row);
 	void Pump();
 	void EndCurrent();

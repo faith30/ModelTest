@@ -1,0 +1,2 @@
+[Adaptive Build] Excluded from ShooterCoreRuntime unity file: LyraAccoladeHostWidget.cpp, LyraAccoladeRelay.cpp, LyraAccoladeToast.cpp, AccoladeAimFireProbe.cpp, AccoladeTests.cpp
+Result: Succeeded

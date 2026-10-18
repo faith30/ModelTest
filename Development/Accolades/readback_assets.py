@@ -58,7 +58,7 @@ try:
                 if field=='Actions':
                     for action in values:
                         for sub in ['ComponentList','Widgets','Layout','RegistriesToAdd']:
-                            try: details[action.get_name()+'.'+sub]=str(action.get_editor_property(sub))
+                            try: details[action.get_name()+'.'+sub]=[v.export_text() if hasattr(v,'export_text') else str(v) for v in action.get_editor_property(sub)]
                             except: pass
             except: pass
         report['assets'][path]=details

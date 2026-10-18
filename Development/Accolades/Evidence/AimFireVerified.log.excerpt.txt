@@ -1,0 +1,22 @@
+[2026.10.18-04.17.23:122][  0]LogTemp: Display: AccoladeAimFireProbe scheduled normal weapon input
+[2026.10.18-04.17.23:666][ 11]LogLyraExperience: EXPERIENCE: OnExperienceLoadComplete(CurrentExperience = LyraExperienceDefinition:B_ShooterGame_Elimination, Server)
+[2026.10.18-04.17.57:635][390]LogTemp: Display: AccoladeAimFireProbe staged real enemy=B_Hero_ShooterMannequin_C_10
+[2026.10.18-04.17.57:863][403]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_10 health=100.0->82.0
+[2026.10.18-04.17.57:932][409]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_10 health=82.0->64.0
+[2026.10.18-04.17.58:129][426]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_10 health=64.0->46.0
+[2026.10.18-04.17.58:227][435]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_10 health=46.0->28.0
+[2026.10.18-04.17.58:332][444]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_10 health=28.0->10.0
+[2026.10.18-04.17.58:553][454]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_10 health=10.0->0.0
+[2026.10.18-04.17.58:553][454]LogTemp: Display: AccoladeAimFireProbe real score eliminations=1
+[2026.10.18-04.17.58:631][461]LogTemp: Display: AccoladeAimFireProbe staged real enemy=B_Hero_ShooterMannequin_C_15
+[2026.10.18-04.17.58:834][479]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_15 health=100.0->82.0
+[2026.10.18-04.17.58:931][488]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_15 health=82.0->64.0
+[2026.10.18-04.17.59:040][498]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_15 health=64.0->46.0
+[2026.10.18-04.17.59:236][516]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_15 health=46.0->28.0
+[2026.10.18-04.18.01:136][696]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_15 health=28.0->10.0
+[2026.10.18-04.18.01:196][702]LogTemp: Display: Accolade server award player=HUAQIJIANG-PC0-3C9A5 tag=Lyra.ShooterGame.Accolade.EliminationChain.2x mode=0 local=1
+[2026.10.18-04.18.01:234][705]LogTemp: Display: AccoladeAimFireProbe observed target=B_Hero_ShooterMannequin_C_15 health=10.0->0.0
+[2026.10.18-04.18.01:234][705]LogTemp: Display: AccoladeAimFireProbe real score eliminations=2
+[2026.10.18-04.18.01:272][707]LogTemp: Display: Accolade sound=sfx_KillingSpree_nl_meta_Preset audio_component=AudioComponent_195 playing=1
+[2026.10.18-04.18.01:272][707]LogTemp: Display: Accolade presented player=LyraPlayerState_0 tag=Lyra.ShooterGame.Accolade.EliminationChain.2x widget=W_AccoladeToast_C_0
+[2026.10.18-04.18.01:329][713]LogTemp: Display: AccoladeAimFireProbe finished weapon-input kills=2 goal=2

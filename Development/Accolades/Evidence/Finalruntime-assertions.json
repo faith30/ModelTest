@@ -1,0 +1,63 @@
+{
+  "kind": "runtime-log-assertions",
+  "checks": [
+    {
+      "name": "dedicated two actual connections",
+      "passed": true
+    },
+    {
+      "name": "dedicated real five rifle damage deaths",
+      "passed": true
+    },
+    {
+      "name": "dedicated no server HUD",
+      "passed": true
+    },
+    {
+      "name": "dedicated no loser HUD",
+      "passed": true
+    },
+    {
+      "name": "dedicated winner ordered exact four HUD notifications",
+      "passed": true
+    },
+    {
+      "name": "dedicated actual Toast widgets",
+      "passed": true
+    },
+    {
+      "name": "listen both real five-kill probes",
+      "passed": true
+    },
+    {
+      "name": "listen local award path",
+      "passed": true
+    },
+    {
+      "name": "listen remote award path",
+      "passed": true
+    },
+    {
+      "name": "listen host receives exact four own awards",
+      "passed": true
+    },
+    {
+      "name": "listen remote receives exact four own awards",
+      "passed": true
+    },
+    {
+      "name": "listen isolated local PlayerStates",
+      "passed": true
+    },
+    {
+      "name": "control points experience active",
+      "passed": true
+    },
+    {
+      "name": "control points full owner HUD path",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "limitations": "nullrhi/nosound; real rifle effect application, not manual firing; no screenshot/audio claims"
+}

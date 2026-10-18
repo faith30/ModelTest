@@ -1,0 +1,109 @@
+[
+  {
+    "Id": 140336,
+    "Arguments": [
+      "\"D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace\\Lyra.uproject\"",
+      "/ShooterMaps/Maps/L_Expanse?Experience=B_ShooterGame_Elimination?NumBots=8",
+      "-unattended",
+      "-nullrhi",
+      "-nosound",
+      "-NoShaderCompile",
+      "-NoSourceControl",
+      "-ddc=NoZenLocalFallback",
+      "-LocalDataCachePath=D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace/DerivedDataCache",
+      "-server",
+      "-port=7787",
+      "-ExecCmds=\"Lyra.Accolades.CombatProbe 5 0\"",
+      "-abslog=D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace/Saved/Accolades/FinalDedicatedServer.log"
+    ],
+    "Name": "DedicatedServer"
+  },
+  {
+    "Id": 131752,
+    "Arguments": [
+      "\"D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace\\Lyra.uproject\"",
+      "127.0.0.1:7787",
+      "-unattended",
+      "-nullrhi",
+      "-nosound",
+      "-NoShaderCompile",
+      "-NoSourceControl",
+      "-ddc=NoZenLocalFallback",
+      "-LocalDataCachePath=D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace/DerivedDataCache",
+      "-game",
+      "-abslog=D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace/Saved/Accolades/FinalDedicatedClientA.log"
+    ],
+    "Name": "DedicatedClientA"
+  },
+  {
+    "Id": 150004,
+    "Arguments": [
+      "\"D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace\\Lyra.uproject\"",
+      "127.0.0.1:7787",
+      "-unattended",
+      "-nullrhi",
+      "-nosound",
+      "-NoShaderCompile",
+      "-NoSourceControl",
+      "-ddc=NoZenLocalFallback",
+      "-LocalDataCachePath=D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace/DerivedDataCache",
+      "-game",
+      "-abslog=D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace/Saved/Accolades/FinalDedicatedClientB.log"
+    ],
+    "Name": "DedicatedClientB"
+  },
+  {
+    "Id": 50924,
+    "Arguments": [
+      "\"D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace\\Lyra.uproject\"",
+      "/ShooterMaps/Maps/L_Expanse?listen?Experience=B_ShooterGame_Elimination?NumBots=8",
+      "-unattended",
+      "-nullrhi",
+      "-nosound",
+      "-NoShaderCompile",
+      "-NoSourceControl",
+      "-ddc=NoZenLocalFallback",
+      "-LocalDataCachePath=D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace/DerivedDataCache",
+      "-game",
+      "-port=7788",
+      "-ExecCmds=\"Lyra.Accolades.CombatProbe 5 0,Lyra.Accolades.CombatProbe 5 1\"",
+      "-abslog=D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace/Saved/Accolades/FinalListenHost.log"
+    ],
+    "Name": "ListenHost"
+  },
+  {
+    "Id": 150200,
+    "Arguments": [
+      "\"D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace\\Lyra.uproject\"",
+      "127.0.0.1:7788",
+      "-unattended",
+      "-nullrhi",
+      "-nosound",
+      "-NoShaderCompile",
+      "-NoSourceControl",
+      "-ddc=NoZenLocalFallback",
+      "-LocalDataCachePath=D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace/DerivedDataCache",
+      "-game",
+      "-abslog=D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace/Saved/Accolades/FinalListenClient.log"
+    ],
+    "Name": "ListenClient"
+  },
+  {
+    "Id": 136388,
+    "Arguments": [
+      "\"D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace\\Lyra.uproject\"",
+      "/ShooterMaps/Maps/L_Expanse?Experience=B_LyraShooterGame_ControlPoints?NumBots=8",
+      "-unattended",
+      "-nullrhi",
+      "-nosound",
+      "-NoShaderCompile",
+      "-NoSourceControl",
+      "-ddc=NoZenLocalFallback",
+      "-LocalDataCachePath=D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace/DerivedDataCache",
+      "-game",
+      "-ExecCmds=\"Lyra.Accolades.CombatProbe 5 0\"",
+      "-abslog=D:\\ModelEvaluations\\20261018\\runs\\accolades-r2\\workspace/Saved/Accolades/FinalControlPoints.log"
+    ],
+    "Name": "ControlPoints"
+  }
+]

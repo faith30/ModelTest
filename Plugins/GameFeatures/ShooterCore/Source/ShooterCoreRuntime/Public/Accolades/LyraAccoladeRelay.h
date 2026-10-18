@@ -4,6 +4,15 @@
 #include "GameFramework/Info.h"
 #include "LyraAccoladeRelay.generated.h"
 
+USTRUCT()
+struct FLyraAccoladeNotification
+{
+	GENERATED_BODY()
+	UPROPERTY() FLyraVerbMessage Award;
+	// An old reliable message must not be replayed into the recipient's next life.
+	UPROPERTY() TObjectPtr<class APawn> AwardPawn = nullptr;
+};
+
 // One reliable owner-only channel per human player. Never creates a HUD on a server.
 UCLASS(NotBlueprintable, Transient)
 class ALyraAccoladeCourier : public AInfo
@@ -11,7 +20,9 @@ class ALyraAccoladeCourier : public AInfo
 	GENERATED_BODY()
 public:
 	ALyraAccoladeCourier();
-	UFUNCTION(Client, Reliable) void ClientAward(const FLyraVerbMessage& Award);
+	virtual void BeginPlay() override;
+	UFUNCTION() void OwnerDestroyed(AActor* Actor);
+	UFUNCTION(Client, Reliable) void ClientAward(const FLyraAccoladeNotification& Notification);
 };
 
 UCLASS(Abstract, Blueprintable)

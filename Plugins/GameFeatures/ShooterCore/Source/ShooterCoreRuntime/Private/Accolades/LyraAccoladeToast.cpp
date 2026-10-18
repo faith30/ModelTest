@@ -20,7 +20,11 @@ void ULyraAccoladeToast::Present(const FPendingAccoladeEntry& Entry)
 		else Icon->SetVisibility(ESlateVisibility::Collapsed);
 	}
 	SetRenderOpacity(0);
-	if (Entry.Sound) PlayingSound = UGameplayStatics::SpawnSound2D(this, Entry.Sound);
+	if (Entry.Sound)
+	{
+		PlayingSound = UGameplayStatics::SpawnSound2D(this, Entry.Sound);
+		UE_LOG(LogTemp, Display, TEXT("Accolade sound=%s audio_component=%s playing=%d"), *GetNameSafe(Entry.Sound), *GetNameSafe(PlayingSound), PlayingSound && PlayingSound->IsPlaying());
+	}
 }
 
 void ULyraAccoladeToast::NativeTick(const FGeometry& Geometry, float DeltaSeconds)

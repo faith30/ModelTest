@@ -281,11 +281,14 @@
         "CreateAccoladeWidget": [
           "CreateAccoladeWidget",
           "Return Node",
-          "PresentToast"
+          "Create Widget",
+          "GetOwningPlayer",
+          "Get ToastClass",
+          "AttachToast"
         ],
         "EventGraph": [
           "Event DestroyAccoladeWidget",
-          "RemoveToast"
+          "RemoveFromParent"
         ]
       }
     },
@@ -309,30 +312,78 @@
     },
     "/ShooterCore/Accolades/EAS_BasicShooterAcolades": {
       "Actions": "[\"/Script/GameFeatures.GameFeatureAction_AddComponents'/ShooterCore/Accolades/EAS_BasicShooterAcolades.EAS_BasicShooterAcolades:GameFeatureAction_AddComponents_0'\"]",
-      "GameFeatureAction_AddComponents_0.ComponentList": "[{}, {}, {}, {}]"
+      "GameFeatureAction_AddComponents_0.ComponentList": [
+        "(ActorClass=\"/Script/Engine.GameStateBase\",ComponentClass=\"/ShooterCore/Accolades/B_ElimChainProcessor.B_ElimChainProcessor_C\",bClientComponent=False,bServerComponent=True,AdditionFlags=0)",
+        "(ActorClass=\"/Script/Engine.GameStateBase\",ComponentClass=\"/ShooterCore/Accolades/B_ElimStreakProcessor.B_ElimStreakProcessor_C\",bClientComponent=False,bServerComponent=True,AdditionFlags=0)",
+        "(ActorClass=\"/Script/Engine.GameStateBase\",ComponentClass=\"/Script/ShooterCoreRuntime.AssistProcessor\",bClientComponent=False,bServerComponent=True,AdditionFlags=0)",
+        "(ActorClass=\"/Script/Engine.GameStateBase\",ComponentClass=\"/ShooterCore/Accolades/B_AccoladeRelay.B_AccoladeRelay_C\",bClientComponent=True,bServerComponent=True,AdditionFlags=0)"
+      ]
     },
     "/ShooterCore/Experiences/LAS_ShooterGame_StandardHUD": {
       "Actions": "[\"/Script/LyraGame.GameFeatureAction_AddWidgets'/ShooterCore/Experiences/LAS_ShooterGame_StandardHUD.LAS_ShooterGame_StandardHUD:GameFeatureAction_AddWidgets_0'\"]",
-      "GameFeatureAction_AddWidgets_0.Widgets": "[{}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}]",
-      "GameFeatureAction_AddWidgets_0.Layout": "[{}]"
+      "GameFeatureAction_AddWidgets_0.Widgets": [
+        "(WidgetClass=\"/ShooterCore/UserInterface/Notifications/EliminationFeed/W_EliminationFeed.W_EliminationFeed_C\",SlotID=(TagName=\"HUD.Slot.EliminationFeed\"))",
+        "(WidgetClass=\"/ShooterCore/UserInterface/HUD/W_QuickBar.W_QuickBar_C\",SlotID=(TagName=\"HUD.Slot.Equipment\"))",
+        "(WidgetClass=\"/ShooterCore/UserInterface/Notifications/Accolades/W_AccoladeHostWidget.W_AccoladeHostWidget_C\",SlotID=(TagName=\"HUD.Slot.TopAccolades\"))",
+        "(WidgetClass=\"/ShooterCore/UserInterface/HUD/W_WeaponReticleHost.W_WeaponReticleHost_C\",SlotID=(TagName=\"HUD.Slot.Reticle\"))",
+        "(WidgetClass=\"/Game/UI/PerfStats/W_PerfStatContainer_GraphOnly.W_PerfStatContainer_GraphOnly_C\",SlotID=(TagName=\"HUD.Slot.PerfStats.Graph\"))",
+        "(WidgetClass=\"/Game/UI/PerfStats/W_PerfStatContainer_TextOnly.W_PerfStatContainer_TextOnly_C\",SlotID=(TagName=\"HUD.Slot.PerfStats.Text\"))",
+        "(WidgetClass=\"/Game/UI/Hud/W_OnScreenJoystick_Left.W_OnScreenJoystick_Left_C\",SlotID=(TagName=\"HUD.Slot.LeftSideTouchInputs\"))",
+        "(WidgetClass=\"/Game/UI/Hud/W_OnScreenJoystick_Right.W_OnScreenJoystick_Right_C\",SlotID=(TagName=\"HUD.Slot.RightSideTouchInputs\"))",
+        "(WidgetClass=\"/ShooterCore/UserInterface/W_FireButton.W_FireButton_C\",SlotID=(TagName=\"HUD.Slot.RightSideTouchInputs\"))",
+        "(WidgetClass=\"/Game/UI/Hud/W_TouchRegion_Right.W_TouchRegion_Right_C\",SlotID=(TagName=\"HUD.Slot.RightSideTouchRegion\"))",
+        "(WidgetClass=\"/ShooterCore/Input/W_TouchRegion_Left.W_TouchRegion_Left_C\",SlotID=(TagName=\"HUD.Slot.LeftSideTouchRegion\"))"
+      ],
+      "GameFeatureAction_AddWidgets_0.Layout": [
+        "(LayoutClass=\"/ShooterCore/UserInterface/W_ShooterHUDLayout.W_ShooterHUDLayout_C\",LayerID=(TagName=\"UI.Layer.Game\"))"
+      ]
     },
     "/ShooterCore/ShooterCore": {
       "Actions": "[\"/Script/GameFeatures.GameFeatureAction_AddComponents'/ShooterCore/ShooterCore.ShooterCore:GameFeatureAction_AddComponents_0'\", \"/Script/GameFeatures.GameFeatureAction_DataRegistry'/ShooterCore/ShooterCore.ShooterCore:GameFeatureAction_DataRegistry_0'\", \"/Script/LyraGame.GameFeatureAction_AddGameplayCuePath'/ShooterCore/ShooterCore.ShooterCore:GameFeatureAction_AddGameplayCuePath_0'\", \"/Script/LyraGame.GameFeatureAction_AddInputContextMapping'/ShooterCore/ShooterCore.ShooterCore:GameFeatureAction_AddInputContextMapping_0'\"]",
-      "GameFeatureAction_AddComponents_0.ComponentList": "[{}, {}, {}, {}, {}, {}, {}]",
-      "GameFeatureAction_DataRegistry_0.RegistriesToAdd": "[\"/ShooterCore/Accolades/AccoladeDataRegistry.AccoladeDataRegistry\"]"
+      "GameFeatureAction_AddComponents_0.ComponentList": [
+        "(ActorClass=\"/Script/Engine.GameStateBase\",ComponentClass=\"/ShooterCore/Accolades/B_EliminationFeedRelay.B_EliminationFeedRelay_C\",bClientComponent=True,bServerComponent=True,AdditionFlags=0)",
+        "(ActorClass=\"/Script/LyraGame.LyraCharacter\",ComponentClass=\"/Script/LyraGame.LyraEquipmentManagerComponent\",bClientComponent=True,bServerComponent=True,AdditionFlags=0)",
+        "(ActorClass=\"/Script/LyraGame.LyraPlayerController\",ComponentClass=\"/Script/LyraGame.LyraIndicatorManagerComponent\",bClientComponent=True,bServerComponent=False,AdditionFlags=0)",
+        "(ActorClass=\"/Script/LyraGame.LyraPlayerController\",ComponentClass=\"/ShooterCore/Game/B_HandleShooterReplays.B_HandleShooterReplays_C\",bClientComponent=True,bServerComponent=False,AdditionFlags=0)",
+        "(ActorClass=\"/Script/Engine.Controller\",ComponentClass=\"/Script/LyraGame.LyraInventoryManagerComponent\",bClientComponent=True,bServerComponent=True,AdditionFlags=0)",
+        "(ActorClass=\"/Script/Engine.Controller\",ComponentClass=\"/Script/LyraGame.LyraWeaponStateComponent\",bClientComponent=True,bServerComponent=True,AdditionFlags=0)",
+        "(ActorClass=\"/Script/LyraGame.LyraGameState\",ComponentClass=\"/ShooterCore/Input/Components/B_AimAssistTargetManager.B_AimAssistTargetManager_C\",bClientComponent=True,bServerComponent=False,AdditionFlags=0)"
+      ],
+      "GameFeatureAction_DataRegistry_0.RegistriesToAdd": [
+        "<Object '/ShooterCore/Accolades/AccoladeDataRegistry.AccoladeDataRegistry' (0x00000210A6A29E00) Class 'DataRegistry'>"
+      ]
     },
     "/ShooterCore/Experiences/B_ShooterGame_Elimination": {
       "Actions": "[\"/Script/LyraGame.GameFeatureAction_AddAbilities'/ShooterCore/Experiences/B_ShooterGame_Elimination.Default__B_ShooterGame_Elimination_C:GameFeatureAction_AddAbilities_0'\", \"/Script/GameFeatures.GameFeatureAction_AddComponents'/ShooterCore/Experiences/B_ShooterGame_Elimination.Default__B_ShooterGame_Elimination_C:GameFeatureAction_AddComponents_0'\", \"/Script/LyraGame.GameFeatureAction_AddWidgets'/ShooterCore/Experiences/B_ShooterGame_Elimination.Default__B_ShooterGame_Elimination_C:GameFeatureAction_AddWidgets_1'\"]",
-      "GameFeatureAction_AddComponents_0.ComponentList": "[{}, {}, {}, {}, {}, {}]",
-      "GameFeatureAction_AddWidgets_1.Widgets": "[{}]",
-      "GameFeatureAction_AddWidgets_1.Layout": "[]",
+      "GameFeatureAction_AddComponents_0.ComponentList": [
+        "(ActorClass=\"/Script/LyraGame.LyraGameState\",ComponentClass=\"/ShooterCore/Elimination/B_TeamDeathMatchScoring.B_TeamDeathMatchScoring_C\",bClientComponent=True,bServerComponent=True,AdditionFlags=0)",
+        "(ActorClass=\"/Script/LyraGame.LyraGameState\",ComponentClass=\"/ShooterCore/Elimination/B_MusicManagerComponent_Elimination.B_MusicManagerComponent_Elimination_C\",bClientComponent=True,bServerComponent=False,AdditionFlags=0)",
+        "(ActorClass=\"/Script/LyraGame.LyraGameState\",ComponentClass=\"/ShooterCore/Bot/B_ShooterBotSpawner.B_ShooterBotSpawner_C\",bClientComponent=False,bServerComponent=True,AdditionFlags=0)",
+        "(ActorClass=\"/Script/LyraGame.LyraGameState\",ComponentClass=\"/ShooterCore/Game/B_TeamSetup_TwoTeams.B_TeamSetup_TwoTeams_C\",bClientComponent=False,bServerComponent=True,AdditionFlags=0)",
+        "(ActorClass=\"/Script/LyraGame.LyraGameState\",ComponentClass=\"/ShooterCore/Game/B_TeamSpawningRules.B_TeamSpawningRules_C\",bClientComponent=False,bServerComponent=True,AdditionFlags=0)",
+        "(ActorClass=\"/Script/Engine.Controller\",ComponentClass=\"/Game/Characters/Cosmetics/B_PickRandomCharacter.B_PickRandomCharacter_C\",bClientComponent=False,bServerComponent=True,AdditionFlags=0)"
+      ],
+      "GameFeatureAction_AddWidgets_1.Widgets": [
+        "(WidgetClass=\"/ShooterCore/Elimination/UI/W_ScoreWidget_Elimination.W_ScoreWidget_Elimination_C\",SlotID=(TagName=\"HUD.Slot.TeamScore\"))"
+      ],
+      "GameFeatureAction_AddWidgets_1.Layout": [],
       "ActionSets": "[\"/Script/LyraGame.LyraExperienceActionSet'/ShooterCore/Experiences/LAS_ShooterGame_SharedInput.LAS_ShooterGame_SharedInput'\", \"/Script/LyraGame.LyraExperienceActionSet'/ShooterCore/Experiences/LAS_ShooterGame_StandardComponents.LAS_ShooterGame_StandardComponents'\", \"/Script/LyraGame.LyraExperienceActionSet'/ShooterCore/Experiences/LAS_ShooterGame_StandardHUD.LAS_ShooterGame_StandardHUD'\", \"/Script/LyraGame.LyraExperienceActionSet'/ShooterCore/Accolades/EAS_BasicShooterAcolades.EAS_BasicShooterAcolades'\"]"
     },
     "/ShooterCore/Experiences/B_LyraShooterGame_ControlPoints": {
       "Actions": "[\"/Script/LyraGame.GameFeatureAction_AddWidgets'/ShooterCore/Experiences/B_LyraShooterGame_ControlPoints.Default__B_LyraShooterGame_ControlPoints_C:GameFeatureAction_AddWidgets_0'\", \"/Script/LyraGame.GameFeatureAction_AddAbilities'/ShooterCore/Experiences/B_LyraShooterGame_ControlPoints.Default__B_LyraShooterGame_ControlPoints_C:GameFeatureAction_AddAbilities_0'\", \"/Script/GameFeatures.GameFeatureAction_AddComponents'/ShooterCore/Experiences/B_LyraShooterGame_ControlPoints.Default__B_LyraShooterGame_ControlPoints_C:GameFeatureAction_AddComponents_0'\"]",
-      "GameFeatureAction_AddWidgets_0.Widgets": "[{}, {}]",
-      "GameFeatureAction_AddWidgets_0.Layout": "[]",
-      "GameFeatureAction_AddComponents_0.ComponentList": "[{}, {}, {}, {}, {}, {}]",
+      "GameFeatureAction_AddWidgets_0.Widgets": [
+        "(WidgetClass=\"/ShooterCore/ControlPoint/UI/W_CPScoreWidget.W_CPScoreWidget_C\",SlotID=(TagName=\"HUD.Slot.TeamScore\"))",
+        "(WidgetClass=\"/ShooterCore/ControlPoint/UI/W_ControlPointStatusWidget.W_ControlPointStatusWidget_C\",SlotID=(TagName=\"HUD.Slot.ModeStatus\"))"
+      ],
+      "GameFeatureAction_AddWidgets_0.Layout": [],
+      "GameFeatureAction_AddComponents_0.ComponentList": [
+        "(ActorClass=\"/Script/LyraGame.LyraGameState\",ComponentClass=\"/ShooterCore/ControlPoint/B_ControlPointScoring.B_ControlPointScoring_C\",bClientComponent=True,bServerComponent=True,AdditionFlags=0)",
+        "(ActorClass=\"/Script/LyraGame.LyraGameState\",ComponentClass=\"/ShooterCore/ControlPoint/B_MusicManagerComponent_ControlPoint.B_MusicManagerComponent_ControlPoint_C\",bClientComponent=True,bServerComponent=False,AdditionFlags=0)",
+        "(ActorClass=\"/Script/LyraGame.LyraGameState\",ComponentClass=\"/ShooterCore/ControlPoint/AI/B_ShooterBotSpawner_ControlPoint.B_ShooterBotSpawner_ControlPoint_C\",bClientComponent=False,bServerComponent=True,AdditionFlags=0)",
+        "(ActorClass=\"/Script/LyraGame.LyraGameState\",ComponentClass=\"/ShooterCore/Game/B_TeamSetup_TwoTeams.B_TeamSetup_TwoTeams_C\",bClientComponent=False,bServerComponent=True,AdditionFlags=0)",
+        "(ActorClass=\"/Script/LyraGame.LyraGameState\",ComponentClass=\"/ShooterCore/Game/B_TeamSpawningRules.B_TeamSpawningRules_C\",bClientComponent=False,bServerComponent=True,AdditionFlags=0)",
+        "(ActorClass=\"/Script/Engine.Controller\",ComponentClass=\"/Game/Characters/Cosmetics/B_PickRandomCharacter.B_PickRandomCharacter_C\",bClientComponent=False,bServerComponent=True,AdditionFlags=0)"
+      ],
       "ActionSets": "[\"/Script/LyraGame.LyraExperienceActionSet'/ShooterCore/Experiences/LAS_ShooterGame_SharedInput.LAS_ShooterGame_SharedInput'\", \"/Script/LyraGame.LyraExperienceActionSet'/ShooterCore/Experiences/LAS_ShooterGame_StandardComponents.LAS_ShooterGame_StandardComponents'\", \"/Script/LyraGame.LyraExperienceActionSet'/ShooterCore/Experiences/LAS_ShooterGame_StandardHUD.LAS_ShooterGame_StandardHUD'\", \"/Script/LyraGame.LyraExperienceActionSet'/ShooterCore/Accolades/EAS_BasicShooterAcolades.EAS_BasicShooterAcolades'\"]"
     }
   },
@@ -683,7 +734,7 @@
   ],
   "registry": {
     "type": "Accolades",
-    "source": "<Object '/ShooterCore/Accolades/DT_BasicShooterAccolades.DT_BasicShooterAccolades' (0x000002C5F7792580) Class 'DataTable'>"
+    "source": "<Object '/ShooterCore/Accolades/DT_BasicShooterAccolades.DT_BasicShooterAccolades' (0x0000021014FF1380) Class 'DataTable'>"
   },
   "complete": true
 }

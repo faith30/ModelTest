@@ -1,5 +1,6 @@
 #include "Accolades/LyraAccoladeHostWidget.h"
 #include "Accolades/LyraAccoladeToast.h"
+#include "Accolades/LyraAccoladeRelay.h"
 #include "Messages/LyraVerbMessage.h"
 #include "GameFramework/PlayerController.h"
 #include "GameFramework/PlayerState.h"
@@ -14,6 +15,8 @@
 void ULyraAccoladeHostWidget::NativeConstruct()
 {
 	Super::NativeConstruct();
+	bConstructed = false;
+	if (GetWorld()) GetWorld()->GetTimerManager().ClearTimer(PumpTimer);
 	Listener.Unregister();
 	ResetPresentation();
 	APlayerController* PC = GetOwningPlayer();
@@ -60,10 +63,12 @@ void ULyraAccoladeHostWidget::EndCurrent()
 	CurrentUntil = 0;
 }
 
-void ULyraAccoladeHostWidget::OnAward(FGameplayTag Channel, const FLyraVerbMessage& Award)
+void ULyraAccoladeHostWidget::OnAward(FGameplayTag Channel, const FLyraAccoladeNotification& Notification)
 {
+	const FLyraVerbMessage& Award = Notification.Award;
 	APlayerController* PC = GetOwningPlayer();
 	if (!bConstructed || !PC || !PC->PlayerState || Award.Target != PC->PlayerState || !Award.Verb.IsValid()) return;
+	if (PC->GetPawn() != Notification.AwardPawn) return;
 	if (LastPawn != PC->GetPawn()) { ResetPresentation(); LastPawn = PC->GetPawn(); }
 	FPendingAccoladeEntry Entry;
 	Entry.Sequence = ++NextSequence;
@@ -154,6 +159,11 @@ void ULyraAccoladeHostWidget::Pump()
 UUserWidget* ULyraAccoladeHostWidget::PresentToast(const FPendingAccoladeEntry& Entry)
 {
 	UUserWidget* Widget = ToastClass ? CreateWidget<UUserWidget>(GetOwningPlayer(), ToastClass) : nullptr;
+	return AttachToast(Widget, Entry);
+}
+
+UUserWidget* ULyraAccoladeHostWidget::AttachToast(UUserWidget* Widget, const FPendingAccoladeEntry& Entry)
+{
 	UPanelWidget* Panel = Cast<UPanelWidget>(GetWidgetFromName(TEXT("AccoladePanel")));
 	if (Widget && Panel)
 	{
