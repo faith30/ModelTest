@@ -14,6 +14,7 @@ enum EPhysicalSurface : int;
 
 class AActor;
 class UAudioComponent;
+class UAnimNotify;
 class ULyraContextEffectsLibrary;
 class UNiagaraComponent;
 class USceneComponent;
@@ -58,6 +59,17 @@ class ULyraContextEffectsSubsystem : public UWorldSubsystem
 	GENERATED_BODY()
 	
 public:
+	/** Editor/runtime helper that resolves a registered tag without relying on text import. */
+	UFUNCTION(BlueprintPure, Category = "ContextEffects")
+	static UE_API FGameplayTag ResolveContextEffectsTag(FName TagName);
+	UFUNCTION(BlueprintPure, Category = "ContextEffects")
+	static UE_API FGameplayTagContainer ResolveContextEffectsTags(const TArray<FName>& TagNames);
+#if WITH_EDITOR
+	/** Sets the parameters on a notify created by an Animation Modifier graph. */
+	UFUNCTION(BlueprintCallable, Category = "ContextEffects")
+	static UE_API void ConfigureContextEffectsNotify(UAnimNotify* Notify, FName EffectTagName, FName SocketName);
+#endif
+
 	/** */
 	UFUNCTION(BlueprintCallable, Category = "ContextEffects")
 	UE_API void SpawnContextEffects(
