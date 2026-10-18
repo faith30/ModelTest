@@ -12,9 +12,9 @@ for entry in scope['asset_shell_plan']:
     path=root/entry['path']; data=path.read_bytes()
     checks.append({'name':'real saved package '+entry['path'],'passed':len(data)>512 and not data.startswith(b'version https://git-lfs')})
     assets.append({'path':entry['path'],'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()})
-check=subprocess.run(['git','diff','--check'],cwd=root,text=True,capture_output=True)
+check=subprocess.run(['git','diff',baseline,'--check'],cwd=root,text=True,capture_output=True)
 checks.append({'name':'git diff --check','passed':check.returncode==0,'output':check.stdout+check.stderr})
 report={'kind':'static-delivery-check-not-runtime','baseline_commit':baseline,'head':git('rev-parse','HEAD'),'checks':checks,'assets':assets,'passed':all(c['passed'] for c in checks)}
-(root/'Development/Accolades/Evidence/delivery-check.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
+(root/'Development/Accolades/Evidence/delivery-check.json').write_bytes(json.dumps(report,indent=2).encode('utf-8'))
 print(json.dumps(report,indent=2))
 raise SystemExit(0 if report['passed'] else 1)

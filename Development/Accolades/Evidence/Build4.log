@@ -81,7 +81,7 @@ Generated code is up to date.
 Building LyraEditor...
 ===== Toolchain Information =====
 Using ISPC compiler (C:\Users\huaqijiang\Documents\Study\UE5\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
-  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
 Using Visual Studio 14.44.35222 toolchain (C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
 [Adaptive Build] Excluded from ShooterCoreRuntime unity file: LyraAccoladeHostWidget.cpp, LyraAccoladeRelay.cpp, LyraAccoladeToast.cpp, ElimChainProcessor.cpp, ElimStreakProcessor.cpp, AccoladeCombatProbe.cpp, AccoladeTests.cpp
 =================================

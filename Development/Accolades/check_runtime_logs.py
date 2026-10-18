@@ -30,6 +30,6 @@ cp=log('ControlPoints')
 check('control points experience active','OnExperienceLoadComplete(CurrentExperience = LyraExperienceDefinition:B_LyraShooterGame_ControlPoints' in cp)
 check('control points full owner HUD path',[x[1] for x in presentations(cp)]==tags)
 report={'kind':'runtime-log-assertions','checks':results,'passed':all(x['passed'] for x in results),'limitations':'nullrhi/nosound; real rifle effect application, not manual firing; no screenshot/audio claims'}
-(root/('Development/Accolades/Evidence/'+prefix+'runtime-assertions.json')).write_text(json.dumps(report,indent=2),encoding='utf-8')
+(root/('Development/Accolades/Evidence/'+prefix+'runtime-assertions.json')).write_bytes(json.dumps(report,indent=2).encode('utf-8'))
 print(json.dumps(report,indent=2))
 raise SystemExit(0 if report['passed'] else 1)

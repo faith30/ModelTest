@@ -15,8 +15,8 @@ for name in names:
     (out/(name+'.gz')).write_bytes(gzip.compress(raw,mtime=0))
     lines=raw.decode('utf-8',errors='replace').splitlines()
     selected=[s for s in lines if any(k in s for k in ['Accolade server award','Accolade presented','Accolade sound','AccoladeCombatProbe','AccoladeAimFireProbe','Test Completed.','tests performed.','Result:','Fatal error:','Join succeeded:','OnExperienceLoadComplete'])]
-    (out/(name+'.excerpt.txt')).write_text('\n'.join(selected)+'\n',encoding='utf-8')
+    (out/(name+'.excerpt.txt')).write_bytes(('\n'.join(s.rstrip() for s in selected)+'\n').encode('utf-8'))
     manifest[name]={'sha256':hashlib.sha256(raw).hexdigest(),'bytes':len(raw),'excerpt_lines':len(selected)}
 for name in ['asset-readback.json','asset-authoring.json','Final-processes.json']:
-    if (source/name).exists(): (out/name).write_bytes((source/name).read_bytes())
-(out/'manifest.json').write_text(json.dumps(manifest,indent=2),encoding='utf-8')
+    if (source/name).exists(): (out/name).write_bytes((source/name).read_text(encoding='utf-8-sig').encode('utf-8'))
+(out/'manifest.json').write_bytes(json.dumps(manifest,indent=2).encode('utf-8'))
