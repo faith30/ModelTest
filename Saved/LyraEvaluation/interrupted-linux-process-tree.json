@@ -1,0 +1,194 @@
+[
+  {
+    "ProcessId": 140652,
+    "ParentProcessId": 89740,
+    "Name": "dotnet.exe",
+    "CommandLine": "dotnet  AutomationTool.dll BuildCookRun -project=C:\\Users\\huaqijiang\\.codex\\worktrees\\lyra-remote-evaluation\\ModelTest\\Lyra.uproject -target=LyraServer -nop4 -server -noclient -serverplatform=Linux -serverconfig=Development -build -cook -stage -pak -archive -archivedirectory=D:\\ModelTest\\Saved\\LyraEvaluation\\LinuxCandidate-3daa3a3 -MapsToCook=/Engine/Maps/Entry+/Game/DefaultGameData \"-AdditionalCookerOptions=-CookSkipRequests -unattended -nullrhi -nosound\" -ini:Engine:[/Script/EngineSettings.GameMapsSettings]:GameInstanceClass=/Script/LyraGame.LyraGameInstance -ini:Engine:[/Script/EngineSettings.GameMapsSettings]:GlobalDefaultGameMode=/Script/Engine.GameModeBase -ini:Engine:[/Script/EngineSettings.GameMapsSettings]:GlobalDefaultServerGameMode=/Script/Engine.GameModeBase -ubtargs=-MaxParallelActions=12 -utf8output -unattended"
+  },
+  {
+    "ProcessId": 118324,
+    "ParentProcessId": 140652,
+    "Name": "dotnet.exe",
+    "CommandLine": "\"C:\\Users\\huaqijiang\\Documents\\Study\\UE5\\Engine\\Binaries\\ThirdParty\\DotNet\\10.0\\win-x64\\dotnet.exe\" \"C:\\Users\\huaqijiang\\Documents\\Study\\UE5\\Engine\\Binaries\\DotNET\\UnrealBuildTool\\UnrealBuildTool.dll\" -Target=\"LyraEditor Win64 Development -Project=C:\\Users\\huaqijiang\\.codex\\worktrees\\lyra-remote-evaluation\\ModelTest\\Lyra.uproject\" -Target=\"ShaderCompileWorker Win64 Development -Project=C:\\Users\\huaqijiang\\.codex\\worktrees\\lyra-remote-evaluation\\ModelTest\\Lyra.uproject\" -Target=\"UnrealPak Win64 Development -Project=C:\\Users\\huaqijiang\\.codex\\worktrees\\lyra-remote-evaluation\\ModelTest\\Lyra.uproject\" -Target=\"LyraServer Linux Development -Project=C:\\Users\\huaqijiang\\.codex\\worktrees\\lyra-remote-evaluation\\ModelTest\\Lyra.uproject  -remoteini=\\\"C:\\Users\\huaqijiang\\.codex\\worktrees\\lyra-remote-evaluation\\ModelTest\\\"  -MaxParallelActions=12 -ini:Engine:[/Script/EngineSettings.GameMapsSettings]:GameInstanceClass=/Script/LyraGame.LyraGameInstance -ini:Engine:[/Script/EngineSettings.GameMapsSettings]:GlobalDefaultGameMode=/Script/Engine.GameModeBase -ini:Engine:[/Script/EngineSettings.GameMapsSettings]:GlobalDefaultServerGameMode=/Script/Engine.GameModeBase \" -log=\"C:\\Users\\huaqijiang\\Documents\\Study\\UE5\\Engine\\Programs\\AutomationTool\\Saved\\Logs\\UBA-LyraEditor-Win64-Development.txt\""
+  },
+  {
+    "ProcessId": 114052,
+    "ParentProcessId": 118324,
+    "Name": "conhost.exe",
+    "CommandLine": "\\??\\C:\\windows\\system32\\conhost.exe 0x4"
+  },
+  {
+    "ProcessId": 37892,
+    "ParentProcessId": 38444,
+    "Name": "UnrealEditor.exe",
+    "CommandLine": "\"C:\\Users\\huaqijiang\\Documents\\Study\\UE5\\Engine\\Binaries\\Win64\\UnrealEditor.exe\" D:\\ModelEvaluations\\20261018\\runs\\context-effects-r1\\workspace\\Lyra.uproject -EnablePlugins=PythonScriptPlugin -ExecutePythonScript=D:\\ModelEvaluations\\20261018\\runs\\context-effects-r1\\workspace/Benchmarks/context-effects/scripts/runtime_pie.py -unattended -d3d11 -sm5 -windowed -ResX=1280 -ResY=720 -NoSplash -NoSourceControl -ddc=NoZenLocalFallback -LocalDataCachePath=D:\\ModelEvaluations\\20261018\\runs\\context-effects-r1\\workspace/DerivedDataCache -abslog=D:\\ModelEvaluations\\20261018\\runs\\context-effects-r1\\workspace/Benchmarks/context-effects/evidence/runtime-pie.log"
+  },
+  {
+    "ProcessId": 111292,
+    "ParentProcessId": 37892,
+    "Name": "ShaderCompileWorker.exe",
+    "CommandLine": "\"C:/Users/huaqijiang/Documents/Study/UE5/Engine/Binaries/Win64/ShaderCompileWorker.exe\" \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Saved/BenchmarkTemp/UnrealShaderWorkingDir/65988E434982C99E2F7A4BB1838BFA99/0/\" 37892 0 WorkerInputOnly.in WorkerOutputOnly.out -communicatethroughfile  -TimeToLive=20.000000 -Multiprocess -nothreading"
+  },
+  {
+    "ProcessId": 20980,
+    "ParentProcessId": 37892,
+    "Name": "ShaderCompileWorker.exe",
+    "CommandLine": "\"C:/Users/huaqijiang/Documents/Study/UE5/Engine/Binaries/Win64/ShaderCompileWorker.exe\" \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Saved/BenchmarkTemp/UnrealShaderWorkingDir/65988E434982C99E2F7A4BB1838BFA99/1/\" 37892 1 WorkerInputOnly.in WorkerOutputOnly.out -communicatethroughfile  -TimeToLive=20.000000 -Multiprocess -nothreading"
+  },
+  {
+    "ProcessId": 117908,
+    "ParentProcessId": 37892,
+    "Name": "ShaderCompileWorker.exe",
+    "CommandLine": "\"C:/Users/huaqijiang/Documents/Study/UE5/Engine/Binaries/Win64/ShaderCompileWorker.exe\" \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Saved/BenchmarkTemp/UnrealShaderWorkingDir/65988E434982C99E2F7A4BB1838BFA99/2/\" 37892 2 WorkerInputOnly.in WorkerOutputOnly.out -communicatethroughfile  -TimeToLive=20.000000 -Multiprocess -nothreading"
+  },
+  {
+    "ProcessId": 72796,
+    "ParentProcessId": 37892,
+    "Name": "ShaderCompileWorker.exe",
+    "CommandLine": "\"C:/Users/huaqijiang/Documents/Study/UE5/Engine/Binaries/Win64/ShaderCompileWorker.exe\" \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Saved/BenchmarkTemp/UnrealShaderWorkingDir/65988E434982C99E2F7A4BB1838BFA99/3/\" 37892 3 WorkerInputOnly.in WorkerOutputOnly.out -communicatethroughfile  -TimeToLive=20.000000 -Multiprocess -nothreading"
+  },
+  {
+    "ProcessId": 117664,
+    "ParentProcessId": 37892,
+    "Name": "ShaderCompileWorker.exe",
+    "CommandLine": "\"C:/Users/huaqijiang/Documents/Study/UE5/Engine/Binaries/Win64/ShaderCompileWorker.exe\" \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Saved/BenchmarkTemp/UnrealShaderWorkingDir/65988E434982C99E2F7A4BB1838BFA99/4/\" 37892 4 WorkerInputOnly.in WorkerOutputOnly.out -communicatethroughfile  -TimeToLive=20.000000 -Multiprocess -nothreading"
+  },
+  {
+    "ProcessId": 85392,
+    "ParentProcessId": 37892,
+    "Name": "ShaderCompileWorker.exe",
+    "CommandLine": "\"C:/Users/huaqijiang/Documents/Study/UE5/Engine/Binaries/Win64/ShaderCompileWorker.exe\" \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Saved/BenchmarkTemp/UnrealShaderWorkingDir/65988E434982C99E2F7A4BB1838BFA99/5/\" 37892 5 WorkerInputOnly.in WorkerOutputOnly.out -communicatethroughfile  -TimeToLive=20.000000 -Multiprocess -nothreading"
+  },
+  {
+    "ProcessId": 46732,
+    "ParentProcessId": 37892,
+    "Name": "ShaderCompileWorker.exe",
+    "CommandLine": "\"C:/Users/huaqijiang/Documents/Study/UE5/Engine/Binaries/Win64/ShaderCompileWorker.exe\" \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Saved/BenchmarkTemp/UnrealShaderWorkingDir/65988E434982C99E2F7A4BB1838BFA99/6/\" 37892 6 WorkerInputOnly.in WorkerOutputOnly.out -communicatethroughfile  -TimeToLive=20.000000 -Multiprocess -nothreading"
+  },
+  {
+    "ProcessId": 144988,
+    "ParentProcessId": 37892,
+    "Name": "ShaderCompileWorker.exe",
+    "CommandLine": "\"C:/Users/huaqijiang/Documents/Study/UE5/Engine/Binaries/Win64/ShaderCompileWorker.exe\" \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Saved/BenchmarkTemp/UnrealShaderWorkingDir/65988E434982C99E2F7A4BB1838BFA99/7/\" 37892 7 WorkerInputOnly.in WorkerOutputOnly.out -communicatethroughfile  -TimeToLive=20.000000 -Multiprocess -nothreading"
+  },
+  {
+    "ProcessId": 62868,
+    "ParentProcessId": 37892,
+    "Name": "ShaderCompileWorker.exe",
+    "CommandLine": "\"C:/Users/huaqijiang/Documents/Study/UE5/Engine/Binaries/Win64/ShaderCompileWorker.exe\" \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Saved/BenchmarkTemp/UnrealShaderWorkingDir/65988E434982C99E2F7A4BB1838BFA99/8/\" 37892 8 WorkerInputOnly.in WorkerOutputOnly.out -communicatethroughfile  -TimeToLive=20.000000 -Multiprocess -nothreading"
+  },
+  {
+    "ProcessId": 144452,
+    "ParentProcessId": 37892,
+    "Name": "ShaderCompileWorker.exe",
+    "CommandLine": "\"C:/Users/huaqijiang/Documents/Study/UE5/Engine/Binaries/Win64/ShaderCompileWorker.exe\" \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Saved/BenchmarkTemp/UnrealShaderWorkingDir/65988E434982C99E2F7A4BB1838BFA99/9/\" 37892 9 WorkerInputOnly.in WorkerOutputOnly.out -communicatethroughfile  -TimeToLive=20.000000 -Multiprocess -nothreading"
+  },
+  {
+    "ProcessId": 109964,
+    "ParentProcessId": 37892,
+    "Name": "ShaderCompileWorker.exe",
+    "CommandLine": "\"C:/Users/huaqijiang/Documents/Study/UE5/Engine/Binaries/Win64/ShaderCompileWorker.exe\" \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Saved/BenchmarkTemp/UnrealShaderWorkingDir/65988E434982C99E2F7A4BB1838BFA99/10/\" 37892 10 WorkerInputOnly.in WorkerOutputOnly.out -communicatethroughfile  -TimeToLive=20.000000 -Multiprocess -nothreading"
+  },
+  {
+    "ProcessId": 145536,
+    "ParentProcessId": 37892,
+    "Name": "ShaderCompileWorker.exe",
+    "CommandLine": "\"C:/Users/huaqijiang/Documents/Study/UE5/Engine/Binaries/Win64/ShaderCompileWorker.exe\" \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Saved/BenchmarkTemp/UnrealShaderWorkingDir/65988E434982C99E2F7A4BB1838BFA99/11/\" 37892 11 WorkerInputOnly.in WorkerOutputOnly.out -communicatethroughfile  -TimeToLive=20.000000 -Multiprocess -nothreading"
+  },
+  {
+    "ProcessId": 122128,
+    "ParentProcessId": 37892,
+    "Name": "ShaderCompileWorker.exe",
+    "CommandLine": "\"C:/Users/huaqijiang/Documents/Study/UE5/Engine/Binaries/Win64/ShaderCompileWorker.exe\" \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Saved/BenchmarkTemp/UnrealShaderWorkingDir/65988E434982C99E2F7A4BB1838BFA99/12/\" 37892 12 WorkerInputOnly.in WorkerOutputOnly.out -communicatethroughfile  -TimeToLive=20.000000 -Multiprocess -nothreading"
+  },
+  {
+    "ProcessId": 110960,
+    "ParentProcessId": 37892,
+    "Name": "ShaderCompileWorker.exe",
+    "CommandLine": "\"C:/Users/huaqijiang/Documents/Study/UE5/Engine/Binaries/Win64/ShaderCompileWorker.exe\" \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Saved/BenchmarkTemp/UnrealShaderWorkingDir/65988E434982C99E2F7A4BB1838BFA99/13/\" 37892 13 WorkerInputOnly.in WorkerOutputOnly.out -communicatethroughfile  -TimeToLive=20.000000 -Multiprocess -nothreading"
+  },
+  {
+    "ProcessId": 7708,
+    "ParentProcessId": 37892,
+    "Name": "ShaderCompileWorker.exe",
+    "CommandLine": "\"C:/Users/huaqijiang/Documents/Study/UE5/Engine/Binaries/Win64/ShaderCompileWorker.exe\" \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Saved/BenchmarkTemp/UnrealShaderWorkingDir/65988E434982C99E2F7A4BB1838BFA99/14/\" 37892 14 WorkerInputOnly.in WorkerOutputOnly.out -communicatethroughfile  -TimeToLive=20.000000 -Multiprocess -nothreading"
+  },
+  {
+    "ProcessId": 150032,
+    "ParentProcessId": 37892,
+    "Name": "ShaderCompileWorker.exe",
+    "CommandLine": "\"C:/Users/huaqijiang/Documents/Study/UE5/Engine/Binaries/Win64/ShaderCompileWorker.exe\" \"D:/ModelEvaluations/20261018/runs/context-effects-r1/workspace/Saved/BenchmarkTemp/UnrealShaderWorkingDir/65988E434982C99E2F7A4BB1838BFA99/15/\" 37892 15 WorkerInputOnly.in WorkerOutputOnly.out -communicatethroughfile  -TimeToLive=20.000000 -Multiprocess -nothreading"
+  },
+  {
+    "ProcessId": 138416,
+    "ParentProcessId": 118324,
+    "Name": "clang++.exe",
+    "CommandLine": "\"D:\\ModelTest\\Saved\\LyraEvaluation\\Toolchains\\v26_clang-20.1.8-rockylinux8\\x86_64-unknown-linux-gnu\\bin\\clang++.exe\" @\"C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Linux/x64/LyraServer/Development/Engine/Module.Engine.15.cpp.o.rsp\""
+  },
+  {
+    "ProcessId": 38444,
+    "ParentProcessId": 118324,
+    "Name": "clang++.exe",
+    "CommandLine": "\"D:\\ModelTest\\Saved\\LyraEvaluation\\Toolchains\\v26_clang-20.1.8-rockylinux8\\x86_64-unknown-linux-gnu\\bin\\clang++.exe\" @\"C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Linux/x64/LyraServer/Development/Engine/Module.Engine.17.cpp.o.rsp\""
+  },
+  {
+    "ProcessId": 59604,
+    "ParentProcessId": 118324,
+    "Name": "clang++.exe",
+    "CommandLine": "\"D:\\ModelTest\\Saved\\LyraEvaluation\\Toolchains\\v26_clang-20.1.8-rockylinux8\\x86_64-unknown-linux-gnu\\bin\\clang++.exe\" @\"C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Linux/x64/LyraServer/Development/Engine/Module.Engine.20.cpp.o.rsp\""
+  },
+  {
+    "ProcessId": 63016,
+    "ParentProcessId": 118324,
+    "Name": "clang++.exe",
+    "CommandLine": "\"D:\\ModelTest\\Saved\\LyraEvaluation\\Toolchains\\v26_clang-20.1.8-rockylinux8\\x86_64-unknown-linux-gnu\\bin\\clang++.exe\" @\"C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Linux/x64/LyraServer/Development/Engine/Module.Engine.21.cpp.o.rsp\""
+  },
+  {
+    "ProcessId": 149532,
+    "ParentProcessId": 118324,
+    "Name": "clang++.exe",
+    "CommandLine": "\"D:\\ModelTest\\Saved\\LyraEvaluation\\Toolchains\\v26_clang-20.1.8-rockylinux8\\x86_64-unknown-linux-gnu\\bin\\clang++.exe\" @\"C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Linux/x64/LyraServer/Development/Engine/Module.Engine.23.cpp.o.rsp\""
+  },
+  {
+    "ProcessId": 120104,
+    "ParentProcessId": 118324,
+    "Name": "clang++.exe",
+    "CommandLine": "\"D:\\ModelTest\\Saved\\LyraEvaluation\\Toolchains\\v26_clang-20.1.8-rockylinux8\\x86_64-unknown-linux-gnu\\bin\\clang++.exe\" @\"C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Linux/x64/LyraServer/Development/Engine/Module.Engine.24.cpp.o.rsp\""
+  },
+  {
+    "ProcessId": 104628,
+    "ParentProcessId": 118324,
+    "Name": "clang++.exe",
+    "CommandLine": "\"D:\\ModelTest\\Saved\\LyraEvaluation\\Toolchains\\v26_clang-20.1.8-rockylinux8\\x86_64-unknown-linux-gnu\\bin\\clang++.exe\" @\"C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Linux/x64/LyraServer/Development/Engine/Module.Engine.25.cpp.o.rsp\""
+  },
+  {
+    "ProcessId": 134676,
+    "ParentProcessId": 118324,
+    "Name": "clang++.exe",
+    "CommandLine": "\"D:\\ModelTest\\Saved\\LyraEvaluation\\Toolchains\\v26_clang-20.1.8-rockylinux8\\x86_64-unknown-linux-gnu\\bin\\clang++.exe\" @\"C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Linux/x64/LyraServer/Development/Engine/Module.Engine.26.cpp.o.rsp\""
+  },
+  {
+    "ProcessId": 78776,
+    "ParentProcessId": 118324,
+    "Name": "clang++.exe",
+    "CommandLine": "\"D:\\ModelTest\\Saved\\LyraEvaluation\\Toolchains\\v26_clang-20.1.8-rockylinux8\\x86_64-unknown-linux-gnu\\bin\\clang++.exe\" @\"C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Linux/x64/LyraServer/Development/Engine/Module.Engine.27.cpp.o.rsp\""
+  },
+  {
+    "ProcessId": 124508,
+    "ParentProcessId": 118324,
+    "Name": "clang++.exe",
+    "CommandLine": "\"D:\\ModelTest\\Saved\\LyraEvaluation\\Toolchains\\v26_clang-20.1.8-rockylinux8\\x86_64-unknown-linux-gnu\\bin\\clang++.exe\" @\"C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Linux/x64/LyraServer/Development/Engine/Module.Engine.28.cpp.o.rsp\""
+  },
+  {
+    "ProcessId": 144728,
+    "ParentProcessId": 118324,
+    "Name": "clang++.exe",
+    "CommandLine": "\"D:\\ModelTest\\Saved\\LyraEvaluation\\Toolchains\\v26_clang-20.1.8-rockylinux8\\x86_64-unknown-linux-gnu\\bin\\clang++.exe\" @\"C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Linux/x64/LyraServer/Development/Engine/Module.Engine.29.cpp.o.rsp\""
+  },
+  {
+    "ProcessId": 141760,
+    "ParentProcessId": 118324,
+    "Name": "clang++.exe",
+    "CommandLine": "\"D:\\ModelTest\\Saved\\LyraEvaluation\\Toolchains\\v26_clang-20.1.8-rockylinux8\\x86_64-unknown-linux-gnu\\bin\\clang++.exe\" @\"C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Linux/x64/LyraServer/Development/Engine/Module.Engine.3.cpp.o.rsp\""
+  }
+]

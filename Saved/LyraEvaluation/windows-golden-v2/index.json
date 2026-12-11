@@ -1,0 +1,673 @@
+﻿{
+	"devices": [
+		{
+			"deviceName": "HUAQIJIANG-PC0",
+			"instance": "DAF6BF424DD12CFB924F7DA5F0F9B776",
+			"instanceName": "HUAQIJIANG-PC0-120968",
+			"platform": "WindowsEditor",
+			"oSVersion": "Windows 11 (23H2) [10.0.22631.6199] ",
+			"model": "Default",
+			"gPU": "Microsoft Remote Display Adapter",
+			"cPUModel": "AMD Ryzen Threadripper PRO 5955WX 16-Cores     ",
+			"rAMInGB": 128,
+			"renderMode": "SM6",
+			"rHI": "",
+			"appInstanceLog": ""
+		}
+	],
+	"reportCreatedOn": "2026.10.18-04.43.32",
+	"succeeded": 23,
+	"succeededWithWarnings": 0,
+	"failed": 0,
+	"notRun": 0,
+	"inProcess": 0,
+	"totalDuration": 0.22249390184879303,
+	"comparisonExported": false,
+	"comparisonExportDirectory": "",
+	"tests": [
+		{
+			"testDisplayName": "DirectFinished",
+			"fullTestPath": "Lyra.Benchmark.Death.ASCNull.DirectFinished",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.011703401803970337,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=ASCNull.DirectFinished State=2 Started=1 Finished=1 Dying=0 Dead=0 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "DuplicateMethods",
+			"fullTestPath": "Lyra.Benchmark.Death.ASCNull.DuplicateMethods",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.0081885010004043579,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=ASCNull.DuplicateMethods State=2 Started=1 Finished=1 Dying=0 Dead=0 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FinishBeforeStart",
+			"fullTestPath": "Lyra.Benchmark.Death.ASCNull.FinishBeforeStart",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.0099125988781452179,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=ASCNull.FinishBeforeStart State=0 Started=0 Finished=0 Dying=0 Dead=0 ForceNetUpdate=0 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "LocalSequence",
+			"fullTestPath": "Lyra.Benchmark.Death.ASCNull.LocalSequence",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.0086511000990867615,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=ASCNull.LocalSequence State=2 Started=1 Finished=1 Dying=0 Dead=0 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "PredictionAhead",
+			"fullTestPath": "Lyra.Benchmark.Death.ASCNull.PredictionAhead",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.011087201535701752,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=ASCNull.PredictionAhead State=2 Started=1 Finished=1 Dying=0 Dead=0 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "AfterPrematureFinish",
+			"fullTestPath": "Lyra.Benchmark.Death.DirectFinished.AfterPrematureFinish",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.0065944008529186249,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=DirectFinished.AfterPrematureFinish State=2 Started=1 Finished=1 Dying=1 Dead=1 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "DuplicateFinishedSnapshot",
+			"fullTestPath": "Lyra.Benchmark.Death.DirectFinished.DuplicateFinishedSnapshot",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.0093567967414855957,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=DirectFinished.DuplicateFinishedSnapshot State=2 Started=1 Finished=1 Dying=1 Dead=1 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "SkipStartedNotification",
+			"fullTestPath": "Lyra.Benchmark.Death.DirectFinished.SkipStartedNotification",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.009563099592924118,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=DirectFinished.SkipStartedNotification State=2 Started=1 Finished=1 Dying=1 Dead=1 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "ThenDuplicateMethods",
+			"fullTestPath": "Lyra.Benchmark.Death.DirectFinished.ThenDuplicateMethods",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.010026700794696808,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=DirectFinished.ThenDuplicateMethods State=2 Started=1 Finished=1 Dying=1 Dead=1 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "DuplicateFinish",
+			"fullTestPath": "Lyra.Benchmark.Death.Idempotence.DuplicateFinish",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.0096983015537261963,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=Idempotence.DuplicateFinish State=2 Started=1 Finished=1 Dying=1 Dead=1 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "DuplicateStart",
+			"fullTestPath": "Lyra.Benchmark.Death.Idempotence.DuplicateStart",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.0097358003258705139,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=Idempotence.DuplicateStart State=1 Started=1 Finished=0 Dying=1 Dead=0 ForceNetUpdate=1 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FinishBeforeStart",
+			"fullTestPath": "Lyra.Benchmark.Death.Idempotence.FinishBeforeStart",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.0099170990288257599,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=Idempotence.FinishBeforeStart State=0 Started=0 Finished=0 Dying=0 Dead=0 ForceNetUpdate=0 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "RepeatedSequence",
+			"fullTestPath": "Lyra.Benchmark.Death.Idempotence.RepeatedSequence",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.010003600269556046,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=Idempotence.RepeatedSequence State=2 Started=1 Finished=1 Dying=1 Dead=1 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "StartAfterFinished",
+			"fullTestPath": "Lyra.Benchmark.Death.Idempotence.StartAfterFinished",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.010037899017333984,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=Idempotence.StartAfterFinished State=2 Started=1 Finished=1 Dying=1 Dead=1 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FinishedReceivesNotDead",
+			"fullTestPath": "Lyra.Benchmark.Death.PredictionAhead.FinishedReceivesNotDead",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.010037198662757874,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=PredictionAhead.FinishedReceivesNotDead State=2 Started=1 Finished=1 Dying=1 Dead=1 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FinishedReceivesStarted",
+			"fullTestPath": "Lyra.Benchmark.Death.PredictionAhead.FinishedReceivesStarted",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.0099504999816417694,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=PredictionAhead.FinishedReceivesStarted State=2 Started=1 Finished=1 Dying=1 Dead=1 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "RepeatedOlderState",
+			"fullTestPath": "Lyra.Benchmark.Death.PredictionAhead.RepeatedOlderState",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.0090260989964008331,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=PredictionAhead.RepeatedOlderState State=1 Started=1 Finished=0 Dying=1 Dead=0 ForceNetUpdate=1 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "StartedReceivesNotDead",
+			"fullTestPath": "Lyra.Benchmark.Death.PredictionAhead.StartedReceivesNotDead",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.0098770968616008759,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=PredictionAhead.StartedReceivesNotDead State=1 Started=1 Finished=0 Dying=1 Dead=0 ForceNetUpdate=1 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "TwoOlderStates",
+			"fullTestPath": "Lyra.Benchmark.Death.PredictionAhead.TwoOlderStates",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.0097970999777317047,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=PredictionAhead.TwoOlderStates State=2 Started=1 Finished=1 Dying=1 Dead=1 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "LocalStartReplicatedFinish",
+			"fullTestPath": "Lyra.Benchmark.Death.StepSequence.LocalStartReplicatedFinish",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.01121000200510025,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=StepSequence.LocalStartReplicatedFinish State=2 Started=1 Finished=1 Dying=1 Dead=1 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "ReplicatedStart",
+			"fullTestPath": "Lyra.Benchmark.Death.StepSequence.ReplicatedStart",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.0089135020971298218,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=StepSequence.ReplicatedStart State=1 Started=1 Finished=0 Dying=1 Dead=0 ForceNetUpdate=1 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "ReplicatedStartAndFinish",
+			"fullTestPath": "Lyra.Benchmark.Death.StepSequence.ReplicatedStartAndFinish",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.0093208998441696167,
+			"dateTime": "2026.10.18-04.43.31",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=StepSequence.ReplicatedStartAndFinish State=2 Started=1 Finished=1 Dying=1 Dead=1 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.31"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "ReplicatedStartLocalFinish",
+			"fullTestPath": "Lyra.Benchmark.Death.StepSequence.ReplicatedStartLocalFinish",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"DAF6BF424DD12CFB924F7DA5F0F9B776"
+			],
+			"duration": 0.0098849982023239136,
+			"dateTime": "2026.10.18-04.43.32",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "[LyraDeathBenchmark] Case=StepSequence.ReplicatedStartLocalFinish State=2 Started=1 Finished=1 Dying=1 Dead=1 ForceNetUpdate=2 Passed=true",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.10.18-04.43.32"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		}
+	]
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "format": "tar.gz",
+  "root": "LinuxServer",
+  "chunk_size": 1024,
+  "parts": [
+    {
+      "name": "runtime.tar.gz.part0000",
+      "size": 1024,
+      "sha256": "01e67ec7c54b5790cb15a48ad3b0d852c52d4adf9dedd4d19f86a952aba817cb"
+    },
+    {
+      "name": "runtime.tar.gz.part0001",
+      "size": 1024,
+      "sha256": "0b5f80d8e6da37e5036b3f60d968eade4245a3ce5c2a2b7b7b1ca592b341fcf8"
+    },
+    {
+      "name": "runtime.tar.gz.part0002",
+      "size": 1024,
+      "sha256": "e5e6c9ea2af95621c05fc10090bfbb2f8fdbade293c6788eade0194ddc9d371e"
+    },
+    {
+      "name": "runtime.tar.gz.part0003",
+      "size": 1024,
+      "sha256": "1bc3c73281accab8e6d04844c66855d90402f852127d08f83609f185875416d4"
+    },
+    {
+      "name": "runtime.tar.gz.part0004",
+      "size": 1024,
+      "sha256": "3a9e096f2875bb7f8a647faf7a67e2f51245d53d2846a617c0748b396236be65"
+    },
+    {
+      "name": "runtime.tar.gz.part0005",
+      "size": 1024,
+      "sha256": "080a43b392a0e5476465c8b357489c309039c02c8f3c9f0a249b76fb5b506bd3"
+    },
+    {
+      "name": "runtime.tar.gz.part0006",
+      "size": 253,
+      "sha256": "3676db1de1db04d166d5d4a3c0410ba80943e8449b43183e7344fdc2ce87d799"
+    }
+  ],
+  "archive_size": 6397,
+  "archive_sha256": "6a53295fc6d3e4a8b828034a5d6fcd3b28d6f5f8d62fb4d4ed714e8767b9e579",
+  "file_count": 3,
+  "unpacked_size": 6040,
+  "files": [
+    {
+      "path": "Lyra/Binaries/Linux/LyraServer",
+      "size": 6004,
+      "mode": 493,
+      "sha256": "42904d515c2c60893c2725fa85edfa1a99090c2f606e00252bb50b9ee6368813"
+    },
+    {
+      "path": "Lyra/Binaries/Linux/LyraServer.debug",
+      "size": 14,
+      "mode": 420,
+      "sha256": "becc67d1a78d540e1b6dcc86fe5c3839eb50c6bef065e845ae7d715bf7a5eed9"
+    },
+    {
+      "path": "LyraServer.sh",
+      "size": 22,
+      "mode": 420,
+      "sha256": "3ab9f954e88d36b7dd4e4d07f010d4dbe7bcbb5899b38945a22de7673444b68c"
+    }
+  ],
+  "excluded_saved_files": [
+    {
+      "path": "Saved/Logs/old.log",
+      "size": 22
+    }
+  ],
+  "sidecars": {
+    "run_linux.py": {
+      "size": 19267,
+      "sha256": "4755b05ce39df05b74a32da9916618c4d23e37516ef663c2e60dae5a92234e35"
+    },
+    "score_ue_report.py": {
+      "size": 14851,
+      "sha256": "fd5601aecc2c4722dd64d649749e4b3d56fd1e1125888712ba911d0b88c3ca06"
+    },
+    "extract_runtime.py": {
+      "size": 8205,
+      "sha256": "1a9748134ebfb1db4734e7a6253c8e15dfcf2f93539b55b7468128e35dd32c65"
+    },
+    "build-manifest.json": {
+      "size": 187,
+      "sha256": "c53d0b9186a0b88f3e9da512cce0edb8977041c5a0b4b771b9e68bddc24b699f"
+    },
+    ".gitattributes": {
+      "size": 98,
+      "sha256": "fa8e28462b75659458077960acf23dad9642216bf596db4809781497082e48b9"
+    }
+  }
+}

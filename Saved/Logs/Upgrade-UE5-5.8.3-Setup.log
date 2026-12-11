@@ -1,0 +1,6 @@
+Checking dependencies...
+Unhandled exception. System.UnauthorizedAccessException: Access to the path 'C:\Users\huaqijiang\Documents\Study\UE5\Engine\Binaries\ThirdParty\DotNet\8.0.412\win-x64\dotnet.exe' is denied.
+   at GitDependencies.Program.SafeDeleteFile(String FileName)
+   at GitDependencies.Program.UpdateWorkingTree(Boolean bDryRun, String RootPath, HashSet`1 ExcludeFolders, Int32 NumThreads, Double HttpTimeoutMultiplier, Int32 MaxRetries, Uri Proxy, OverwriteMode Overwrite, String CachePath, Single CacheSizeMultiplier, Int32 CacheDays)
+   at GitDependencies.Program.Main(String[] Args)
+Press any key to continue . . . 

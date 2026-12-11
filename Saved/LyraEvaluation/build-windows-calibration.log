@@ -1,0 +1,125 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+UnrealBuildTool is up-to-date
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" LyraEditor Win64 Development -Project=C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject -WaitMutex -NoHotReloadFromIDE -MaxParallelActions=12
+Log file: C:\Users\huaqijiang\Documents\Study\UE5\Engine\Programs\UnrealBuildTool\Log.txt
+Executing up to 12 actions based on MaxProcessorCount override
+Using 'git status' to determine working set for adaptive non-unity build (C:\Users\huaqijiang\Documents\Study\UE5).
+Using 'git status' to determine working set for adaptive non-unity build (C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest).
+Creating makefile for LyraEditor (no existing makefile)
+UbaServer - Listening on 0.0.0.0:1345
+Compiling GameFeaturePlugins in branch UE5
+UHT compiled-in object format Default
+Building LyraEditor...
+===== Toolchain Information =====
+Using ISPC compiler (C:\Users\huaqijiang\Documents\Study\UE5\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.44.35222 toolchain (C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from LyraGame unity file: LyraDeathAutomationTest.cpp, LyraDeathTestTypes.cpp
+=================================
+Using Unreal Build Accelerator local executor to run 77 action(s)
+  CPU 16 physical cores, 32 logical cores
+  Memory 127.85 GB physical, 75.99 GB/135.85 GB committed
+  UBA Storage capacity 40 GB
+[1/77] Compile [x64] Module.GameplayMessageRuntime.cpp
+[2/77] Link [x64] UnrealEditor-GameplayMessageRuntime.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/GameplayMessageRouter/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameplayMessageRuntime/UnrealEditor-GameplayMessageRuntime.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/GameplayMessageRouter/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameplayMessageRuntime/UnrealEditor-GameplayMessageRuntime.exp
+[3/77] Compile [x64] Module.AsyncMixin.cpp
+[4/77] Link [x64] UnrealEditor-AsyncMixin.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/AsyncMixin/Intermediate/Build/Win64/x64/UnrealEditor/Development/AsyncMixin/UnrealEditor-AsyncMixin.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/AsyncMixin/Intermediate/Build/Win64/x64/UnrealEditor/Development/AsyncMixin/UnrealEditor-AsyncMixin.exp
+[5/77] Compile [x64] Module.LyraGame.4.cpp
+[6/77] Link [x64] UnrealEditor-GameplayMessageRuntime.dll
+[7/77] Compile [x64] Module.CommonLoadingScreen.cpp
+[8/77] Link [x64] UnrealEditor-CommonLoadingScreen.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/CommonLoadingScreen/Intermediate/Build/Win64/x64/UnrealEditor/Development/CommonLoadingScreen/UnrealEditor-CommonLoadingScreen.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/CommonLoadingScreen/Intermediate/Build/Win64/x64/UnrealEditor/Development/CommonLoadingScreen/UnrealEditor-CommonLoadingScreen.exp
+[9/77] Compile [x64] LyraDeathAutomationTest.cpp
+[10/77] Compile [x64] LyraDeathTestTypes.cpp
+[11/77] Link [x64] UnrealEditor-AsyncMixin.dll
+[12/77] Link [x64] UnrealEditor-CommonLoadingScreen.dll
+[13/77] Compile [x64] Module.CommonUser.cpp
+[14/77] Link [x64] UnrealEditor-CommonUser.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/CommonUser/Intermediate/Build/Win64/x64/UnrealEditor/Development/CommonUser/UnrealEditor-CommonUser.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/CommonUser/Intermediate/Build/Win64/x64/UnrealEditor/Development/CommonUser/UnrealEditor-CommonUser.exp
+[15/77] Compile [x64] AssetTypeActions_LyraContextEffectsLibrary.cpp
+[16/77] Compile [x64] Module.ModularGameplayActors.cpp
+[17/77] Link [x64] UnrealEditor-ModularGameplayActors.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/ModularGameplayActors/Intermediate/Build/Win64/x64/UnrealEditor/Development/ModularGameplayActors/UnrealEditor-ModularGameplayActors.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/ModularGameplayActors/Intermediate/Build/Win64/x64/UnrealEditor/Development/ModularGameplayActors/UnrealEditor-ModularGameplayActors.exp
+[18/77] Compile [x64] Module.CommonGame.cpp
+[19/77] Link [x64] UnrealEditor-CommonGame.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/CommonGame/Intermediate/Build/Win64/x64/UnrealEditor/Development/CommonGame/UnrealEditor-CommonGame.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/CommonGame/Intermediate/Build/Win64/x64/UnrealEditor/Development/CommonGame/UnrealEditor-CommonGame.exp
+[20/77] Compile [x64] Module.GameSubtitles.cpp
+[21/77] Link [x64] UnrealEditor-GameSubtitles.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/GameSubtitles/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameSubtitles/UnrealEditor-GameSubtitles.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/GameSubtitles/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameSubtitles/UnrealEditor-GameSubtitles.exp
+[22/77] Link [x64] UnrealEditor-CommonUser.dll
+[23/77] Link [x64] UnrealEditor-ModularGameplayActors.dll
+[24/77] Link [x64] UnrealEditor-CommonGame.dll
+[25/77] Link [x64] UnrealEditor-GameSubtitles.dll
+[26/77] Compile [x64] Module.UIExtension.cpp
+[27/77] Link [x64] UnrealEditor-UIExtension.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/UIExtension/Intermediate/Build/Win64/x64/UnrealEditor/Development/UIExtension/UnrealEditor-UIExtension.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/UIExtension/Intermediate/Build/Win64/x64/UnrealEditor/Development/UIExtension/UnrealEditor-UIExtension.exp
+[28/77] Link [x64] UnrealEditor-UIExtension.dll
+[29/77] Compile [x64] CreateRedirectorPackage.cpp
+[30/77] Compile [x64] ContentValidationCommandlet.cpp
+[31/77] Compile [x64] DiffCollectionReferenceSupport.cpp
+[32/77] Compile [x64] CheckChaosMeshCollision.cpp
+[33/77] Compile [x64] EditorValidator_Blueprints.cpp
+[34/77] Compile [x64] EditorValidator.cpp
+UbaSessionServer - Had to retry for 15 seconds to open file C:\Users\huaqijiang\Documents\Study\UE5\Engine\Binaries\Win64\UnrealEditor-NetCore.dll for write (because it was being used - C:\Users\huaqijiang\Documents\Study\UE5\Engine\Binaries\Win64\UnrealEditor-Cmd.exe)
+[35/77] Compile [x64] EditorValidator_Load.cpp
+[36/77] Link [x64] UnrealEditor-NetCore.dll
+[37/77] Compile [x64] EditorValidator_MaterialFunctions.cpp
+[38/77] Compile [x64] Module.GameSettings.cpp
+[39/77] Link [x64] UnrealEditor-GameSettings.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/GameSettings/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameSettings/UnrealEditor-GameSettings.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/GameSettings/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameSettings/UnrealEditor-GameSettings.exp
+[40/77] Compile [x64] EditorValidator_SourceControl.cpp
+[41/77] Compile [x64] GameEditorStyle.cpp
+[42/77] Compile [x64] LyraContextEffectsLibraryFactory.cpp
+[43/77] WriteMetadata UnrealEditor.version (LyraEditor) [NoUba]
+[44/77] Link [x64] UnrealEditor-GameSettings.dll
+[45/77] Compile [x64] Module.LyraEditor.gen.cpp
+[46/77] Compile [x64] LyraEditorEngine.cpp
+[47/77] Compile [x64] PerModuleInline.gen.cpp
+[48/77] Compile [x64] Module.CommonStartupLoadingScreen.cpp
+[49/77] Link [x64] UnrealEditor-CommonStartupLoadingScreen.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/CommonStartupLoadingScreen/Intermediate/Build/Win64/x64/UnrealEditor/Development/CommonStartupLoadingScreen/UnrealEditor-CommonStartupLoadingScreen.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/CommonStartupLoadingScreen/Intermediate/Build/Win64/x64/UnrealEditor/Development/CommonStartupLoadingScreen/UnrealEditor-CommonStartupLoadingScreen.exp
+[50/77] Compile [x64] LyraEditor.cpp
+[51/77] Link [x64] UnrealEditor-LyraEditor.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Win64/x64/UnrealEditor/Development/LyraEditor/UnrealEditor-LyraEditor.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Win64/x64/UnrealEditor/Development/LyraEditor/UnrealEditor-LyraEditor.exp
+[52/77] Link [x64] UnrealEditor-CommonStartupLoadingScreen.dll
+[53/77] Compile [x64] Module.LyraExtTool.cpp
+[54/77] Link [x64] UnrealEditor-LyraExtTool.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/LyraExtTool/Intermediate/Build/Win64/x64/UnrealEditor/Development/LyraExtTool/UnrealEditor-LyraExtTool.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/LyraExtTool/Intermediate/Build/Win64/x64/UnrealEditor/Development/LyraExtTool/UnrealEditor-LyraExtTool.exp
+[55/77] Compile [x64] Module.GameplayMessageNodes.cpp
+[56/77] Link [x64] UnrealEditor-GameplayMessageNodes.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/GameplayMessageRouter/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameplayMessageNodes/UnrealEditor-GameplayMessageNodes.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/GameplayMessageRouter/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameplayMessageNodes/UnrealEditor-GameplayMessageNodes.exp
+[57/77] Link [x64] UnrealEditor-LyraExtTool.dll
+[58/77] Compile [x64] Module.TopDownArenaRuntime.cpp
+[59/77] Link [x64] UnrealEditor-TopDownArenaRuntime.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/GameFeatures/TopDownArena/Intermediate/Build/Win64/x64/UnrealEditor/Development/TopDownArenaRuntime/UnrealEditor-TopDownArenaRuntime.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/GameFeatures/TopDownArena/Intermediate/Build/Win64/x64/UnrealEditor/Development/TopDownArenaRuntime/UnrealEditor-TopDownArenaRuntime.exp
+[60/77] Link [x64] UnrealEditor-GameplayMessageNodes.dll
+[61/77] Compile [x64] Module.PocketWorlds.cpp
+[62/77] Link [x64] UnrealEditor-PocketWorlds.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/PocketWorlds/Intermediate/Build/Win64/x64/UnrealEditor/Development/PocketWorlds/UnrealEditor-PocketWorlds.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/PocketWorlds/Intermediate/Build/Win64/x64/UnrealEditor/Development/PocketWorlds/UnrealEditor-PocketWorlds.exp
+[63/77] Link [x64] UnrealEditor-PocketWorlds.dll
+[64/77] Compile [x64] Module.ShooterCoreRuntime.cpp
+[65/77] Link [x64] UnrealEditor-ShooterCoreRuntime.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/GameFeatures/ShooterCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/ShooterCoreRuntime/UnrealEditor-ShooterCoreRuntime.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/GameFeatures/ShooterCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/ShooterCoreRuntime/UnrealEditor-ShooterCoreRuntime.exp
+[66/77] Compile [x64] Module.ShooterTestsRuntime.cpp
+[67/77] Link [x64] UnrealEditor-ShooterTestsRuntime.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/GameFeatures/ShooterTests/Intermediate/Build/Win64/x64/UnrealEditor/Development/ShooterTestsRuntime/UnrealEditor-ShooterTestsRuntime.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Plugins/GameFeatures/ShooterTests/Intermediate/Build/Win64/x64/UnrealEditor/Development/ShooterTestsRuntime/UnrealEditor-ShooterTestsRuntime.exp
+[68/77] Compile [x64] Module.LyraGame.1.cpp
+[69/77] Compile [x64] Module.LyraGame.2.cpp
+[70/77] Compile [x64] Module.LyraGame.3.cpp
+[71/77] Link [x64] UnrealEditor-LyraGame.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Win64/x64/UnrealEditor/Development/LyraGame/UnrealEditor-LyraGame.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Win64/x64/UnrealEditor/Development/LyraGame/UnrealEditor-LyraGame.exp
+[72/77] Link [x64] UnrealEditor-ShooterTestsRuntime.dll
+[73/77] Link [x64] UnrealEditor-LyraEditor.dll
+[74/77] Link [x64] UnrealEditor-TopDownArenaRuntime.dll
+[75/77] Link [x64] UnrealEditor-ShooterCoreRuntime.dll
+[76/77] Link [x64] UnrealEditor-LyraGame.dll
+[77/77] WriteMetadata LyraEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 39.32 seconds
+Output binary: C:\Users\huaqijiang\Documents\Study\UE5\Engine\Binaries\Win64\UnrealEditor.exe
+
+Result: Succeeded
+Total execution time: 47.65 seconds
+Trace written to file C:\Users\huaqijiang\Documents\Study\UE5\Engine\Programs\UnrealBuildTool\Trace.uba with size 28.0kb

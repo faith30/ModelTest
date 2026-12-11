@@ -1,0 +1,1206 @@
+Log started at 10/18/2026 12:49:58 (2026-10-18T04:49:58Z)
+No project argument provided while trying to parse Project File. Attempting fallback parsing to attempt to find a Project File.
+-Target argument detected in original command line args. Will attempt to subparse in search of ProjectFile.
+Resolved project argument C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject to C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject
+-Target argument detected in original command line args. Will attempt to subparse in search of ProjectFile.
+Resolved project argument C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject to C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject
+-Target argument detected in original command line args. Will attempt to subparse in search of ProjectFile.
+Resolved project argument C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject to C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject
+-Target argument detected in original command line args. Will attempt to subparse in search of ProjectFile.
+Resolved project argument C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject to C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject
+Resolved project argument C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject to C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Lyra.uproject through -Target resolution.
+No config file at C:\Users\huaqijiang\Documents\Study\UE5\Engine\Restricted\NotForLicensees\Programs\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\ProgramData\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\huaqijiang\AppData\Local\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\huaqijiang\Documents\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Configuration will be read from:
+  C:\Users\huaqijiang\Documents\Study\UE5\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
+  C:\Users\huaqijiang\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Intermediate\Build\XmlConfigCache.bin): C:\Users\huaqijiang\Documents\Study\UE5\Engine\Saved\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Intermediate\Build\XmlConfigCache.bin): C:\Users\huaqijiang\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Intermediate\Build\XmlConfigCache.bin): C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Saved\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Intermediate\Build\XmlConfigCache.bin): C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\UnrealBuildTool.Env.BuildConfiguration.xml
+Log file: C:\Users\huaqijiang\Documents\Study\UE5\Engine\Programs\AutomationTool\Saved\Logs\UBA-LyraEditor-Win64-Development.txt
+
+Setting temp directory to 'C:\Users\huaqijiang\AppData\Local\Temp\UnrealBuildTool\28800c49'
+    Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+Unable to find valid SDK(s) for Android:
+  Found Sdk Version, MinRequired=r27c, MaxRequired=r29.
+  Found AutoSdk Version, Required=r27c.
+        Registering build platform: Android - buildable: False
+    Registering build platform: UnrealBuildTool.IOSPlatformFactory
+Unable to find valid SDK(s) for IOS:
+  Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+  Found AutoSdk Version, Required=26.1.1.
+        Registering build platform: IOS - buildable: False
+    Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+Linux Installed SDK(s): Version_Sdk=v26_clang-20.1.8-rockylinux8, CurrentVersion_Sdk=v26_clang-20.1.8-rockylinux8, Version_AutoSdk=v26_clang-20.1.8-rockylinux8, CurrentVersion_AutoSdk=
+        Registering build platform: Linux - buildable: True
+LinuxArm64 Installed SDK(s): Version_Sdk=v26_clang-20.1.8-rockylinux8, CurrentVersion_Sdk=v26_clang-20.1.8-rockylinux8, Version_AutoSdk=v26_clang-20.1.8-rockylinux8, CurrentVersion_AutoSdk=
+        Registering build platform: LinuxArm64 - buildable: True
+    Registering build platform: UnrealBuildTool.MacPlatformFactory
+Unable to find valid SDK(s) for Mac:
+  Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+  Found AutoSdk Version, Required=26.1.1.
+        Registering build platform: Mac - buildable: False
+    Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+Unable to find valid SDK(s) for TVOS:
+  Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+  Found AutoSdk Version, Required=26.1.1.
+        Registering build platform: TVOS - buildable: False
+    Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (1)
+Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (2)
+Found Windows 10 SDK version 10.0.18362.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.18362.0 at C:\Program Files (x86)\Windows Kits\10
+Found Windows 10 SDK version 10.0.19041.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.19041.0 at C:\Program Files (x86)\Windows Kits\10
+Found Windows 10 SDK version 10.0.22621.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.22621.0 at C:\Program Files (x86)\Windows Kits\10
+Found Windows 10 SDK version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
+Win64 Installed SDK(s): MinVersion_Sdk=10.0.19041.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.22621.0, Version_AutoSdk=10.0.22621.0, CurrentVersion_AutoSdk=
+        Registering build platform: Win64 - buildable: True
+    Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+        Registering build platform: VisionOS - buildable: False
+Command line: C:\Users\huaqijiang\Documents\Study\UE5\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll "-Target=LyraEditor Win64 Development -Project=C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject" "-Target=ShaderCompileWorker Win64 Development -Project=C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject" "-Target=UnrealPak Win64 Development -Project=C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject" "-Target=LyraServer Linux Development -Project=C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject  -remoteini=\"C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\"  -MaxParallelActions=12 -ini:Engine:[/Script/EngineSettings.GameMapsSettings]:GameInstanceClass=/Script/LyraGame.LyraGameInstance -ini:Engine:[/Script/EngineSettings.GameMapsSettings]:GlobalDefaultGameMode=/Script/Engine.GameModeBase -ini:Engine:[/Script/EngineSettings.GameMapsSettings]:GlobalDefaultServerGameMode=/Script/Engine.GameModeBase " -log=C:\Users\huaqijiang\Documents\Study\UE5\Engine\Programs\AutomationTool\Saved\Logs\UBA-LyraEditor-Win64-Development.txt
+Executing up to 12 actions based on MaxProcessorCount override
+Using 'git status' to determine working set for adaptive non-unity build (C:\Users\huaqijiang\Documents\Study\UE5).
+Using 'git status' to determine working set for adaptive non-unity build (C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest).
+Creating makefile for UnrealPak (no existing makefile)
+Creating makefile for ShaderCompileWorker (no existing makefile)
+Creating makefile for LyraServer (no existing makefile)
+Ignoring unknown platform 'XB1' (referenced via a project's plugin descriptor for 'PlayFabParty')
+Ignoring unknown platform 'XSX' (referenced via a project's plugin descriptor for 'PlayFabParty')
+Ignoring unknown platform 'WinGDK' (referenced via a project's plugin descriptor for 'PlayFabParty')
+Ignoring unknown platform 'WinGDK' (referenced via a project's plugin descriptor for 'XInputDevice')
+Ignoring unknown platform 'WinGDK' (referenced via a project's plugin descriptor for 'GameInputWindows')
+UbaStorageServer - Database loaded from C:\ProgramData\Epic\UnrealBuildAccelerator\cas\casdb (v32) in 3ms (contained 0 entries estimated to 0b)
+UbaServer - Listening on 0.0.0.0:1345
+Compiling GameFeaturePlugins in branch UE5
+ConfigureGameFeaturePlugins() has decided to ignore feature ShooterCore
+ConfigureGameFeaturePlugins() has decided to ignore feature ShooterExplorer
+ConfigureGameFeaturePlugins() has decided to ignore feature ShooterMaps
+ConfigureGameFeaturePlugins() has decided to ignore feature ShooterTests
+ConfigureGameFeaturePlugins() has decided to ignore feature TopDownArena
+ConfigureGameFeaturePlugins() has decided to ignore feature ShooterCore
+ConfigureGameFeaturePlugins() has decided to ignore feature ShooterExplorer
+ConfigureGameFeaturePlugins() has decided to ignore feature ShooterMaps
+ConfigureGameFeaturePlugins() has decided to ignore feature ShooterTests
+ConfigureGameFeaturePlugins() has decided to ignore feature TopDownArena
+Platform SDK Linux 'Version_Sdk=v26_clang-20.1.8-rockylinux8, CurrentVersion_Sdk=, Version_AutoSdk=v26_clang-20.1.8-rockylinux8, CurrentVersion_AutoSdk=' has been modified to 'Version_Sdk=v26_clang-20.1.8-rockylinux8, CurrentVersion_Sdk=v26_clang-20.1.8-rockylinux8, Version_AutoSdk=v26_clang-20.1.8-rockylinux8, CurrentVersion_AutoSdk=' since makefile was written.
+Invalidating makefile for LyraEditor (Platform SDK Linux modified)
+Compiler: C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\cl.exe
+Compiler: C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\cl.exe
+Linker: C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\link.exe
+Library Manager: C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\link.exe
+Resource Compiler: C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\rc.exe
+Linker: C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\link.exe
+Resource Converter: C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\cvtres.exe
+Library Manager: C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\link.exe
+Resource Compiler: C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\rc.exe
+Resource Converter: C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\cvtres.exe
+Compiler: C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\cl.exe
+Linker: C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\link.exe
+Library Manager: C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\link.exe
+Resource Compiler: C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\rc.exe
+Resource Converter: C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\cvtres.exe
+Using EngineIncludeOrderVersion.Unreal5_8 for target UnrealPak.Target.cs
+Using EngineIncludeOrderVersion.Unreal5_8 for target ShaderCompileWorker.Target.cs
+Using EngineIncludeOrderVersion.Unreal5_8 for target LyraEditor.Target.cs
+Building ShaderCompileWorker - ShaderCompileWorker - Win64 - Development
+Building UnrealPak - UnrealPak - Win64 - Development
+VerseVMBytecodeGenerator.Generate, generating CPP headers in: 'C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\ShaderCompileWorker\Inc\CoreUObject\VerseVMBytecode'
+VerseVMBytecodeGenerator.Generate, generating CPP headers in: 'C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\UnrealPak\Inc\CoreUObject\VerseVMBytecode'
+	Writing out generated header file. Changed:False Path:'C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\ShaderCompileWorker\Inc\CoreUObject\VerseVMBytecode\VVMBytecodeOps.gen.h'
+	Writing out generated header file. Changed:True Path:'C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\UnrealPak\Inc\CoreUObject\VerseVMBytecode\VVMBytecodeOps.gen.h'
+	Writing out generated header file. Changed:True Path:'C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\UnrealPak\Inc\CoreUObject\VerseVMBytecode\VVMBytecodesAndCaptures.gen.h'
+	Writing out generated header file. Changed:False Path:'C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\ShaderCompileWorker\Inc\CoreUObject\VerseVMBytecode\VVMBytecodesAndCaptures.gen.h'
+	Writing out generated header file. Changed:False Path:'C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\ShaderCompileWorker\Inc\CoreUObject\VerseVMBytecode\VVMMakeCapturesFuncs.gen.h'
+	Writing out generated header file. Changed:True Path:'C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\UnrealPak\Inc\CoreUObject\VerseVMBytecode\VVMMakeCapturesFuncs.gen.h'
+Building UnrealEditor - LyraEditor - Win64 - Development
+	Writing out generated header file. Changed:True Path:'C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\UnrealPak\Inc\CoreUObject\VerseVMBytecode\VVMCaptureSwitch.gen.h'
+	Writing out generated header file. Changed:False Path:'C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\ShaderCompileWorker\Inc\CoreUObject\VerseVMBytecode\VVMCaptureSwitch.gen.h'
+VerseVMBytecodeGenerator.Generate, generating CPP headers in: 'C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VerseVMBytecode'
+	Writing out generated header file. Changed:False Path:'C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VerseVMBytecode\VVMBytecodeOps.gen.h'
+	Writing out generated header file. Changed:False Path:'C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VerseVMBytecode\VVMBytecodesAndCaptures.gen.h'
+	Writing out generated header file. Changed:False Path:'C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VerseVMBytecode\VVMMakeCapturesFuncs.gen.h'
+	Writing out generated header file. Changed:False Path:'C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VerseVMBytecode\VVMCaptureSwitch.gen.h'
+Generated code is up to date.
+Found 3 shared PCH headers (listed in order of preference):
+Found 3 shared PCH headers (listed in order of preference):
+	Slate
+	CoreUObject
+	Core
+	Slate
+	CoreUObject
+	Core
+Found 5 shared PCH headers (listed in order of preference):
+	UnrealEd
+	Engine
+	Slate
+	CoreUObject
+	Core
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Core\SharedDefinitions.Core.Cpp20.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Core\SharedDefinitions.Core.Cpp20.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Core\SharedPCH.Core.Cpp20.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Core\SharedPCH.Core.Cpp20.h.old.
+Using EngineIncludeOrderVersion.Unreal5_8 for target LyraServer.Target.cs
+Parsing headers for ShaderCompileWorker
+Parsing headers for UnrealPak
+  Running Internal UnrealHeaderTool C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Intermediate\Build\Win64\UnrealPak\UnrealPak.uhtmanifest -WarningsAsErrors
+  Running Internal UnrealHeaderTool C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Intermediate\Build\Win64\ShaderCompileWorker\ShaderCompileWorker.uhtmanifest -WarningsAsErrors
+Building LyraServer - LyraServer - Linux - Development
+VerseVMBytecodeGenerator.Generate, generating CPP headers in: 'C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Intermediate\Build\Linux\LyraServer\Inc\CoreUObject\VerseVMBytecode'
+	Writing out generated header file. Changed:True Path:'C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Intermediate\Build\Linux\LyraServer\Inc\CoreUObject\VerseVMBytecode\VVMBytecodeOps.gen.h'
+	Writing out generated header file. Changed:True Path:'C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Intermediate\Build\Linux\LyraServer\Inc\CoreUObject\VerseVMBytecode\VVMBytecodesAndCaptures.gen.h'
+	Writing out generated header file. Changed:True Path:'C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Intermediate\Build\Linux\LyraServer\Inc\CoreUObject\VerseVMBytecode\VVMMakeCapturesFuncs.gen.h'
+	Writing out generated header file. Changed:True Path:'C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Intermediate\Build\Linux\LyraServer\Inc\CoreUObject\VerseVMBytecode\VVMCaptureSwitch.gen.h'
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Core\SharedDefinitions.Core.Exceptions.Cpp20.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Core\SharedDefinitions.Core.Exceptions.Cpp20.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Core\SharedPCH.Core.Exceptions.Cpp20.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Core\SharedPCH.Core.Exceptions.Cpp20.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\CoreUObject\SharedDefinitions.CoreUObject.Cpp20.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\CoreUObject\SharedDefinitions.CoreUObject.Cpp20.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\CoreUObject\SharedPCH.CoreUObject.Cpp20.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\CoreUObject\SharedPCH.CoreUObject.Cpp20.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Slate\SharedDefinitions.Slate.Cpp20.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Slate\SharedDefinitions.Slate.Cpp20.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Slate\SharedPCH.Slate.Cpp20.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Slate\SharedPCH.Slate.Cpp20.h.old.
+Parsing headers for LyraServer
+  Running Internal UnrealHeaderTool C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Lyra.uproject C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Intermediate\Build\Linux\LyraServer\LyraServer.uhtmanifest -WarningsAsErrors
+Found 4 shared PCH headers (listed in order of preference):
+	Engine
+	Slate
+	CoreUObject
+	Core
+UHT compiled-in object format Default
+UHT compiled-in object format Default
+UHT compiled-in object format Default
+Step - Parse Headers
+Step - Parse Headers
+Step - Parse Headers
+Step - Populate symbol table
+Step - Populate symbol table
+Step - Exports
+Step - Exports
+       Exporter Stats skipped
+       Exporter Stats skipped
+       Exporter Json skipped
+       Exporter Json skipped
+       Running exporter CodeGen
+       Running exporter CodeGen
+Waiting for 'git status' command to complete
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\CoreUObject\PCH.CoreUObject.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\CoreUObject\PCH.CoreUObject.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Core\PCH.Core.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Core\PCH.Core.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\IoStoreUtilities\Definitions.IoStoreUtilities.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\IoStoreUtilities\Definitions.IoStoreUtilities.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\DerivedDataCache\Definitions.DerivedDataCache.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\DerivedDataCache\Definitions.DerivedDataCache.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Virtualization\Definitions.Virtualization.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Virtualization\Definitions.Virtualization.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\TelemetryUtils\Definitions.TelemetryUtils.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\TelemetryUtils\Definitions.TelemetryUtils.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\ImageWrapper\Definitions.ImageWrapper.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\ImageWrapper\Definitions.ImageWrapper.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\UnrealPak\Definitions.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\UnrealPak\Definitions.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\DeveloperToolSettings\Definitions.DeveloperToolSettings.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\DeveloperToolSettings\Definitions.DeveloperToolSettings.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Plugins\Experimental\PlatformCrypto\Intermediate\Build\Win64\x64\UnrealPak\Development\PlatformCryptoTypes\Definitions.PlatformCryptoTypes.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Plugins\Experimental\PlatformCrypto\Intermediate\Build\Win64\x64\UnrealPak\Development\PlatformCryptoTypes\Definitions.PlatformCryptoTypes.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Plugins\Experimental\PlatformCrypto\Intermediate\Build\Win64\x64\UnrealPak\Development\PlatformCrypto\Definitions.PlatformCrypto.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Plugins\Experimental\PlatformCrypto\Intermediate\Build\Win64\x64\UnrealPak\Development\PlatformCrypto\Definitions.PlatformCrypto.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\HTTP\Definitions.HTTP.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\HTTP\Definitions.HTTP.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\MessageLog\Definitions.MessageLog.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\MessageLog\Definitions.MessageLog.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Core\Definitions.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Core\Definitions.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\SSL\Definitions.SSL.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\SSL\Definitions.SSL.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\NetCommon\Definitions.NetCommon.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\NetCommon\Definitions.NetCommon.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\EventLoop\Definitions.EventLoop.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\EventLoop\Definitions.EventLoop.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\RHI\Definitions.RHI.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\RHI\Definitions.RHI.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Slate\Definitions.Slate.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Slate\Definitions.Slate.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Networking\Definitions.Networking.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Networking\Definitions.Networking.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\TraceLog\Definitions.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\TraceLog\Definitions.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\DeveloperSettings\Definitions.DeveloperSettings.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\DeveloperSettings\Definitions.DeveloperSettings.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\ImageCore\Definitions.ImageCore.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\ImageCore\Definitions.ImageCore.h.old.
+Step - Populate symbol table
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Plugins\Developer\PerforceSourceControl\Intermediate\Build\Win64\x64\UnrealPak\Development\PerforceSourceControl\Definitions.PerforceSourceControl.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Plugins\Developer\PerforceSourceControl\Intermediate\Build\Win64\x64\UnrealPak\Development\PerforceSourceControl\Definitions.PerforceSourceControl.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Json\Definitions.Json.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Json\Definitions.Json.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Projects\Definitions.Projects.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Projects\Definitions.Projects.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\BuildSettings\Definitions.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\BuildSettings\Definitions.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\PakFileUtilities\Definitions.PakFileUtilities.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\PakFileUtilities\Definitions.PakFileUtilities.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Sockets\Definitions.Sockets.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Sockets\Definitions.Sockets.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Zen\Definitions.Zen.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\Zen\Definitions.Zen.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\SandboxFile\Definitions.SandboxFile.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\SandboxFile\Definitions.SandboxFile.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\DesktopPlatform\Definitions.DesktopPlatform.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\DesktopPlatform\Definitions.DesktopPlatform.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\SlateCore\Definitions.SlateCore.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\SlateCore\Definitions.SlateCore.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\AssetRegistry\Definitions.AssetRegistry.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\AssetRegistry\Definitions.AssetRegistry.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\ApplicationCore\Definitions.ApplicationCore.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\ApplicationCore\Definitions.ApplicationCore.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\RenderCore\Definitions.RenderCore.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\RenderCore\Definitions.RenderCore.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\InputCore\Definitions.InputCore.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\InputCore\Definitions.InputCore.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\SourceControl\Definitions.SourceControl.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\SourceControl\Definitions.SourceControl.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\RSA\Definitions.RSA.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\RSA\Definitions.RSA.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\PakFile\Definitions.PakFile.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\PakFile\Definitions.PakFile.h.old.
+Updating C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\CoreUObject\Definitions.h: contents have changed. Saving previous version to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Intermediate\Build\Win64\x64\UnrealPak\Development\CoreUObject\Definitions.h.old.
+UHT processed ShaderCompileWorker in 3.4366711 seconds (0 generated files written)
+UHT processed UnrealPak in 3.5356862 seconds (476 generated files written)
+Step - Exports
+       Exporter Stats skipped
+       Exporter Json skipped
+       Running exporter CodeGen
+UHT processed LyraServer in 7.5109674 seconds (14104 generated files written)
+Checking for live coding mutex: Global\LiveCoding_C++Users+huaqijiang+Documents+Study+UE5+Engine+Binaries+Win64+ShaderCompileWorker.exe
+Checking for live coding mutex: Global\LiveCoding_C++Users+huaqijiang+Documents+Study+UE5+Engine+Binaries+Win64+UnrealPak.exe
+Checking for live coding mutex: Global\LiveCoding_C++Users+huaqijiang+.codex+worktrees+lyra-remote-evaluation+ModelTest+Binaries+Linux+LyraServer
+Checking for live coding mutex: Global\LiveCoding_C++Users+huaqijiang+Documents+Study+UE5+Engine+Binaries+Win64+UnrealEditor.exe
+Deleting outdated item: C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Intermediate\Build\Win64\x64\UnrealEditor\Development\LyraGame\UnrealEditor-LyraGame.lib
+Deleting outdated item: C:\Users\huaqijiang\.codex\worktrees\lyra-remote-evaluation\ModelTest\Binaries\Win64\UnrealEditor-LyraGame.pdb
+Building ShaderCompileWorker, UnrealPak, LyraServer and LyraEditor...
+===== Toolchain Information =====
+ShaderCompileWorker Win64 Development:
+  Using ISPC compiler (C:\Users\huaqijiang\Documents\Study\UE5\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+    Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+  Using Visual Studio 14.44.35222 toolchain (C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+UnrealPak Win64 Development:
+  Using ISPC compiler (C:\Users\huaqijiang\Documents\Study\UE5\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+    Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+  Using Visual Studio 14.44.35222 toolchain (C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+LyraServer Linux Development:
+  Using ISPC compiler (C:\Users\huaqijiang\Documents\Study\UE5\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+    Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+  Using Clang compiler 20.1.8 (D:\ModelTest\Saved\LyraEvaluation\Toolchains\v26_clang-20.1.8-rockylinux8\x86_64-unknown-linux-gnu\bin\clang++.exe)
+    clang version 20.1.8 (github.com/llvm/llvm-project 87f0227cb60147a26a1eeb4fb06e3b505e9c7261) Target: x86_64-pc-windows-msvc Thread model: posix InstalledDir: D:\ModelTest\Saved\LyraEvaluation\Toolchains\v26_clang-20.1.8-rockylinux8\x86_64-unknown-linux-gnu\bin
+  Using Clang archiver (D:\ModelTest\Saved\LyraEvaluation\Toolchains\v26_clang-20.1.8-rockylinux8\x86_64-unknown-linux-gnu\bin\llvm-ar.exe)
+    LLVM (http://llvm.org/):   LLVM version 20.1.8   Optimized build.
+  Using toolchain located at 'D:\ModelTest\Saved\LyraEvaluation\Toolchains\v26_clang-20.1.8-rockylinux8\x86_64-unknown-linux-gnu'
+  Using bundled libc++ standard C++ library.
+  Compressing debug files
+  [Adaptive Build] Excluded from LyraGame unity file: LyraDeathAutomationTest.cpp, LyraDeathTestTypes.cpp
+LyraEditor Win64 Development:
+  Using ISPC compiler (C:\Users\huaqijiang\Documents\Study\UE5\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+    Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+  Using Visual Studio 14.44.35222 toolchain (C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+  [Adaptive Build] Excluded from LyraGame unity file: LyraDeathAutomationTest.cpp, LyraDeathTestTypes.cpp
+=================================
+Using Unreal Build Accelerator local executor to run 1309 action(s)
+  CPU 16 physical cores, 32 logical cores
+  Memory 127.85 GB physical, 75.37 GB/135.85 GB committed
+  UBA Storage capacity 40 GB
+  UBA RootDir C:\ProgramData\Epic\UnrealBuildAccelerator
+Cache bucket 369470623 used. Action: Compile [x64] SharedPCH.CoreUObject.Cpp20.cpp (UnrealPak-Win64-Development)
+Cache bucket 3833261444 used. Action: Compile SharedPCH.Engine.Cpp20.h (LyraServer-Linux-Development)
+Cache bucket 2611342960 used. Action: Compile Resource [x64] Default.rc2 (UnrealPak-Win64-Development)
+Cache bucket 416513229 used. Action: Convert Resource [x64] Default.rc2.res (UnrealPak-Win64-Development)
+Cache bucket 1714889085 used. Action: Generate Header [x86-64] AnimEncoding_ConstantKeyLerp.ispc (LyraServer-Linux-Development)
+Cache bucket 398939522 used. Action: Compile [x64] EncryptionContextOpenSSL.cpp (UnrealPak-Win64-Development)
+Cache bucket 3312365509 used. Action: Compile [x64] Module.LyraGame.1.cpp (LyraEditor-Win64-Development)
+Cache bucket 2093953799 used. Action: Compile Module.AutoRTFM.cpp (LyraServer-Linux-Development)
+Cache bucket 3983022890 used. Action: Compile MiMalloc.c (LyraServer-Linux-Development)
+Cache bucket 2077925095 used. Action: Compile EncryptionContextOpenSSL.cpp (LyraServer-Linux-Development)
+All processes queued
+** For UnrealPak-Win64-Development **
+[1/1309] Compile [x64] SharedPCH.Core.Exceptions.Cpp20.cpp
+[2/1309] Compile [x64] SharedPCH.Core.Cpp20.cpp
+[3/1309] Compile [x64] PCH.Core.cpp
+[4/1309] Copy AssetRegistry.natvis
+[5/1309] Copy RenderCore.natvis
+[6/1309] Copy AutoRTFM.natvis
+[7/1309] Copy UnrealPak-Default.rc2
+** For LyraServer-Linux-Development **
+[8/1309] Compile SharedPCH.Core.Cpp20.h
+** For UnrealPak-Win64-Development **
+[9/1309] Compile [x64] SharedPCH.CoreUObject.Cpp20.cpp
+** For LyraServer-Linux-Development **
+[10/1309] Compile SharedPCH.CoreUObject.Cpp20.h
+** For UnrealPak-Win64-Development **
+[11/1309] Copy GeometryCore.natvis
+[12/1309] Copy IrisCore.natvis
+[13/1309] Copy NNE.natvis
+** For LyraServer-Linux-Development **
+[14/1309] Compile PCH.CoreUObject.h
+** For UnrealPak-Win64-Development **
+[15/1309] Compile [x64] PCH.CoreUObject.cpp
+** For ShaderCompileWorker-Win64-Development **
+[16/1309] WriteMetadata ShaderCompileWorker.target [NoUba]
+[17/1309] cmd Executing post build script (PostBuild-1.bat) [NoUba]
+Copying C:\Users\huaqijiang\Documents\Study\UE5\Engine\Binaries\Win64\ShaderCompileWorker.exe to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Binaries\Win64\XGEControlWorker.exe
+** For LyraServer-Linux-Development **
+[18/1309] Compile PCH.Core.h
+[19/1309] Compile SharedPCH.Core.Exceptions.Cpp20.h
+** For UnrealPak-Win64-Development **
+[20/1309] Compile [x64] Module.Core.1.cpp
+** For LyraServer-Linux-Development **
+[21/1309] Compile SharedPCH.Slate.Cpp20.h
+[22/1309] Compile SharedPCH.CoreUObject.RTTI.Exceptions.Cpp20.h
+** For UnrealPak-Win64-Development **
+[23/1309] Compile [x64] SharedPCH.Slate.Cpp20.cpp
+[24/1309] Compile [x64] Module.Core.11.cpp
+[25/1309] Compile [x64] Module.Core.10.cpp
+[26/1309] Compile [x64] Module.Core.13.cpp
+[27/1309] Compile [x64] Module.Core.14.cpp
+[28/1309] Compile [x64] Module.Core.12.cpp
+[29/1309] Compile [x64] Module.Core.16.cpp
+[30/1309] Compile [x64] Module.Core.15.cpp
+[31/1309] Compile [x64] Module.Core.19.cpp
+[32/1309] Compile [x64] Module.Core.3.cpp
+[33/1309] Compile [x64] Module.Core.4.cpp
+[34/1309] Compile [x64] Module.Core.21.cpp
+[35/1309] Compile [x64] Module.Core.17.cpp
+[36/1309] Compile [x64] Module.Core.5.cpp
+[37/1309] Compile [x64] Module.Core.20.cpp
+[38/1309] Compile [x64] Module.Core.18.cpp
+[39/1309] Compile [x64] Module.Core.2.cpp
+[40/1309] Compile [x64] Module.Core.8.cpp
+** For LyraServer-Linux-Development **
+[41/1309] Compile PCH.Engine.h
+[42/1309] Generate Header [x86-64] BonePose.ispc
+[43/1309] Copy [x86-64] BonePose.ispc.generated.h
+[44/1309] Generate Header [x86-64] AnimEncoding_ConstantKeyLerp.ispc
+[45/1309] Copy [x86-64] AnimEncoding_ConstantKeyLerp.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[46/1309] Compile [x64] Module.Core.6.cpp
+** For LyraServer-Linux-Development **
+[47/1309] Generate Header [x86-64] GPUSkinVertexFactory.ispc
+[48/1309] Copy [x86-64] GPUSkinVertexFactory.ispc.generated.h
+[49/1309] Generate Header [x86-64] AnimationRuntime.ispc
+[50/1309] Copy [x86-64] AnimationRuntime.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[51/1309] Compile [x64] Module.Core.7.cpp
+** For LyraServer-Linux-Development **
+[52/1309] Generate Header [x86-64] AnimEncoding_VariableKeyLerp.ispc
+[53/1309] Copy [x86-64] AnimEncoding_VariableKeyLerp.ispc.generated.h
+[54/1309] Generate Header [x86-64] SkinnedAsset.ispc
+[55/1309] Copy [x86-64] SkinnedAsset.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[56/1309] Compile [x64] Module.Core.9.cpp
+** For LyraServer-Linux-Development **
+[57/1309] Compile SharedPCH.Engine.Cpp20.h
+[58/1309] Generate Header [x86-64] KAggregateGeom.ispc
+[59/1309] Copy [x86-64] KAggregateGeom.ispc.generated.h
+[60/1309] Generate Header [x86-64] AnimEncoding_PerTrackCompression.ispc
+[61/1309] Copy [x86-64] AnimEncoding_PerTrackCompression.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[62/1309] Compile [x64] Module.CoreUObject.16.cpp
+[63/1309] Compile [x64] Module.CoreUObject.15.cpp
+[64/1309] Compile [x64] Module.CoreUObject.19.cpp
+[65/1309] Compile [x64] Module.CoreUObject.10.cpp
+** For LyraServer-Linux-Development **
+[66/1309] Compile SharedPCH.Engine.Project.ValApi.ValExpApi.Cpp20.h
+** For UnrealPak-Win64-Development **
+[67/1309] Compile [x64] Module.CoreUObject.11.cpp
+[68/1309] Compile [x64] Module.CoreUObject.12.cpp
+** For LyraServer-Linux-Development **
+[69/1309] Compile SharedPCH.Engine.RTTI.Exceptions.Cpp20.h
+** For UnrealPak-Win64-Development **
+[70/1309] Compile [x64] Module.CoreUObject.1.cpp
+[71/1309] Compile [x64] Module.CoreUObject.18.cpp
+[72/1309] Compile [x64] Module.CoreUObject.17.cpp
+[73/1309] Compile [x64] Module.CoreUObject.3.cpp
+[74/1309] Compile [x64] Module.CoreUObject.2.cpp
+[75/1309] Compile [x64] Module.CoreUObject.20.cpp
+[76/1309] Compile [x64] Module.CoreUObject.13.cpp
+[77/1309] Compile [x64] Module.CoreUObject.14.cpp
+** For LyraServer-Linux-Development **
+[78/1309] Generate Header [x86-64] PBDAxialSpringConstraints.ispc
+[79/1309] Copy [x86-64] PBDAxialSpringConstraints.ispc.generated.h
+[80/1309] Generate Header [x86-64] PBDCollisionSolver.ispc
+[81/1309] Copy [x86-64] PBDCollisionSolver.ispc.generated.h
+[82/1309] Generate Header [x86-64] PBDEvolution.ispc
+[83/1309] Copy [x86-64] PBDEvolution.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[84/1309] Compile [x64] Module.CoreUObject.4.cpp
+[85/1309] Compile [x64] Module.CoreUObject.5.cpp
+** For LyraServer-Linux-Development **
+[86/1309] Generate Header [x86-64] PBDBendingConstraints.ispc
+[87/1309] Copy [x86-64] PBDBendingConstraints.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[88/1309] Compile [x64] Module.CoreUObject.9.cpp
+** For LyraServer-Linux-Development **
+[89/1309] Generate Header [x86-64] PBDPlanarConstraints.ispc
+[90/1309] Copy [x86-64] PBDPlanarConstraints.ispc.generated.h
+[91/1309] Generate Header [x86-64] PBDCollisionConstraints.ispc
+[92/1309] Copy [x86-64] PBDCollisionConstraints.ispc.generated.h
+[93/1309] Generate Header [x86-64] PBDLongRangeConstraints.ispc
+[94/1309] Copy [x86-64] PBDLongRangeConstraints.ispc.generated.h
+[95/1309] Generate Header [x86-64] PBDMinEvolution.ispc
+[96/1309] Copy [x86-64] PBDMinEvolution.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[97/1309] Compile [x64] Module.CoreUObject.8.cpp
+** For LyraServer-Linux-Development **
+[98/1309] Generate Header [x86-64] PBDJointSolverGaussSeidel.ispc
+[99/1309] Copy [x86-64] PBDJointSolverGaussSeidel.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[100/1309] Compile [x64] Module.CoreUObject.6.cpp
+** For LyraServer-Linux-Development **
+[101/1309] Generate Header [x86-64] PerParticlePBDCollisionConstraintISPCDataVerification.ispc
+[102/1309] Copy [x86-64] PerParticlePBDCollisionConstraintISPCDataVerification.ispc.generated.h
+[103/1309] Generate Header [x86-64] PBDSpringConstraints.ispc
+[104/1309] Copy [x86-64] PBDSpringConstraints.ispc.generated.h
+[105/1309] Generate Header [x86-64] PerParticleDampVelocity.ispc
+[106/1309] Copy [x86-64] PerParticleDampVelocity.ispc.generated.h
+[107/1309] Generate Header [x86-64] TriangleMesh.ispc
+[108/1309] Copy [x86-64] TriangleMesh.ispc.generated.h
+[109/1309] Generate Header [x86-64] SoftsMultiResConstraints.ispc
+[110/1309] Copy [x86-64] SoftsMultiResConstraints.ispc.generated.h
+[111/1309] Generate Header [x86-64] PBDSoftBodyCollisionConstraint_Complex.ispc
+[112/1309] Copy [x86-64] PBDSoftBodyCollisionConstraint_Complex.ispc.generated.h
+[113/1309] Generate Header [x86-64] PBDSphericalConstraint.ispc
+[114/1309] Copy [x86-64] PBDSphericalConstraint.ispc.generated.h
+[115/1309] Generate Header [x86-64] PerParticlePBDCollisionConstraint.ispc
+[116/1309] Copy [x86-64] PerParticlePBDCollisionConstraint.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[117/1309] Compile [x64] Module.DesktopPlatform.cpp
+[118/1309] Link [x64] UnrealPak-DesktopPlatform.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/DesktopPlatform/UnrealPak-DesktopPlatform.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/DesktopPlatform/UnrealPak-DesktopPlatform.exp
+** For LyraServer-Linux-Development **
+[119/1309] Generate Header [x86-64] XPBDSpringConstraints.ispc
+[120/1309] Copy [x86-64] XPBDSpringConstraints.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[121/1309] Compile [x64] Module.CoreUObject.7.cpp
+[122/1309] Link [x64] UnrealPak-CoreUObject.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/CoreUObject/UnrealPak-CoreUObject.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/CoreUObject/UnrealPak-CoreUObject.exp
+** For LyraServer-Linux-Development **
+[123/1309] Generate Header [x86-64] VelocityField.ispc
+[124/1309] Copy [x86-64] VelocityField.ispc.generated.h
+[125/1309] Generate Header [x86-64] NiagaraDataInterfaceVectorField.ispc
+[126/1309] Copy [x86-64] NiagaraDataInterfaceVectorField.ispc.generated.h
+[127/1309] Generate Header [x86-64] XPBDStretchBiasElementConstraints.ispc
+[128/1309] Copy [x86-64] XPBDStretchBiasElementConstraints.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[129/1309] Compile [x64] Module.Analytics.cpp
+[130/1309] Link [x64] UnrealPak-Analytics.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Analytics/UnrealPak-Analytics.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Analytics/UnrealPak-Analytics.exp
+** For LyraServer-Linux-Development **
+[131/1309] Generate Header [x86-64] XPBDAnisotropicBendingConstraints.ispc
+[132/1309] Copy [x86-64] XPBDAnisotropicBendingConstraints.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[133/1309] Compile [x64] Module.TargetPlatform.cpp
+** For LyraServer-Linux-Development **
+[134/1309] Generate Header [x86-64] XPBDEmbeddedSpringConstraints.ispc
+[135/1309] Copy [x86-64] XPBDEmbeddedSpringConstraints.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[136/1309] Link [x64] UnrealPak-TargetPlatform.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/TargetPlatform/UnrealPak-TargetPlatform.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/TargetPlatform/UnrealPak-TargetPlatform.exp
+[137/1309] Compile [x64] Module.Projects.cpp
+[138/1309] Link [x64] UnrealPak-Projects.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Projects/UnrealPak-Projects.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Projects/UnrealPak-Projects.exp
+** For LyraServer-Linux-Development **
+[139/1309] Generate Header [x86-64] XPBDAnisotropicSpringConstraints.ispc
+[140/1309] Copy [x86-64] XPBDAnisotropicSpringConstraints.ispc.generated.h
+[141/1309] Generate Header [x86-64] XPBDBendingConstraints.ispc
+[142/1309] Copy [x86-64] XPBDBendingConstraints.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[143/1309] Compile [x64] Module.ApplicationCore.cpp
+[144/1309] Link [x64] UnrealPak-ApplicationCore.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/ApplicationCore/UnrealPak-ApplicationCore.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/ApplicationCore/UnrealPak-ApplicationCore.exp
+[145/1309] Compile [x64] Module.AudioPlatformConfiguration.cpp
+[146/1309] Link [x64] UnrealPak-AudioPlatformConfiguration.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/AudioPlatformConfiguration/UnrealPak-AudioPlatformConfiguration.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/AudioPlatformConfiguration/UnrealPak-AudioPlatformConfiguration.exp
+** For LyraServer-Linux-Development **
+[147/1309] Generate Header [x86-64] PBDKinematicTriangleMeshCollisions.ispc
+[148/1309] Copy [x86-64] PBDKinematicTriangleMeshCollisions.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[149/1309] Compile [x64] Module.Sockets.cpp
+[150/1309] Compile [x64] Module.Json.cpp
+[151/1309] Link [x64] UnrealPak-Sockets.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Sockets/UnrealPak-Sockets.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Sockets/UnrealPak-Sockets.exp
+[152/1309] Link [x64] UnrealPak-Json.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Json/UnrealPak-Json.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Json/UnrealPak-Json.exp
+[153/1309] Compile [x64] Module.RSA.cpp
+[154/1309] Link [x64] UnrealPak-RSA.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/RSA/UnrealPak-RSA.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/RSA/UnrealPak-RSA.exp
+[155/1309] Compile [x64] Module.DeveloperSettings.cpp
+[156/1309] Link [x64] UnrealPak-DeveloperSettings.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/DeveloperSettings/UnrealPak-DeveloperSettings.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/DeveloperSettings/UnrealPak-DeveloperSettings.exp
+[157/1309] Compile [x64] Module.SSL.cpp
+[158/1309] Compile [x64] Module.InputCore.cpp
+[159/1309] Link [x64] UnrealPak-SSL.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/SSL/UnrealPak-SSL.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/SSL/UnrealPak-SSL.exp
+[160/1309] Link [x64] UnrealPak-InputCore.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/InputCore/UnrealPak-InputCore.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/InputCore/UnrealPak-InputCore.exp
+[161/1309] Compile [x64] Module.SlateCore.1.cpp
+[162/1309] Compile [x64] Module.SlateCore.5.cpp
+[163/1309] Compile [x64] Module.HTTP.cpp
+[164/1309] Link [x64] UnrealPak-HTTP.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/HTTP/UnrealPak-HTTP.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/HTTP/UnrealPak-HTTP.exp
+[165/1309] Compile [x64] Module.SlateCore.3.cpp
+[166/1309] Compile [x64] Module.SlateCore.2.cpp
+[167/1309] Compile [x64] Module.PakFile.cpp
+[168/1309] Link [x64] UnrealPak-PakFile.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/PakFile/UnrealPak-PakFile.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/PakFile/UnrealPak-PakFile.exp
+[169/1309] Compile [x64] Module.Slate.8.cpp
+[170/1309] Compile [x64] Module.Slate.1.cpp
+** For LyraServer-Linux-Development **
+[171/1309] Generate Header [x86-64] ConvertRotationSpace.ispc
+[172/1309] Copy [x86-64] ConvertRotationSpace.ispc.generated.h
+[173/1309] Generate Header [x86-64] FloatArrayMath.ispc
+[174/1309] Copy [x86-64] FloatArrayMath.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[175/1309] Compile [x64] Module.Slate.4.cpp
+[176/1309] Compile [x64] Module.Zen.cpp
+[177/1309] Link [x64] UnrealPak-Zen.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Zen/UnrealPak-Zen.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Zen/UnrealPak-Zen.exp
+** For LyraServer-Linux-Development **
+[178/1309] Generate Header [x86-64] PBDSoftBodyCollisionConstraint_Simple.ispc
+[179/1309] Copy [x86-64] PBDSoftBodyCollisionConstraint_Simple.ispc.generated.h
+[180/1309] Generate Header [x86-64] DeadBlending.ispc
+[181/1309] Copy [x86-64] DeadBlending.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[182/1309] Compile [x64] Module.Slate.2.cpp
+[183/1309] Compile [x64] Module.SlateCore.4.cpp
+[184/1309] Link [x64] UnrealPak-SlateCore.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/SlateCore/UnrealPak-SlateCore.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/SlateCore/UnrealPak-SlateCore.exp
+[185/1309] Compile [x64] Module.Slate.3.cpp
+[186/1309] Compile [x64] Module.DevHttp.cpp
+[187/1309] Compile [x64] Module.Slate.7.cpp
+[188/1309] Link [x64] UnrealPak-DevHttp.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/DevHttp/UnrealPak-DevHttp.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/DevHttp/UnrealPak-DevHttp.exp
+[189/1309] Compile [x64] Module.Slate.6.cpp
+[190/1309] Compile [x64] Module.AssetRegistry.1.cpp
+[191/1309] Compile [x64] Module.DerivedDataCache.3.cpp
+[192/1309] Compile [x64] Module.AssetRegistry.3.cpp
+[193/1309] Compile [x64] Module.AssetRegistry.4.cpp
+[194/1309] Compile [x64] Module.Slate.5.cpp
+[195/1309] Link [x64] UnrealPak-Slate.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Slate/UnrealPak-Slate.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Slate/UnrealPak-Slate.exp
+[196/1309] Compile [x64] Module.DerivedDataCache.2.cpp
+[197/1309] Compile [x64] Module.RHI.3.cpp
+[198/1309] Compile [x64] Module.DerivedDataCache.1.cpp
+[199/1309] Link [x64] UnrealPak-DerivedDataCache.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/DerivedDataCache/UnrealPak-DerivedDataCache.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/DerivedDataCache/UnrealPak-DerivedDataCache.exp
+[200/1309] Compile [x64] Module.StudioTelemetry.cpp
+[201/1309] Link [x64] UnrealPak-StudioTelemetry.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/StudioTelemetry/UnrealPak-StudioTelemetry.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/StudioTelemetry/UnrealPak-StudioTelemetry.exp
+[202/1309] Compile [x64] Module.RHI.2.cpp
+** For LyraServer-Linux-Development **
+[203/1309] Generate Header [x86-64] GeometryCollectionSceneProxy.ispc
+[204/1309] Copy [x86-64] GeometryCollectionSceneProxy.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[205/1309] Compile [x64] Module.SourceControl.cpp
+[206/1309] Link [x64] UnrealPak-SourceControl.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/SourceControl/UnrealPak-SourceControl.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/SourceControl/UnrealPak-SourceControl.exp
+[207/1309] Compile [x64] Module.AnalyticsET.cpp
+[208/1309] Compile [x64] Module.Cbor.cpp
+[209/1309] Link [x64] UnrealPak-AnalyticsET.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/AnalyticsET/UnrealPak-AnalyticsET.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/AnalyticsET/UnrealPak-AnalyticsET.exp
+[210/1309] Link [x64] UnrealPak-Cbor.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Cbor/UnrealPak-Cbor.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Cbor/UnrealPak-Cbor.exp
+** For LyraServer-Linux-Development **
+[211/1309] Generate Header [x86-64] GeometryCollectionComponent.ispc
+[212/1309] Copy [x86-64] GeometryCollectionComponent.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[213/1309] Compile [x64] Module.IOSTPSet.cpp
+[214/1309] Link [x64] UnrealPak-IOSTargetPlatformSettings.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/IOS/IOSTPSet/UnrealPak-IOSTargetPlatformSettings.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/IOS/IOSTPSet/UnrealPak-IOSTargetPlatformSettings.exp
+[215/1309] Compile [x64] Module.RHI.1.cpp
+[216/1309] Link [x64] UnrealPak-RHI.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/RHI/UnrealPak-RHI.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/RHI/UnrealPak-RHI.exp
+[217/1309] Compile [x64] Module.DeveloperToolSettings.cpp
+[218/1309] Link [x64] UnrealPak-DeveloperToolSettings.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/DeveloperToolSettings/UnrealPak-DeveloperToolSettings.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/DeveloperToolSettings/UnrealPak-DeveloperToolSettings.exp
+[219/1309] Compile [x64] Module.NetCommon.cpp
+[220/1309] Link [x64] UnrealPak-NetCommon.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/NetCommon/UnrealPak-NetCommon.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/NetCommon/UnrealPak-NetCommon.exp
+[221/1309] Compile [x64] Module.TurnkeyIO.cpp
+[222/1309] Link [x64] UnrealPak-TurnkeyIO.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/TurnkeyIO/UnrealPak-TurnkeyIO.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/TurnkeyIO/UnrealPak-TurnkeyIO.exp
+[223/1309] Compile [x64] Module.TelemetryUtils.cpp
+[224/1309] Compile [x64] Module.LinuxTPSet.cpp
+[225/1309] Link [x64] UnrealPak-TelemetryUtils.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/TelemetryUtils/UnrealPak-TelemetryUtils.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/TelemetryUtils/UnrealPak-TelemetryUtils.exp
+[226/1309] Link [x64] UnrealPak-LinuxTargetPlatformSettings.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Linux/LinuxTPSet/UnrealPak-LinuxTargetPlatformSettings.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Linux/LinuxTPSet/UnrealPak-LinuxTargetPlatformSettings.exp
+[227/1309] Compile [x64] Module.AndroidDeviceDetection.cpp
+[228/1309] Compile [x64] Module.AssetRegistry.2.cpp
+[229/1309] Link [x64] UnrealPak-AndroidDeviceDetection.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Android/AndroidDeviceDetection/UnrealPak-AndroidDeviceDetection.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Android/AndroidDeviceDetection/UnrealPak-AndroidDeviceDetection.exp
+[230/1309] Compile [x64] Module.RenderCore.2.cpp
+[231/1309] Link [x64] UnrealPak-AssetRegistry.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/AssetRegistry/UnrealPak-AssetRegistry.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/AssetRegistry/UnrealPak-AssetRegistry.exp
+[232/1309] Compile [x64] Module.PlatformCryptoTypes.cpp
+[233/1309] Link [x64] UnrealPak-PlatformCryptoTypes.lib
+  正在创建库 ../Plugins/Experimental/PlatformCrypto/Intermediate/Build/Win64/x64/UnrealPak/Development/PlatformCryptoTypes/UnrealPak-PlatformCryptoTypes.lib 和对象 ../Plugins/Experimental/PlatformCrypto/Intermediate/Build/Win64/x64/UnrealPak/Development/PlatformCryptoTypes/UnrealPak-PlatformCryptoTypes.exp
+[234/1309] Compile [x64] Module.ImageCore.cpp
+[235/1309] Link [x64] UnrealPak-ImageCore.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/ImageCore/UnrealPak-ImageCore.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/ImageCore/UnrealPak-ImageCore.exp
+[236/1309] Compile [x64] Module.WinTPSet.cpp
+[237/1309] Link [x64] UnrealPak-WindowsTargetPlatformSettings.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/WinTPSet/UnrealPak-WindowsTargetPlatformSettings.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/WinTPSet/UnrealPak-WindowsTargetPlatformSettings.exp
+[238/1309] Compile [x64] Module.RenderCore.6.cpp
+** For LyraServer-Linux-Development **
+[239/1309] Generate Header [x86-64] ChaosClothingSimulationMesh.ispc
+[240/1309] Copy [x86-64] ChaosClothingSimulationMesh.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[241/1309] Compile [x64] Module.AnalyticsCSV.cpp
+[242/1309] Link [x64] UnrealPak-AnalyticsCSV.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/AnalyticsCSV/UnrealPak-AnalyticsCSV.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/AnalyticsCSV/UnrealPak-AnalyticsCSV.exp
+[243/1309] Compile [x64] Module.RenderCore.4.cpp
+[244/1309] Compile [x64] Module.AnalyticsHorde.cpp
+[245/1309] Link [x64] UnrealPak-AnalyticsHorde.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/AnalyticsHorde/UnrealPak-AnalyticsHorde.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/AnalyticsHorde/UnrealPak-AnalyticsHorde.exp
+[246/1309] Compile [x64] Module.AnalyticsLog.cpp
+[247/1309] Compile [x64] Module.WindowsD3D.cpp
+[248/1309] Compile [x64] Module.RenderCore.5.cpp
+[249/1309] Link [x64] UnrealPak-AnalyticsLog.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/AnalyticsLog/UnrealPak-AnalyticsLog.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/AnalyticsLog/UnrealPak-AnalyticsLog.exp
+[250/1309] Link [x64] UnrealPak-WindowsD3D.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/WindowsD3D/UnrealPak-WindowsD3D.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/WindowsD3D/UnrealPak-WindowsD3D.exp
+** For LyraServer-Linux-Development **
+[251/1309] Generate Header [x86-64] ChaosClothingSimulation.ispc
+[252/1309] Copy [x86-64] ChaosClothingSimulation.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[253/1309] Compile [x64] Module.RenderCore.3.cpp
+[254/1309] Compile [x64] Module.RenderCore.1.cpp
+[255/1309] Link [x64] UnrealPak-RenderCore.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/RenderCore/UnrealPak-RenderCore.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/RenderCore/UnrealPak-RenderCore.exp
+** For LyraServer-Linux-Development **
+[256/1309] Generate Header [x86-64] GeometryCacheSceneProxy.ispc
+[257/1309] Copy [x86-64] GeometryCacheSceneProxy.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[258/1309] Compile [x64] Module.AndTPSet.cpp
+[259/1309] Link [x64] UnrealPak-AndroidTargetPlatformSettings.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Android/AndTPSet/UnrealPak-AndroidTargetPlatformSettings.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Android/AndTPSet/UnrealPak-AndroidTargetPlatformSettings.exp
+[260/1309] Compile [x64] Module.CookMetadata.cpp
+[261/1309] Link [x64] UnrealPak-CookMetadata.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/CookMetadata/UnrealPak-CookMetadata.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/CookMetadata/UnrealPak-CookMetadata.exp
+** For LyraServer-Linux-Development **
+[262/1309] Generate Header [x86-64] AABB.ispc
+[263/1309] Copy [x86-64] AABB.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[264/1309] Compile [x64] Module.EngineSettings.cpp
+[265/1309] Link [x64] UnrealPak-EngineSettings.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/EngineSettings/UnrealPak-EngineSettings.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/EngineSettings/UnrealPak-EngineSettings.exp
+[266/1309] Compile [x64] Module.Nanosvg.cpp
+[267/1309] Compile [x64] Module.EventLoop.cpp
+[268/1309] Link [x64] UnrealPak-Nanosvg.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Nanosvg/UnrealPak-Nanosvg.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Nanosvg/UnrealPak-Nanosvg.exp
+[269/1309] Link [x64] UnrealPak-EventLoop.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/EventLoop/UnrealPak-EventLoop.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/EventLoop/UnrealPak-EventLoop.exp
+[270/1309] Compile [x64] Module.Networking.cpp
+[271/1309] Link [x64] UnrealPak-Networking.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Networking/UnrealPak-Networking.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Networking/UnrealPak-Networking.exp
+[272/1309] Compile [x64] Module.LArm64TPSet.cpp
+[273/1309] Link [x64] UnrealPak-LinuxArm64TargetPlatformSettings.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/LinuxArm64/LArm64TPSet/UnrealPak-LinuxArm64TargetPlatformSettings.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/LinuxArm64/LArm64TPSet/UnrealPak-LinuxArm64TargetPlatformSettings.exp
+[274/1309] Compile [x64] Module.SandboxFile.cpp
+[275/1309] Compile [x64] Module.LinuxTPCon.cpp
+[276/1309] Link [x64] UnrealPak-SandboxFile.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/SandboxFile/UnrealPak-SandboxFile.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/SandboxFile/UnrealPak-SandboxFile.exp
+[277/1309] Link [x64] UnrealPak-LinuxTargetPlatformControls.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Linux/LinuxTPCon/UnrealPak-LinuxTargetPlatformControls.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Linux/LinuxTPCon/UnrealPak-LinuxTargetPlatformControls.exp
+[278/1309] Compile [x64] Module.PIEPreviewDeviceSpecification.cpp
+[279/1309] Link [x64] UnrealPak-PIEPreviewDeviceSpecification.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/PIEPreviewDeviceSpecification/UnrealPak-PIEPreviewDeviceSpecification.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/PIEPreviewDeviceSpecification/UnrealPak-PIEPreviewDeviceSpecification.exp
+[280/1309] Compile [x64] Module.SessionMessages.cpp
+[281/1309] Compile [x64] Module.TextureFormat.cpp
+[282/1309] Link [x64] UnrealPak-SessionMessages.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/SessionMessages/UnrealPak-SessionMessages.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/SessionMessages/UnrealPak-SessionMessages.exp
+[283/1309] Link [x64] UnrealPak-TextureFormat.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/TextureFormat/UnrealPak-TextureFormat.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/TextureFormat/UnrealPak-TextureFormat.exp
+[284/1309] Compile [x64] Module.StateStream.cpp
+[285/1309] Link [x64] UnrealPak-StateStream.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/StateStream/UnrealPak-StateStream.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/StateStream/UnrealPak-StateStream.exp
+[286/1309] Compile [x64] Module.UELibSampleRate.cpp
+[287/1309] Link [x64] UnrealPak-UELibSampleRate.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/UELibSampleRate/UnrealPak-UELibSampleRate.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/UELibSampleRate/UnrealPak-UELibSampleRate.exp
+** For LyraServer-Linux-Development **
+[288/1309] Generate Header [x86-64] ChaosClothingSimulationSolver.ispc
+[289/1309] Copy [x86-64] ChaosClothingSimulationSolver.ispc.generated.h
+** For UnrealPak-Win64-Development **
+[290/1309] Compile [x64] Module.UnrealEdMessages.cpp
+[291/1309] Link [x64] UnrealPak-UnrealEdMessages.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/UnrealEdMessages/UnrealPak-UnrealEdMessages.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/UnrealEdMessages/UnrealPak-UnrealEdMessages.exp
+[292/1309] Compile [x64] EncryptionContextOpenSSL.cpp
+[293/1309] Compile [x64] PerModuleInline.gen.cpp
+[294/1309] Compile [x64] PlatformCryptoAesDecryptorsOpenSSL.cpp
+[295/1309] Compile [x64] Module.ImageWrapper.cpp
+[296/1309] Link [x64] UnrealPak-ImageWrapper.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/ImageWrapper/UnrealPak-ImageWrapper.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/ImageWrapper/UnrealPak-ImageWrapper.exp
+[297/1309] Compile [x64] Module.WinTPCon.cpp
+[298/1309] Link [x64] UnrealPak-WindowsTargetPlatformControls.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/WinTPCon/UnrealPak-WindowsTargetPlatformControls.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/WinTPCon/UnrealPak-WindowsTargetPlatformControls.exp
+[299/1309] Compile [x64] Module.JsonUtilities.cpp
+[300/1309] Link [x64] UnrealPak-JsonUtilities.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/JsonUtilities/UnrealPak-JsonUtilities.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/JsonUtilities/UnrealPak-JsonUtilities.exp
+[301/1309] Compile [x64] Module.Serialization.cpp
+[302/1309] Link [x64] UnrealPak-Serialization.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Serialization/UnrealPak-Serialization.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Serialization/UnrealPak-Serialization.exp
+[303/1309] Compile [x64] PlatformCryptoContext.cpp
+[304/1309] Compile [x64] PlatformCryptoUtilsOpenSSL.cpp
+[305/1309] Compile [x64] PlatformCryptoAesEncryptorsOpenSSL.cpp
+[306/1309] Link [x64] UnrealPak-PlatformCryptoContext.lib
+  正在创建库 ../Plugins/Experimental/PlatformCrypto/Intermediate/Build/Win64/x64/UnrealPak/Development/PlatformCryptoContext/UnrealPak-PlatformCryptoContext.lib 和对象 ../Plugins/Experimental/PlatformCrypto/Intermediate/Build/Win64/x64/UnrealPak/Development/PlatformCryptoContext/UnrealPak-PlatformCryptoContext.exp
+[307/1309] Compile [x64] Module.LauncherServices.cpp
+[308/1309] Link [x64] UnrealPak-LauncherServices.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/LauncherServices/UnrealPak-LauncherServices.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/LauncherServices/UnrealPak-LauncherServices.exp
+[309/1309] Compile [x64] Module.TVOSTPSet.cpp
+[310/1309] Link [x64] UnrealPak-TVOSTargetPlatformSettings.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/IOS/TVOSTPSet/UnrealPak-TVOSTargetPlatformSettings.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/IOS/TVOSTPSet/UnrealPak-TVOSTargetPlatformSettings.exp
+[311/1309] Compile [x64] Module.AndroidTargetPlatform.cpp
+[312/1309] Link [x64] UnrealPak-AndroidTargetPlatform.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Android/AndroidTargetPlatform/UnrealPak-AndroidTargetPlatform.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Android/AndroidTargetPlatform/UnrealPak-AndroidTargetPlatform.exp
+[313/1309] Compile [x64] Module.LinuxArm64TargetPlatform.cpp
+[314/1309] Compile [x64] Module.LinuxTargetPlatform.cpp
+[315/1309] Link [x64] UnrealPak-LinuxTargetPlatform.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Linux/LinuxTargetPlatform/UnrealPak-LinuxTargetPlatform.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Linux/LinuxTargetPlatform/UnrealPak-LinuxTargetPlatform.exp
+[316/1309] Link [x64] UnrealPak-LinuxArm64TargetPlatform.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/LinuxArm64/LinuxArm64TargetPlatform/UnrealPak-LinuxArm64TargetPlatform.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/LinuxArm64/LinuxArm64TargetPlatform/UnrealPak-LinuxArm64TargetPlatform.exp
+[317/1309] Compile [x64] Module.LArm64TPCon.cpp
+[318/1309] Link [x64] UnrealPak-LinuxArm64TargetPlatformControls.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/LinuxArm64/LArm64TPCon/UnrealPak-LinuxArm64TargetPlatformControls.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/LinuxArm64/LArm64TPCon/UnrealPak-LinuxArm64TargetPlatformControls.exp
+[319/1309] Compile [x64] Module.AndTPCon.cpp
+[320/1309] Link [x64] UnrealPak-AndroidTargetPlatformControls.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Android/AndTPCon/UnrealPak-AndroidTargetPlatformControls.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Android/AndTPCon/UnrealPak-AndroidTargetPlatformControls.exp
+[321/1309] Compile [x64] Module.WindowsTargetPlatform.cpp
+[322/1309] Link [x64] UnrealPak-WindowsTargetPlatform.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/WindowsTargetPlatform/UnrealPak-WindowsTargetPlatform.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/WindowsTargetPlatform/UnrealPak-WindowsTargetPlatform.exp
+[323/1309] Compile [x64] Module.VisionOSTPSet.cpp
+[324/1309] Link [x64] UnrealPak-VisionOSTargetPlatformSettings.lib
+  正在创建库 ../Platforms/VisionOS/Intermediate/Build/Win64/x64/UnrealPak/Development/IOS/VisionOSTPSet/UnrealPak-VisionOSTargetPlatformSettings.lib 和对象 ../Platforms/VisionOS/Intermediate/Build/Win64/x64/UnrealPak/Development/IOS/VisionOSTPSet/UnrealPak-VisionOSTargetPlatformSettings.exp
+[325/1309] Compile [x64] Module.PlatformCrypto.cpp
+[326/1309] Link [x64] UnrealPak-PlatformCrypto.lib
+  正在创建库 ../Plugins/Experimental/PlatformCrypto/Intermediate/Build/Win64/x64/UnrealPak/Development/PlatformCrypto/UnrealPak-PlatformCrypto.lib 和对象 ../Plugins/Experimental/PlatformCrypto/Intermediate/Build/Win64/x64/UnrealPak/Development/PlatformCrypto/UnrealPak-PlatformCrypto.exp
+[327/1309] Compile [x64] Module.ToolMenus.cpp
+[328/1309] Link [x64] UnrealPak-ToolMenus.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/ToolMenus/UnrealPak-ToolMenus.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/ToolMenus/UnrealPak-ToolMenus.exp
+[329/1309] Compile [x64] Module.IoStoreUtilities.2.cpp
+[330/1309] Compile [x64] Module.MessageLog.cpp
+[331/1309] Compile [x64] Module.PakFileUtilities.cpp
+[332/1309] Link [x64] UnrealPak-PakFileUtilities.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/PakFileUtilities/UnrealPak-PakFileUtilities.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/PakFileUtilities/UnrealPak-PakFileUtilities.exp
+[333/1309] Link [x64] UnrealPak-MessageLog.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/MessageLog/UnrealPak-MessageLog.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/MessageLog/UnrealPak-MessageLog.exp
+[334/1309] Compile [x64] Module.Messaging.cpp
+[335/1309] Link [x64] UnrealPak-Messaging.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Messaging/UnrealPak-Messaging.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Messaging/UnrealPak-Messaging.exp
+[336/1309] Compile [x64] Module.TcpMessaging.cpp
+[337/1309] Link [x64] UnrealPak-TcpMessaging.lib
+  正在创建库 ../Plugins/Messaging/TcpMessaging/Intermediate/Build/Win64/x64/UnrealPak/Development/TcpMessaging/UnrealPak-TcpMessaging.lib 和对象 ../Plugins/Messaging/TcpMessaging/Intermediate/Build/Win64/x64/UnrealPak/Development/TcpMessaging/UnrealPak-TcpMessaging.exp
+** For LyraServer-Linux-Development **
+[338/1309] Compile [x86-64] ChaosClothingSimulationMesh.ispc
+[339/1309] Compile [x86-64] ChaosClothingSimulation.ispc
+** For UnrealPak-Win64-Development **
+[340/1309] Compile [x64] Module.Virtualization.cpp
+[341/1309] Link [x64] UnrealPak-Virtualization.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Virtualization/UnrealPak-Virtualization.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Virtualization/UnrealPak-Virtualization.exp
+** For LyraServer-Linux-Development **
+[342/1309] Compile [x86-64] AABB.ispc
+** For UnrealPak-Win64-Development **
+[343/1309] Compile [x64] Module.TurnkeySupport.cpp
+[344/1309] Link [x64] UnrealPak-TurnkeySupport.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/TurnkeySupport/UnrealPak-TurnkeySupport.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/TurnkeySupport/UnrealPak-TurnkeySupport.exp
+[345/1309] Compile [x64] Module.PerforceSourceControl.cpp
+[346/1309] Link [x64] UnrealPak-PerforceSourceControl.lib
+  正在创建库 ../Plugins/Developer/PerforceSourceControl/Intermediate/Build/Win64/x64/UnrealPak/Development/PerforceSourceControl/UnrealPak-PerforceSourceControl.lib 和对象 ../Plugins/Developer/PerforceSourceControl/Intermediate/Build/Win64/x64/UnrealPak/Development/PerforceSourceControl/UnrealPak-PerforceSourceControl.exp
+** For LyraServer-Linux-Development **
+[347/1309] Compile [x86-64] PBDCollisionSolver.ispc
+[348/1309] Compile [x86-64] PBDEvolution.ispc
+[349/1309] Compile [x86-64] PBDAxialSpringConstraints.ispc
+[350/1309] Compile [x86-64] PBDPlanarConstraints.ispc
+[351/1309] Compile [x86-64] PBDMinEvolution.ispc
+[352/1309] Compile [x86-64] PBDLongRangeConstraints.ispc
+[353/1309] Compile [x86-64] ChaosClothingSimulationSolver.ispc
+[354/1309] Compile [x86-64] PBDBendingConstraints.ispc
+** For UnrealPak-Win64-Development **
+[355/1309] Compile [x64] Module.TypedElementFramework.cpp
+[356/1309] Link [x64] UnrealPak-TypedElementFramework.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/TypedElementFramework/UnrealPak-TypedElementFramework.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/TypedElementFramework/UnrealPak-TypedElementFramework.exp
+** For LyraServer-Linux-Development **
+[357/1309] Compile [x86-64] PBDJointSolverGaussSeidel.ispc
+[358/1309] Compile [x86-64] PBDSpringConstraints.ispc
+** For UnrealPak-Win64-Development **
+[359/1309] Compile [x64] Module.IoStoreUtilities.1.cpp
+[360/1309] Link [x64] UnrealPak-IoStoreUtilities.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/IoStoreUtilities/UnrealPak-IoStoreUtilities.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/IoStoreUtilities/UnrealPak-IoStoreUtilities.exp
+** For LyraServer-Linux-Development **
+[361/1309] Compile [x86-64] PerParticleDampVelocity.ispc
+[362/1309] Compile [x86-64] PerParticlePBDCollisionConstraintISPCDataVerification.ispc
+[363/1309] Compile [x86-64] PBDCollisionConstraints.ispc
+[364/1309] Compile [x86-64] TriangleMesh.ispc
+[365/1309] Compile [x86-64] PBDSoftBodyCollisionConstraint_Complex.ispc
+[366/1309] Compile [x86-64] PBDSphericalConstraint.ispc
+[367/1309] Compile [x86-64] SoftsMultiResConstraints.ispc
+[368/1309] Compile [x86-64] AnimEncoding_ConstantKeyLerp.ispc
+[369/1309] Compile [x86-64] XPBDSpringConstraints.ispc
+[370/1309] Compile [x86-64] PerParticlePBDCollisionConstraint.ispc
+[371/1309] Compile [x86-64] XPBDStretchBiasElementConstraints.ispc
+[372/1309] Compile [x86-64] VelocityField.ispc
+[373/1309] Compile [x86-64] AnimationRuntime.ispc
+** For LyraEditor-Win64-Development **
+[374/1309] Compile [x64] Module.LyraGame.1.cpp
+** For LyraServer-Linux-Development **
+[375/1309] Compile [x86-64] XPBDAnisotropicBendingConstraints.ispc
+[376/1309] Compile [x86-64] XPBDEmbeddedSpringConstraints.ispc
+** For LyraEditor-Win64-Development **
+[377/1309] Link [x64] UnrealEditor-LyraGame.lib
+  正在创建库 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Win64/x64/UnrealEditor/Development/LyraGame/UnrealEditor-LyraGame.lib 和对象 C:/Users/huaqijiang/.codex/worktrees/lyra-remote-evaluation/ModelTest/Intermediate/Build/Win64/x64/UnrealEditor/Development/LyraGame/UnrealEditor-LyraGame.exp
+** For LyraServer-Linux-Development **
+[378/1309] Compile [x86-64] GPUSkinVertexFactory.ispc
+[379/1309] Compile [x86-64] BonePose.ispc
+** For LyraEditor-Win64-Development **
+[380/1309] Link [x64] UnrealEditor-LyraGame.dll
+** For LyraServer-Linux-Development **
+[381/1309] Compile [x86-64] AnimEncoding_VariableKeyLerp.ispc
+[382/1309] Compile [x86-64] XPBDAnisotropicSpringConstraints.ispc
+[383/1309] Compile [x86-64] SkinnedAsset.ispc
+[384/1309] Compile [x86-64] KAggregateGeom.ispc
+[385/1309] Compile [x86-64] GeometryCollectionSceneProxy.ispc
+** For LyraEditor-Win64-Development **
+[386/1309] WriteMetadata LyraEditor.target [NoUba]
+** For LyraServer-Linux-Development **
+[387/1309] Compile [x86-64] GeometryCacheSceneProxy.ispc
+** For UnrealPak-Win64-Development **
+[388/1309] Compile Resource [x64] Default.rc2
+[389/1309] Convert Resource [x64] Default.rc2.res
+[390/1309] Compile [x64] MiMalloc.c
+** For LyraServer-Linux-Development **
+[391/1309] Compile [x86-64] XPBDBendingConstraints.ispc
+** For UnrealPak-Win64-Development **
+[392/1309] Compile [x64] Module.BuildSettings.cpp
+[393/1309] Link [x64] UnrealPak-BuildSettings.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/BuildSettings/UnrealPak-BuildSettings.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/BuildSettings/UnrealPak-BuildSettings.exp
+[394/1309] Link [x64] UnrealPak-BuildSettings.dll
+[395/1309] Link [x64] UnrealPak-Core.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Core/UnrealPak-Core.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/Core/UnrealPak-Core.exp
+** For LyraServer-Linux-Development **
+[396/1309] Compile [x86-64] AnimEncoding_PerTrackCompression.ispc
+** For UnrealPak-Win64-Development **
+[397/1309] Link [x64] UnrealPak-Projects.dll
+[398/1309] Link [x64] UnrealPak-DesktopPlatform.dll
+** For LyraServer-Linux-Development **
+[399/1309] Compile [x86-64] ConvertRotationSpace.ispc
+** For UnrealPak-Win64-Development **
+[400/1309] Link [x64] UnrealPak-Analytics.dll
+[401/1309] Link [x64] UnrealPak-InputCore.dll
+[402/1309] Link [x64] UnrealPak-RSA.dll
+[403/1309] Link [x64] UnrealPak-DeveloperSettings.dll
+[404/1309] Compile [x64] Module.AutoRTFM.cpp
+[405/1309] Link [x64] UnrealPak-SSL.dll
+[406/1309] Compile [x64] Module.CorePreciseFP.cpp
+[407/1309] Link [x64] UnrealPak-DevHttp.dll
+[408/1309] Link [x64] UnrealPak-AutoRTFM.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/AutoRTFM/UnrealPak-AutoRTFM.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/AutoRTFM/UnrealPak-AutoRTFM.exp
+[409/1309] Link [x64] UnrealPak-AnalyticsET.dll
+[410/1309] Link [x64] UnrealPak-DerivedDataCache.dll
+[411/1309] Link [x64] UnrealPak-Zen.dll
+[412/1309] Link [x64] UnrealPak-SourceControl.dll
+[413/1309] Link [x64] UnrealPak-Cbor.dll
+** For LyraServer-Linux-Development **
+[414/1309] Compile [x86-64] NiagaraDataInterfaceVectorField.ispc
+** For UnrealPak-Win64-Development **
+[415/1309] Link [x64] UnrealPak-DeveloperToolSettings.dll
+[416/1309] Link [x64] UnrealPak-IOSTargetPlatformSettings.dll
+[417/1309] Link [x64] UnrealPak-ImageCore.dll
+[418/1309] Link [x64] UnrealPak-NetCommon.dll
+[419/1309] Link [x64] UnrealPak-LinuxTargetPlatformSettings.dll
+[420/1309] Link [x64] UnrealPak-Sockets.dll
+[421/1309] Link [x64] UnrealPak-TelemetryUtils.dll
+[422/1309] Link [x64] UnrealPak-TurnkeyIO.dll
+[423/1309] Link [x64] UnrealPak-ApplicationCore.dll
+[424/1309] Link [x64] UnrealPak-PlatformCryptoTypes.dll
+[425/1309] Link [x64] UnrealPak-WindowsTargetPlatformSettings.dll
+[426/1309] Link [x64] UnrealPak-AnalyticsCSV.dll
+[427/1309] Link [x64] UnrealPak-WindowsD3D.dll
+[428/1309] Link [x64] UnrealPak-AnalyticsHorde.dll
+[429/1309] Link [x64] UnrealPak-AutoRTFM.dll
+[430/1309] Link [x64] UnrealPak-CorePreciseFP.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/CorePreciseFP/UnrealPak-CorePreciseFP.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/CorePreciseFP/UnrealPak-CorePreciseFP.exp
+[431/1309] Link [x64] UnrealPak-CorePreciseFP.dll
+[432/1309] Link [x64] UnrealPak-AnalyticsLog.dll
+[433/1309] Link [x64] UnrealPak-CookMetadata.dll
+[434/1309] Compile [x64] Module.TraceLog.cpp
+[435/1309] Link [x64] UnrealPak-StudioTelemetry.dll
+[436/1309] Link [x64] UnrealPak-TraceLog.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/TraceLog/UnrealPak-TraceLog.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/TraceLog/UnrealPak-TraceLog.exp
+[437/1309] Link [x64] UnrealPak-AndroidTargetPlatformSettings.dll
+[438/1309] Link [x64] UnrealPak-TraceLog.dll
+[439/1309] Link [x64] UnrealPak-EngineSettings.dll
+[440/1309] Link [x64] UnrealPak-EventLoop.dll
+[441/1309] Link [x64] UnrealPak-Json.dll
+[442/1309] Link [x64] UnrealPak-PakFile.dll
+[443/1309] Link [x64] UnrealPak-HTTP.dll
+** For LyraServer-Linux-Development **
+[444/1309] Compile [x86-64] GeometryCollectionComponent.ispc
+** For UnrealPak-Win64-Development **
+[445/1309] Link [x64] UnrealPak-RHI.dll
+[446/1309] Link [x64] UnrealPak-ImageWrapper.dll
+[447/1309] Link [x64] UnrealPak-AssetRegistry.dll
+[448/1309] Link [x64] UnrealPak-JsonUtilities.dll
+[449/1309] Link [x64] UnrealPak-LinuxArm64TargetPlatformSettings.dll
+[450/1309] Link [x64] UnrealPak-LinuxTargetPlatformControls.dll
+[451/1309] Link [x64] UnrealPak-Nanosvg.dll
+[452/1309] Link [x64] UnrealPak-MessageLog.dll
+[453/1309] Link [x64] UnrealPak-Networking.dll
+[454/1309] Link [x64] UnrealPak-AndroidDeviceDetection.dll
+[455/1309] Link [x64] UnrealPak-PIEPreviewDeviceSpecification.dll
+[456/1309] Link [x64] UnrealPak-SlateCore.dll
+[457/1309] Link [x64] UnrealPak-Slate.dll
+[458/1309] Link [x64] UnrealPak-CoreUObject.dll
+[459/1309] Link [x64] UnrealPak-PakFileUtilities.dll
+[460/1309] Link [x64] UnrealPak-SandboxFile.dll
+[461/1309] Link [x64] UnrealPak-Serialization.dll
+[462/1309] Link [x64] UnrealPak-IoStoreUtilities.dll
+[463/1309] Link [x64] UnrealPak-SessionMessages.dll
+[464/1309] Link [x64] UnrealPak-StateStream.dll
+[465/1309] Link [x64] UnrealPak-Core.dll
+[466/1309] Link [x64] UnrealPak-TextureFormat.dll
+[467/1309] Link [x64] UnrealPak-TargetPlatform.dll
+[468/1309] Link [x64] UnrealPak-RenderCore.dll
+[469/1309] Link [x64] UnrealPak-AudioPlatformConfiguration.dll
+[470/1309] Link [x64] UnrealPak-UELibSampleRate.dll
+[471/1309] Link [x64] UnrealPak-TypedElementFramework.dll
+[472/1309] Link [x64] UnrealPak-ToolMenus.dll
+[473/1309] Link [x64] UnrealPak-UnrealEdMessages.dll
+[474/1309] Link [x64] UnrealPak-LauncherServices.dll
+[475/1309] Link [x64] UnrealPak-WindowsTargetPlatformControls.dll
+[476/1309] Link [x64] UnrealPak-PlatformCryptoContext.dll
+[477/1309] Link [x64] UnrealPak-AndroidTargetPlatform.dll
+[478/1309] Link [x64] UnrealPak-AndroidTargetPlatformControls.dll
+** For LyraServer-Linux-Development **
+[479/1309] Compile [x86-64] FloatArrayMath.ispc
+** For UnrealPak-Win64-Development **
+[480/1309] Link [x64] UnrealPak-TVOSTargetPlatformSettings.dll
+[481/1309] Link [x64] UnrealPak-LinuxArm64TargetPlatformControls.dll
+[482/1309] Link [x64] UnrealPak-LinuxTargetPlatform.dll
+[483/1309] Link [x64] UnrealPak-LinuxArm64TargetPlatform.dll
+[484/1309] Link [x64] UnrealPak-Messaging.dll
+[485/1309] Link [x64] UnrealPak-WindowsTargetPlatform.dll
+[486/1309] Link [x64] UnrealPak-Virtualization.dll
+[487/1309] Link [x64] UnrealPak-VisionOSTargetPlatformSettings.dll
+[488/1309] Compile Resource [x64] UnrealPak-Default.rc2
+[489/1309] Link [x64] UnrealPak-PlatformCrypto.dll
+[490/1309] Link [x64] UnrealPak-TcpMessaging.dll
+[491/1309] Link [x64] UnrealPak-TurnkeySupport.dll
+[492/1309] Link [x64] UnrealPak-PerforceSourceControl.dll
+** For LyraServer-Linux-Development **
+[493/1309] Compile Module.AISupportModule.cpp
+[494/1309] Compile Module.AESGCMHandlerComponent.cpp
+[495/1309] Compile [x86-64] DeadBlending.ispc
+[496/1309] Compile Module.AVIWriter.cpp
+[497/1309] Compile [x86-64] PBDKinematicTriangleMeshCollisions.ispc
+[498/1309] Compile Module.ActorLayerUtilities.cpp
+[499/1309] Compile Module.Advertising.cpp
+[500/1309] Compile Module.AdpcmAudioDecoder.cpp
+[501/1309] Compile Module.AnalyticsCSV.cpp
+[502/1309] Compile Module.AnalyticsHorde.cpp
+[503/1309] Compile Module.ActorSequence.cpp
+[504/1309] Compile Module.AnalyticsLog.cpp
+[505/1309] Compile Module.AndroidFileServer.cpp
+** For UnrealPak-Win64-Development **
+[506/1309] Compile [x64] Module.UnrealPak.cpp
+[507/1309] Link [x64] UnrealPak.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/UnrealPak/Development/UnrealPak.lib 和对象 ../Intermediate/Build/Win64/x64/UnrealPak/Development/UnrealPak.exp
+** For LyraServer-Linux-Development **
+[508/1309] Compile Module.ACLPlugin.cpp
+** For UnrealPak-Win64-Development **
+[509/1309] Link [x64] UnrealPak.exe
+** For LyraServer-Linux-Development **
+[510/1309] Compile Module.Analytics.cpp
+[511/1309] Compile Module.AnalyticsET.cpp
+** For UnrealPak-Win64-Development **
+[512/1309] WriteMetadata UnrealPak.version [NoUba]
+** For LyraServer-Linux-Development **
+[513/1309] Compile Module.AndroidPermission.cpp
+** For UnrealPak-Win64-Development **
+[514/1309] WriteMetadata UnrealPak.target [NoUba]
+** For LyraServer-Linux-Development **
+[515/1309] Compile Module.AITestSuite.cpp
+[516/1309] Compile Module.AnimLLRun.cpp
+[517/1309] Compile Module.AIModule.1.cpp
+[518/1309] Compile Module.AnimationCore.cpp
+[519/1309] Compile Module.AIModule.2.cpp
+[520/1309] Compile Module.AppleImageUtils.cpp
+[521/1309] Compile Module.AnimationSharing.cpp
+[522/1309] Compile Module.AIModule.4.cpp
+[523/1309] Compile Module.AIModule.3.cpp
+[524/1309] Compile Module.ArchVisCharacter.cpp
+[525/1309] Compile Module.AnimationWarpingRuntime.cpp
+[526/1309] Compile Module.AppFramework.2.cpp
+[527/1309] Compile Module.AssetTags.cpp
+[528/1309] Compile Module.AdvancedWidgets.cpp
+[529/1309] Compile Module.ApplicationCore.cpp
+[530/1309] Compile [x86-64] PBDSoftBodyCollisionConstraint_Simple.ispc
+[531/1309] Compile Module.AsyncMessageSystemTests.cpp
+[532/1309] Compile Module.AudioCaptureCore.cpp
+[533/1309] Compile Module.AssetRegistry.3.cpp
+[534/1309] Compile Module.AsyncMixin.cpp
+[535/1309] Compile Module.AudioAnalyzer.cpp
+[536/1309] Compile Module.AsyncMessageSystem.cpp
+[537/1309] Compile Module.AudioCapture.cpp
+[538/1309] Compile Module.AudioChannelAgnosticCore.cpp
+[539/1309] Compile Module.AudioLinkCore.cpp
+[540/1309] Compile Module.AudioExtensions.cpp
+[541/1309] Compile Module.AudioMixerCore.cpp
+[542/1309] Compile Module.AudioInsightsRuntime.cpp
+[543/1309] Compile Module.AssetRegistry.1.cpp
+[544/1309] Compile Module.AudioLinkEngine.cpp
+[545/1309] Compile Module.AudioGameplay.cpp
+[546/1309] Compile Module.AudioGameplayVolume.cpp
+[547/1309] Compile Module.AudioPlatformConfiguration.cpp
+[548/1309] Compile Module.AudioMixer.3.cpp
+[549/1309] Compile Module.AssetRegistry.4.cpp
+[550/1309] Compile Module.AutoRTFM.cpp
+[551/1309] Compile Module.AppFramework.3.cpp
+[552/1309] Compile Module.AudioSynesthesia.cpp
+[553/1309] Compile Module.AudioSynesthesiaCore.cpp
+[554/1309] Compile Module.AutomationMessages.cpp
+[555/1309] Compile Module.AppFramework.1.cpp
+[556/1309] Compile Module.AnimGraphRuntime.cpp
+[557/1309] Compile Module.AudioMixer.2.cpp
+[558/1309] Compile Module.AssetRegistry.2.cpp
+[559/1309] Compile Module.AutomationTest.cpp
+[560/1309] Compile Module.AudioWidgetsCore.cpp
+[561/1309] Compile Module.AutomationUtils.cpp
+[562/1309] Compile Module.BandwidthDebugDelegates.cpp
+[563/1309] Compile Module.AvfMediaFactory.cpp
+[564/1309] Compile Module.BandwidthMeasurementTool.cpp
+[565/1309] Compile Module.BackChannel.cpp
+[566/1309] Compile Module.AudioMixer.1.cpp
+[567/1309] Compile Module.AutomationWorker.cpp
+[568/1309] Compile Module.AutomationController.cpp
+[569/1309] Compile Module.BuildSettings.cpp
+[570/1309] Compile Module.BinkAudioDecoder.cpp
+[571/1309] Compile Module.AutomationDriver.cpp
+[572/1309] Compile Module.CQTestEnhancedInput.cpp
+[573/1309] Compile Module.AutomatedPerfTesting.cpp
+[574/1309] Compile Module.Cbor.cpp
+[575/1309] Compile Module.CQTestEnhancedInputTests.cpp
+[576/1309] Compile Module.CQTest.cpp
+[577/1309] Compile Module.CableComponent.cpp
+[578/1309] Compile Module.ChaosCore.cpp
+[579/1309] Compile Module.Buoyancy.cpp
+[580/1309] Compile Module.AudioModulation.cpp
+[581/1309] Compile Module.BuildPatchServices.1.cpp
+[582/1309] Compile Module.ChaosUserDataPT.cpp
+[583/1309] Compile Module.BuildPatchServices.3.cpp
+[584/1309] Compile Module.BuildPatchServices.2.cpp
+[585/1309] Compile Module.AudioWidgets.cpp
+[586/1309] Compile Module.ChaosVDRuntime.cpp
+[587/1309] Compile Module.CQTestTests.cpp
+[588/1309] Compile Module.BuildPatchServices.4.cpp
+[589/1309] Compile Module.ChaosSolverEngine.cpp
+[590/1309] Compile Module.ChaosVDBlueprint.cpp
+[591/1309] Compile Module.ChaosCaching.cpp
+[592/1309] Compile Module.ChaosNiagara.cpp
+[593/1309] Compile Module.Chaos.12.cpp
+[594/1309] Compile Module.Chaos.13.cpp
+[595/1309] Compile Module.Chaos.11.cpp
+[596/1309] Compile Module.Chaos.17.cpp
+[597/1309] Compile Module.Chaos.2.cpp
+[598/1309] Compile Module.ChaosCloth.cpp
+[599/1309] Compile Module.Chaos.1.cpp
+[600/1309] Compile Module.Chaos.10.cpp
+[601/1309] Compile Module.Chaos.15.cpp
+[602/1309] Compile Module.Chaos.14.cpp
+[603/1309] Compile Module.Chaos.20.cpp
+[604/1309] Compile Module.Chaos.21.cpp
+[605/1309] Compile Module.Chaos.18.cpp
+[606/1309] Compile Module.Chaos.16.cpp
+[607/1309] Compile Module.Chaos.23.cpp
+[608/1309] Compile Module.Chaos.22.cpp
+[609/1309] Compile Module.Chaos.24.cpp
+[610/1309] Compile Module.Chaos.28.cpp
+[611/1309] Compile Module.Chaos.25.cpp
+[612/1309] Compile Module.Chaos.6.cpp
+[613/1309] Compile Module.CharacterAI.cpp
+[614/1309] Compile Module.Chaos.27.cpp
+[615/1309] Compile Module.Chaos.19.cpp
+[616/1309] Compile Module.ClientPilot.cpp
+[617/1309] Compile Module.ChunkDownloader.cpp
+[618/1309] Compile Module.ClothingSystemRuntimeNv.cpp
+[619/1309] Compile Module.Chaos.29.cpp
+[620/1309] Compile Module.Chaos.7.cpp
+[621/1309] Compile Module.CinematicCamera.cpp
+[622/1309] Compile Module.Chaos.9.cpp
+[623/1309] Compile Module.Chaos.5.cpp
+[624/1309] Compile Module.CommonStartupLoadingScreen.cpp
+[625/1309] Compile Module.ClothSysRuntimeIntrfc.cpp
+[626/1309] Compile Module.Chaos.26.cpp
+[627/1309] Compile Module.Chaos.3.cpp
+[628/1309] Compile Module.CommonLoadingScreen.cpp
+[629/1309] Compile Module.Chaos.4.cpp
+[630/1309] Compile Module.CommonInput.cpp
+[631/1309] Compile Module.Chaos.8.cpp
+[632/1309] Compile Module.ConsoleVariablesEditorRuntime.cpp
+[633/1309] Compile Module.ClothingSystemRuntimeCommon.cpp
+[634/1309] Compile Module.ComputeDataInterface.cpp
+[635/1309] Compile Module.CommonGame.cpp
+[636/1309] Compile Module.CommonConversationRuntime.cpp
+[637/1309] Compile Module.ControlFlows.cpp
+[638/1309] Compile Module.CompositeCore.cpp
+[639/1309] Compile Module.CommonUser.cpp
+[640/1309] Compile Module.ComputeFramework.cpp
+[641/1309] Compile Module.CookOnTheFly.cpp
+[642/1309] Compile Module.ControlRigSpline.cpp
+[643/1309] Compile Module.CorePreciseFP.cpp
+[644/1309] Compile Module.ContextualAnimation.cpp
+[645/1309] Compile Module.Constraints.cpp
+[646/1309] Compile Module.CoreOnline.cpp
+[647/1309] Compile Module.ControlRig.5.cpp
+[648/1309] Compile Module.CoreUObject.10.cpp
+[649/1309] Compile Module.CoreUObject.15.cpp
+[650/1309] Compile Module.ControlRigPhysics.cpp
+[651/1309] Compile Module.CoreUObject.1.cpp
+[652/1309] Compile Module.CoreUObject.11.cpp
+[653/1309] Compile Module.CoreUObject.16.cpp
+[654/1309] Compile Module.CoreUObject.19.cpp
+[655/1309] Compile Module.CoreUObject.12.cpp
+[656/1309] Compile Module.CoreUObject.13.cpp
+[657/1309] Compile Module.CoreUObject.17.cpp
+[658/1309] Compile Module.ControlRig.2.cpp
+[659/1309] Compile Module.CoreUObject.14.cpp
+[660/1309] Compile Module.CommonUI.cpp
+[661/1309] Compile Module.CoreUObject.18.cpp
+[662/1309] Compile Module.CoreUObject.3.cpp
+[663/1309] Compile Module.CoreUObject.2.cpp
+[664/1309] Compile MiMalloc.c
+[665/1309] Compile Module.ControlRig.1.cpp
+[666/1309] Compile Module.CoreUObject.5.cpp
+[667/1309] Compile Module.CoreUObject.20.cpp
+[668/1309] Compile Module.CoreUObject.4.cpp
+[669/1309] Compile Module.ControlRig.3.cpp
+[670/1309] Compile Module.CoreUObject.8.cpp
+[671/1309] Compile Module.CoreUObject.9.cpp
+[672/1309] Compile Module.Core.1.cpp
+[673/1309] Compile Module.Core.13.cpp
+[674/1309] Compile Module.CoreUObject.7.cpp
+[675/1309] Compile Module.Core.11.cpp
+[676/1309] Compile Module.Core.10.cpp
+[677/1309] Compile Module.Core.12.cpp
+[678/1309] Compile Module.Core.15.cpp
+[679/1309] Compile Module.CoreUObject.6.cpp
+[680/1309] Compile Module.Core.14.cpp
+[681/1309] Compile Module.Core.19.cpp
+[682/1309] Compile Module.Core.18.cpp
+[683/1309] Compile Module.ControlRig.4.cpp
+[684/1309] Compile Module.Core.16.cpp
+[685/1309] Compile Module.CsvMetrics.cpp
+[686/1309] Compile Module.Core.3.cpp
+[687/1309] Compile Module.Core.5.cpp
+[688/1309] Compile Module.CustomMeshComponent.cpp
+[689/1309] Compile Module.DTLSHandlerComponent.cpp
+[690/1309] Compile Module.Core.20.cpp
+[691/1309] Compile Module.Core.8.cpp
+[692/1309] Compile Module.Core.4.cpp
+[693/1309] Compile Module.DataflowMedialSkeleton.cpp
+[694/1309] Compile Module.Core.17.cpp
+[695/1309] Compile Module.Core.7.cpp
+[696/1309] Compile Module.Core.6.cpp
+[697/1309] Compile Module.DataRegistry.cpp
+[698/1309] Compile Module.DataflowEnginePlugin.cpp
+[699/1309] Compile Module.DeveloperSettings.cpp
+[700/1309] Compile Module.DownlinkBandwidthManager.cpp
+[701/1309] Compile Module.DrawPrimitiveDebugger.cpp
+[702/1309] Compile Module.DirectoryWatcher.cpp
+[703/1309] Compile Module.DesktopPlatform.cpp
+[704/1309] Compile Module.DatasmithContent.cpp
+[705/1309] Compile Module.DataflowSimulation.cpp
+[706/1309] Compile Module.Core.9.cpp
+[707/1309] Compile Module.EditorAnalyticsSession.cpp
+[708/1309] Compile Module.EditableComputeGraph.cpp
+[709/1309] Compile Module.EngineSettings.cpp
+[710/1309] Compile Module.EngineMessages.cpp
+[711/1309] Compile Module.EngineCameras.cpp
+[712/1309] Compile Module.DataflowEngine.cpp
+[713/1309] Compile Module.Core.2.cpp
+[714/1309] Compile Module.Engine.1.cpp
+[715/1309] Compile Module.DataflowCore.cpp
+[716/1309] Compile Module.Engine.12.cpp
+[717/1309] Compile Module.Engine.10.cpp
+[718/1309] Compile Module.Engine.13.cpp
+[719/1309] Compile Module.DynamicMesh.1.cpp
+[720/1309] Compile Module.DynamicMesh.2.cpp
+[721/1309] Compile Module.DataflowNodes.cpp
+[722/1309] Compile Module.Engine.11.cpp
+[723/1309] Compile Module.Engine.2.cpp
+[724/1309] Compile Module.DynamicMesh.4.cpp
+[725/1309] Compile Module.Engine.16.cpp
+[726/1309] Compile Module.Engine.14.cpp
+[727/1309] Compile Module.DynamicMesh.3.cpp
+[728/1309] Compile Module.Engine.22.cpp
+[729/1309] Compile Module.Engine.19.cpp
+[730/1309] Compile Module.Engine.18.cpp

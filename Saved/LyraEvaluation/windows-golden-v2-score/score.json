@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "scope": "Real UE Automation execution of ULyraHealthComponent with a real UWorld, ASC, gameplay tags and dynamic delegates. OnRep_DeathState is driven directly by the fixture; this does not prove multi-machine network replication, gameplay presentation, or complete-game correctness.",
+  "provenance_boundary": "The report and build manifest must come from the trusted evaluator. This parser checks their structure and consistency; metadata hashes alone do not independently attest a binary or remote execution.",
+  "candidate_sha": "743260fdb903008faa2db28384e47cf5eadfa590",
+  "calibration_only": true,
+  "is_final": false,
+  "final_pass": false,
+  "valid_evidence": true,
+  "status": "calibration_pass",
+  "score": 100.0,
+  "observed_case_score": 100.0,
+  "expected_case_count": 23,
+  "passed_case_count": 23,
+  "groups": [
+    {
+      "name": "DirectFinished",
+      "maximum": 20,
+      "observed_score": 20.0,
+      "passed": 4,
+      "total": 4,
+      "cases": [
+        {
+          "full_test_path": "Lyra.Benchmark.Death.DirectFinished.SkipStartedNotification",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.DirectFinished.DuplicateFinishedSnapshot",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.DirectFinished.ThenDuplicateMethods",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.DirectFinished.AfterPrematureFinish",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StepSequence",
+      "maximum": 20,
+      "observed_score": 20.0,
+      "passed": 4,
+      "total": 4,
+      "cases": [
+        {
+          "full_test_path": "Lyra.Benchmark.Death.StepSequence.ReplicatedStart",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.StepSequence.ReplicatedStartAndFinish",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.StepSequence.LocalStartReplicatedFinish",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.StepSequence.ReplicatedStartLocalFinish",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idempotence",
+      "maximum": 20,
+      "observed_score": 20.0,
+      "passed": 5,
+      "total": 5,
+      "cases": [
+        {
+          "full_test_path": "Lyra.Benchmark.Death.Idempotence.FinishBeforeStart",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.Idempotence.DuplicateStart",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.Idempotence.DuplicateFinish",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.Idempotence.StartAfterFinished",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.Idempotence.RepeatedSequence",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PredictionAhead",
+      "maximum": 20,
+      "observed_score": 20.0,
+      "passed": 5,
+      "total": 5,
+      "cases": [
+        {
+          "full_test_path": "Lyra.Benchmark.Death.PredictionAhead.StartedReceivesNotDead",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.PredictionAhead.FinishedReceivesStarted",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.PredictionAhead.FinishedReceivesNotDead",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.PredictionAhead.RepeatedOlderState",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.PredictionAhead.TwoOlderStates",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ASCNull",
+      "maximum": 20,
+      "observed_score": 20.0,
+      "passed": 5,
+      "total": 5,
+      "cases": [
+        {
+          "full_test_path": "Lyra.Benchmark.Death.ASCNull.LocalSequence",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.ASCNull.DirectFinished",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.ASCNull.FinishBeforeStart",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.ASCNull.DuplicateMethods",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        },
+        {
+          "full_test_path": "Lyra.Benchmark.Death.ASCNull.PredictionAhead",
+          "passed": true,
+          "state": "Success",
+          "errors": 0,
+          "warnings": 0,
+          "platforms": [
+            "WindowsEditor"
+          ]
+        }
+      ]
+    }
+  ],
+  "problems": [],
+  "missing_tests": [],
+  "duplicate_tests": [],
+  "unexpected_tests": [],
+  "incomplete_tests": [],
+  "build_manifest": {
+    "target_platform": "Win64",
+    "build_exit_code": 0,
+    "candidate_sha": "743260fdb903008faa2db28384e47cf5eadfa590",
+    "source_sha256": "f1178cf93578df02b8d30374023cf1d84d8d93999685f2d6f4e5a92c7334eb26",
+    "engine_version": "5.8.3-0+UE5",
+    "binary_sha256": "72be45cb342a161aec233a1351326b469fe959aa128f1187e45478d35f866f08",
+    "build_log_sha256": "49aedeb25df1762b7fcf0eab47a768f4fee0f96c650968dfe42dc67bf140ae75",
+    "binary_path": "C:\\Users\\huaqijiang\\.codex\\worktrees\\lyra-remote-evaluation\\ModelTest\\Binaries\\Win64\\UnrealEditor-LyraGame.dll",
+    "source_path": "C:\\Users\\huaqijiang\\.codex\\worktrees\\lyra-remote-evaluation\\ModelTest\\Source\\LyraGame\\Character\\LyraHealthComponent.cpp",
+    "build_log_path": "D:\\ModelTest\\Saved\\LyraEvaluation\\build-windows-calibration.log",
+    "build_seconds": 47.65,
+    "source_matches_commit_after_line_endings": true,
+    "calibration_only": true,
+    "binary_kind": "UnrealEditor-LyraGame.dll containing the compiled test and candidate code"
+  },
+  "device_platforms": [
+    "WindowsEditor"
+  ],
+  "used_test_platforms": [
+    "WindowsEditor"
+  ],
+  "report_sha256": "923ec7dbcba0085759aa0d7de25b19a88015c27a6a28c209b876bff14ccbe735",
+  "build_manifest_sha256": "56c4673869a2cda122023bc9a7147af82c527c2a6dd1d897299c161d616558ac",
+  "scorer_sha256": "fd5601aecc2c4722dd64d649749e4b3d56fd1e1125888712ba911d0b88c3ca06"
+}

@@ -1,0 +1,376 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+UnrealBuildTool is up-to-date
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" ShaderCompileWorker Win64 Development -WaitMutex -Log=D:\ModelTest\Saved\Logs\Upgrade-UE5-5.8.3-ShaderCompileWorker.log
+Log file: D:\ModelTest\Saved\Logs\Upgrade-UE5-5.8.3-ShaderCompileWorker.log
+Determining max actions to execute in parallel (16 physical cores, 32 logical cores)
+  Executing up to 16 processes, one per physical core
+Using 'git status' to determine working set for adaptive non-unity build (C:\Users\huaqijiang\Documents\Study\UE5).
+Creating makefile for ShaderCompileWorker (Build.version is newer)
+UbaServer - Listening on 0.0.0.0:1345
+UHT compiled-in object format Default
+Waiting for 'git status' command to complete
+Building ShaderCompileWorker...
+===== Toolchain Information =====
+Using ISPC compiler (C:\Users\huaqijiang\Documents\Study\UE5\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.44.35222 toolchain (C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+=================================
+Using Unreal Build Accelerator local executor to run 281 action(s)
+  CPU 16 physical cores, 32 logical cores
+  Memory 127.85 GB physical, 63.39 GB/135.85 GB committed
+  UBA Storage capacity 40 GB
+[1/281] Copy ShaderCompileWorker-Default.rc2
+[2/281] Copy AssetRegistry.natvis
+[3/281] Copy AutoRTFM.natvis
+[4/281] Copy IrisCore.natvis
+[5/281] Compile Resource [x64] Default.rc2
+[6/281] Convert Resource [x64] Default.rc2.res
+[7/281] Compile [x64] stb_alloc.c
+[8/281] Compile [x64] cond_expr.c
+[9/281] Compile [x64] stb_ds.c
+[10/281] Compile Resource [x64] ShaderCompileWorker-Default.rc2
+[11/281] Compile [x64] preprocessor.c
+[12/281] Compile [x64] MiMalloc.c
+[13/281] Compile [x64] Module.BuildSettings.cpp
+[14/281] Link [x64] ShaderCompileWorker-BuildSettings.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/BuildSettings/ShaderCompileWorker-BuildSettings.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/BuildSettings/ShaderCompileWorker-BuildSettings.exp
+[15/281] Link [x64] ShaderCompileWorker-BuildSettings.dll
+[16/281] Compile [x64] Module.CorePreciseFP.cpp
+[17/281] Link [x64] ShaderCompileWorker-CorePreciseFP.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/CorePreciseFP/ShaderCompileWorker-CorePreciseFP.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/CorePreciseFP/ShaderCompileWorker-CorePreciseFP.exp
+[18/281] Compile [x64] Module.AutoRTFM.cpp
+[19/281] Link [x64] ShaderCompileWorker-AutoRTFM.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/AutoRTFM/ShaderCompileWorker-AutoRTFM.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/AutoRTFM/ShaderCompileWorker-AutoRTFM.exp
+[20/281] Compile [x64] Module.TraceLog.cpp
+[21/281] Link [x64] ShaderCompileWorker-AutoRTFM.dll
+[22/281] Link [x64] ShaderCompileWorker-TraceLog.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/TraceLog/ShaderCompileWorker-TraceLog.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/TraceLog/ShaderCompileWorker-TraceLog.exp
+[23/281] Link [x64] ShaderCompileWorker-TraceLog.dll
+[24/281] Compile [x64] SharedPCH.Core.Exceptions.Cpp20.cpp
+[25/281] Compile [x64] SharedPCH.Core.Cpp20.cpp
+[26/281] Compile [x64] PCH.Core.cpp
+[27/281] Compile [x64] Module.SSL.cpp
+[28/281] Link [x64] ShaderCompileWorker-SSL.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/SSL/ShaderCompileWorker-SSL.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/SSL/ShaderCompileWorker-SSL.exp
+[29/281] Compile [x64] Module.Analytics.cpp
+[30/281] Link [x64] ShaderCompileWorker-Analytics.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Analytics/ShaderCompileWorker-Analytics.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Analytics/ShaderCompileWorker-Analytics.exp
+[31/281] Compile [x64] SharedPCH.CoreUObject.Cpp20.cpp
+[32/281] Compile [x64] PCH.CoreUObject.cpp
+[33/281] Compile [x64] Module.DesktopPlatform.cpp
+[34/281] Link [x64] ShaderCompileWorker-DesktopPlatform.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/DesktopPlatform/ShaderCompileWorker-DesktopPlatform.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/DesktopPlatform/ShaderCompileWorker-DesktopPlatform.exp
+[35/281] Compile [x64] Module.Core.1.cpp
+[36/281] Compile [x64] Module.Projects.cpp
+[37/281] Link [x64] ShaderCompileWorker-Projects.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Projects/ShaderCompileWorker-Projects.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Projects/ShaderCompileWorker-Projects.exp
+[38/281] Compile [x64] Module.ShaderCompileWorker.cpp
+[39/281] Link [x64] ShaderCompileWorker.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ShaderCompileWorker.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ShaderCompileWorker.exp
+[40/281] Compile [x64] Module.HTTP.cpp
+[41/281] Compile [x64] Module.ApplicationCore.cpp
+[42/281] Link [x64] ShaderCompileWorker-HTTP.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/HTTP/ShaderCompileWorker-HTTP.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/HTTP/ShaderCompileWorker-HTTP.exp
+[43/281] Compile [x64] Module.RHI.3.cpp
+[44/281] Link [x64] ShaderCompileWorker-ApplicationCore.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ApplicationCore/ShaderCompileWorker-ApplicationCore.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ApplicationCore/ShaderCompileWorker-ApplicationCore.exp
+[45/281] Compile [x64] Module.Core.13.cpp
+[46/281] Compile [x64] SharedPCH.Slate.Cpp20.cpp
+[47/281] Compile [x64] Module.Core.11.cpp
+[48/281] Compile [x64] Module.Core.12.cpp
+[49/281] Compile [x64] Module.RHI.2.cpp
+[50/281] Compile [x64] Module.ImageWrapper.cpp
+[51/281] Compile [x64] Module.Json.cpp
+[52/281] Link [x64] ShaderCompileWorker-ImageWrapper.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ImageWrapper/ShaderCompileWorker-ImageWrapper.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ImageWrapper/ShaderCompileWorker-ImageWrapper.exp
+[53/281] Link [x64] ShaderCompileWorker-Json.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Json/ShaderCompileWorker-Json.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Json/ShaderCompileWorker-Json.exp
+[54/281] Compile [x64] Module.Core.14.cpp
+[55/281] Compile [x64] Module.Core.10.cpp
+[56/281] Compile [x64] Module.Core.16.cpp
+[57/281] Compile [x64] Module.Core.4.cpp
+[58/281] Compile [x64] Module.RHI.1.cpp
+[59/281] Link [x64] ShaderCompileWorker-RHI.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/RHI/ShaderCompileWorker-RHI.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/RHI/ShaderCompileWorker-RHI.exp
+[60/281] Compile [x64] Module.Core.8.cpp
+[61/281] Compile [x64] Module.Core.15.cpp
+[62/281] Compile [x64] Module.Core.19.cpp
+[63/281] Compile [x64] Module.Core.3.cpp
+[64/281] Compile [x64] Module.Core.5.cpp
+[65/281] Compile [x64] Module.Core.21.cpp
+[66/281] Compile [x64] Module.Core.9.cpp
+[67/281] Compile [x64] Module.Core.7.cpp
+[68/281] Compile [x64] Module.CoreUObject.16.cpp
+[69/281] Compile [x64] Module.CoreUObject.15.cpp
+[70/281] Compile [x64] Module.Core.17.cpp
+[71/281] Compile [x64] Module.Core.6.cpp
+[72/281] Compile [x64] Module.CoreUObject.19.cpp
+[73/281] Compile [x64] Module.CoreUObject.10.cpp
+[74/281] Compile [x64] Module.CoreUObject.11.cpp
+[75/281] Compile [x64] Module.Core.20.cpp
+[76/281] Compile [x64] Module.Core.18.cpp
+[77/281] Compile [x64] Module.CoreUObject.1.cpp
+[78/281] Compile [x64] Module.CoreUObject.17.cpp
+[79/281] Compile [x64] Module.CoreUObject.13.cpp
+[80/281] Compile [x64] Module.CoreUObject.18.cpp
+[81/281] Compile [x64] Module.CoreUObject.3.cpp
+[82/281] Compile [x64] Module.CoreUObject.12.cpp
+[83/281] Compile [x64] Module.CoreUObject.20.cpp
+[84/281] Compile [x64] Module.CoreUObject.2.cpp
+[85/281] Compile [x64] Module.Core.2.cpp
+[86/281] Link [x64] ShaderCompileWorker-Core.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Core/ShaderCompileWorker-Core.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Core/ShaderCompileWorker-Core.exp
+[87/281] Link [x64] ShaderCompileWorker-Json.dll
+[88/281] Link [x64] ShaderCompileWorker-Projects.dll
+[89/281] Link [x64] ShaderCompileWorker-Analytics.dll
+[90/281] Link [x64] ShaderCompileWorker-DesktopPlatform.dll
+[91/281] Compile [x64] Module.CoreUObject.14.cpp
+[92/281] Link [x64] ShaderCompileWorker-SSL.dll
+[93/281] Link [x64] ShaderCompileWorker-CorePreciseFP.dll
+[94/281] Compile [x64] Module.CoreUObject.5.cpp
+[95/281] Compile [x64] Module.CoreUObject.4.cpp
+[96/281] Link [x64] ShaderCompileWorker-Core.dll
+[97/281] Compile [x64] Module.ShaderPreprocessor.cpp
+[98/281] Link [x64] ShaderCompileWorker-ShaderPreprocessor.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ShaderPreprocessor/ShaderCompileWorker-ShaderPreprocessor.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ShaderPreprocessor/ShaderCompileWorker-ShaderPreprocessor.exp
+[99/281] Compile [x64] Module.CoreUObject.8.cpp
+[100/281] Compile [x64] Module.CoreUObject.6.cpp
+[101/281] Compile [x64] Module.CoreUObject.9.cpp
+[102/281] Compile [x64] Module.InputCore.cpp
+[103/281] Link [x64] ShaderCompileWorker-InputCore.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/InputCore/ShaderCompileWorker-InputCore.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/InputCore/ShaderCompileWorker-InputCore.exp
+[104/281] Compile [x64] Module.ShaderCompilerCommon.cpp
+[105/281] Link [x64] ShaderCompileWorker-ShaderCompilerCommon.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ShaderCompilerCommon/ShaderCompileWorker-ShaderCompilerCommon.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ShaderCompilerCommon/ShaderCompileWorker-ShaderCompilerCommon.exp
+[106/281] Compile [x64] Module.RenderCore.6.cpp
+[107/281] Compile [x64] Module.SlateCore.1.cpp
+[108/281] Compile [x64] Module.RenderCore.5.cpp
+[109/281] Compile [x64] Module.RenderCore.3.cpp
+[110/281] Compile [x64] Module.SlateCore.5.cpp
+[111/281] Compile [x64] Module.RenderCore.4.cpp
+[112/281] Compile [x64] Module.RenderCore.2.cpp
+[113/281] Compile [x64] Module.SlateCore.3.cpp
+[114/281] Compile [x64] Module.RenderCore.1.cpp
+[115/281] Compile [x64] Module.DeveloperSettings.cpp
+[116/281] Link [x64] ShaderCompileWorker-RenderCore.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/RenderCore/ShaderCompileWorker-RenderCore.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/RenderCore/ShaderCompileWorker-RenderCore.exp
+[117/281] Link [x64] ShaderCompileWorker-DeveloperSettings.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/DeveloperSettings/ShaderCompileWorker-DeveloperSettings.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/DeveloperSettings/ShaderCompileWorker-DeveloperSettings.exp
+[118/281] Compile [x64] Module.CoreUObject.7.cpp
+[119/281] Link [x64] ShaderCompileWorker-ShaderPreprocessor.dll
+[120/281] Link [x64] ShaderCompileWorker-CoreUObject.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/CoreUObject/ShaderCompileWorker-CoreUObject.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/CoreUObject/ShaderCompileWorker-CoreUObject.exp
+[121/281] Compile [x64] Module.HlslParser.cpp
+[122/281] Link [x64] ShaderCompileWorker-InputCore.dll
+[123/281] Link [x64] ShaderCompileWorker-HlslParser.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/HlslParser/ShaderCompileWorker-HlslParser.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/HlslParser/ShaderCompileWorker-HlslParser.exp
+[124/281] Compile [x64] Module.Sockets.cpp
+[125/281] Link [x64] ShaderCompileWorker-DeveloperSettings.dll
+[126/281] Link [x64] ShaderCompileWorker-HlslParser.dll
+[127/281] Link [x64] ShaderCompileWorker-Sockets.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Sockets/ShaderCompileWorker-Sockets.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Sockets/ShaderCompileWorker-Sockets.exp
+[128/281] Link [x64] ShaderCompileWorker-ShaderCompilerCommon.dll
+[129/281] Compile [x64] Module.Slate.8.cpp
+[130/281] Compile [x64] Module.NetCommon.cpp
+[131/281] Link [x64] ShaderCompileWorker-NetCommon.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/NetCommon/ShaderCompileWorker-NetCommon.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/NetCommon/ShaderCompileWorker-NetCommon.exp
+[132/281] Compile [x64] Module.TurnkeyIO.cpp
+[133/281] Link [x64] ShaderCompileWorker-NetCommon.dll
+[134/281] Compile [x64] Module.TelemetryUtils.cpp
+[135/281] Link [x64] ShaderCompileWorker-TurnkeyIO.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/TurnkeyIO/ShaderCompileWorker-TurnkeyIO.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/TurnkeyIO/ShaderCompileWorker-TurnkeyIO.exp
+[136/281] Link [x64] ShaderCompileWorker-TelemetryUtils.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/TelemetryUtils/ShaderCompileWorker-TelemetryUtils.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/TelemetryUtils/ShaderCompileWorker-TelemetryUtils.exp
+[137/281] Link [x64] ShaderCompileWorker-Sockets.dll
+[138/281] Link [x64] ShaderCompileWorker-TelemetryUtils.dll
+[139/281] Link [x64] ShaderCompileWorker-TurnkeyIO.dll
+[140/281] Compile [x64] Module.Slate.1.cpp
+[141/281] Compile [x64] Module.DevHttp.cpp
+[142/281] Link [x64] ShaderCompileWorker-DevHttp.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/DevHttp/ShaderCompileWorker-DevHttp.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/DevHttp/ShaderCompileWorker-DevHttp.exp
+[143/281] Compile [x64] Module.AnalyticsET.cpp
+[144/281] Link [x64] ShaderCompileWorker-AnalyticsET.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/AnalyticsET/ShaderCompileWorker-AnalyticsET.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/AnalyticsET/ShaderCompileWorker-AnalyticsET.exp
+[145/281] Link [x64] ShaderCompileWorker-DevHttp.dll
+[146/281] Compile [x64] Module.AnalyticsHorde.cpp
+[147/281] Link [x64] ShaderCompileWorker-AnalyticsHorde.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/AnalyticsHorde/ShaderCompileWorker-AnalyticsHorde.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/AnalyticsHorde/ShaderCompileWorker-AnalyticsHorde.exp
+[148/281] Link [x64] ShaderCompileWorker-AnalyticsET.dll
+[149/281] Compile [x64] Module.AnalyticsCSV.cpp
+[150/281] Link [x64] ShaderCompileWorker-AnalyticsHorde.dll
+[151/281] Link [x64] ShaderCompileWorker-AnalyticsCSV.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/AnalyticsCSV/ShaderCompileWorker-AnalyticsCSV.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/AnalyticsCSV/ShaderCompileWorker-AnalyticsCSV.exp
+[152/281] Link [x64] ShaderCompileWorker-AnalyticsCSV.dll
+[153/281] Compile [x64] Module.AnalyticsLog.cpp
+[154/281] Link [x64] ShaderCompileWorker-AnalyticsLog.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/AnalyticsLog/ShaderCompileWorker-AnalyticsLog.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/AnalyticsLog/ShaderCompileWorker-AnalyticsLog.exp
+[155/281] Link [x64] ShaderCompileWorker-AnalyticsLog.dll
+[156/281] Compile [x64] Module.SlateCore.2.cpp
+[157/281] Compile [x64] Module.WindowsD3D.cpp
+[158/281] Link [x64] ShaderCompileWorker-WindowsD3D.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/WindowsD3D/ShaderCompileWorker-WindowsD3D.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/WindowsD3D/ShaderCompileWorker-WindowsD3D.exp
+[159/281] Compile [x64] Module.ImageCore.cpp
+[160/281] Link [x64] ShaderCompileWorker-ImageCore.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ImageCore/ShaderCompileWorker-ImageCore.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ImageCore/ShaderCompileWorker-ImageCore.exp
+[161/281] Link [x64] ShaderCompileWorker-ApplicationCore.dll
+[162/281] Compile [x64] Module.AudioPlatformConfiguration.cpp
+[163/281] Link [x64] ShaderCompileWorker-AudioPlatformConfiguration.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/AudioPlatformConfiguration/ShaderCompileWorker-AudioPlatformConfiguration.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/AudioPlatformConfiguration/ShaderCompileWorker-AudioPlatformConfiguration.exp
+[164/281] Link [x64] ShaderCompileWorker-ImageCore.dll
+[165/281] Link [x64] ShaderCompileWorker-WindowsD3D.dll
+[166/281] Link [x64] ShaderCompileWorker-ImageWrapper.dll
+[167/281] Compile [x64] Module.Cbor.cpp
+[168/281] Link [x64] ShaderCompileWorker-Cbor.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Cbor/ShaderCompileWorker-Cbor.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Cbor/ShaderCompileWorker-Cbor.exp
+[169/281] Link [x64] ShaderCompileWorker-Cbor.dll
+[170/281] Link [x64] ShaderCompileWorker-RHI.dll
+[171/281] Compile [x64] Module.TargetPlatform.cpp
+[172/281] Link [x64] ShaderCompileWorker-TargetPlatform.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/TargetPlatform/ShaderCompileWorker-TargetPlatform.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/TargetPlatform/ShaderCompileWorker-TargetPlatform.exp
+[173/281] Compile [x64] Module.Slate.4.cpp
+[174/281] Compile [x64] Module.DeveloperToolSettings.cpp
+[175/281] Link [x64] ShaderCompileWorker-DeveloperToolSettings.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/DeveloperToolSettings/ShaderCompileWorker-DeveloperToolSettings.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/DeveloperToolSettings/ShaderCompileWorker-DeveloperToolSettings.exp
+[176/281] Compile [x64] Module.EngineSettings.cpp
+[177/281] Compile [x64] Module.SlateCore.4.cpp
+[178/281] Compile [x64] Module.Slate.2.cpp
+[179/281] Link [x64] ShaderCompileWorker-EngineSettings.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/EngineSettings/ShaderCompileWorker-EngineSettings.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/EngineSettings/ShaderCompileWorker-EngineSettings.exp
+[180/281] Link [x64] ShaderCompileWorker-SlateCore.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/SlateCore/ShaderCompileWorker-SlateCore.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/SlateCore/ShaderCompileWorker-SlateCore.exp
+[181/281] Link [x64] ShaderCompileWorker-DeveloperToolSettings.dll
+[182/281] Compile [x64] Module.FileUtilities.cpp
+[183/281] Link [x64] ShaderCompileWorker-FileUtilities.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/FileUtilities/ShaderCompileWorker-FileUtilities.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/FileUtilities/ShaderCompileWorker-FileUtilities.exp
+[184/281] Link [x64] ShaderCompileWorker-EngineSettings.dll
+[185/281] Compile [x64] Module.AssetRegistry.3.cpp
+[186/281] Link [x64] ShaderCompileWorker-FileUtilities.dll
+[187/281] Compile [x64] Module.EventLoop.cpp
+[188/281] Compile [x64] Module.DerivedDataCache.3.cpp
+[189/281] Link [x64] ShaderCompileWorker-EventLoop.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/EventLoop/ShaderCompileWorker-EventLoop.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/EventLoop/ShaderCompileWorker-EventLoop.exp
+[190/281] Compile [x64] Module.Slate.7.cpp
+[191/281] Compile [x64] Module.Zen.cpp
+[192/281] Compile [x64] Module.Slate.6.cpp
+[193/281] Compile [x64] Module.Nanosvg.cpp
+[194/281] Link [x64] ShaderCompileWorker-Nanosvg.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Nanosvg/ShaderCompileWorker-Nanosvg.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Nanosvg/ShaderCompileWorker-Nanosvg.exp
+[195/281] Compile [x64] Module.RSA.cpp
+[196/281] Link [x64] ShaderCompileWorker-Zen.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Zen/ShaderCompileWorker-Zen.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Zen/ShaderCompileWorker-Zen.exp
+[197/281] Link [x64] ShaderCompileWorker-RSA.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/RSA/ShaderCompileWorker-RSA.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/RSA/ShaderCompileWorker-RSA.exp
+[198/281] Link [x64] ShaderCompileWorker-EventLoop.dll
+[199/281] Link [x64] ShaderCompileWorker-Nanosvg.dll
+[200/281] Compile [x64] Module.SandboxFile.cpp
+[201/281] Link [x64] ShaderCompileWorker-RSA.dll
+[202/281] Link [x64] ShaderCompileWorker-SandboxFile.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/SandboxFile/ShaderCompileWorker-SandboxFile.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/SandboxFile/ShaderCompileWorker-SandboxFile.exp
+[203/281] Compile [x64] Module.DerivedDataCache.2.cpp
+[204/281] Compile [x64] Module.AssetRegistry.1.cpp
+[205/281] Compile [x64] Module.AssetRegistry.4.cpp
+[206/281] Link [x64] ShaderCompileWorker-SandboxFile.dll
+[207/281] Link [x64] ShaderCompileWorker-SlateCore.dll
+[208/281] Link [x64] ShaderCompileWorker.exe
+[209/281] Link [x64] ShaderCompileWorker-HTTP.dll
+[210/281] Compile [x64] Module.SessionMessages.cpp
+[211/281] Compile [x64] Module.TextureFormat.cpp
+[212/281] Link [x64] ShaderCompileWorker-SessionMessages.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/SessionMessages/ShaderCompileWorker-SessionMessages.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/SessionMessages/ShaderCompileWorker-SessionMessages.exp
+[213/281] Link [x64] ShaderCompileWorker-SessionMessages.dll
+[214/281] Link [x64] ShaderCompileWorker-TextureFormat.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/TextureFormat/ShaderCompileWorker-TextureFormat.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/TextureFormat/ShaderCompileWorker-TextureFormat.exp
+[215/281] Compile [x64] Module.StateStream.cpp
+[216/281] Link [x64] ShaderCompileWorker-StateStream.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/StateStream/ShaderCompileWorker-StateStream.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/StateStream/ShaderCompileWorker-StateStream.exp
+[217/281] Compile [x64] Module.UELibSampleRate.cpp
+[218/281] Link [x64] ShaderCompileWorker-TextureFormat.dll
+[219/281] Compile [x64] Module.StudioTelemetry.cpp
+[220/281] Link [x64] ShaderCompileWorker-UELibSampleRate.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/UELibSampleRate/ShaderCompileWorker-UELibSampleRate.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/UELibSampleRate/ShaderCompileWorker-UELibSampleRate.exp
+[221/281] Link [x64] ShaderCompileWorker-StudioTelemetry.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/StudioTelemetry/ShaderCompileWorker-StudioTelemetry.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/StudioTelemetry/ShaderCompileWorker-StudioTelemetry.exp
+[222/281] Compile [x64] Module.DerivedDataCache.1.cpp
+[223/281] Link [x64] ShaderCompileWorker-StateStream.dll
+[224/281] Link [x64] ShaderCompileWorker-DerivedDataCache.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/DerivedDataCache/ShaderCompileWorker-DerivedDataCache.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/DerivedDataCache/ShaderCompileWorker-DerivedDataCache.exp
+[225/281] Compile [x64] Module.UnrealEdMessages.cpp
+[226/281] Link [x64] ShaderCompileWorker-StudioTelemetry.dll
+[227/281] Link [x64] ShaderCompileWorker-RenderCore.dll
+[228/281] Compile [x64] Module.Slate.3.cpp
+[229/281] Link [x64] ShaderCompileWorker-UnrealEdMessages.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/UnrealEdMessages/ShaderCompileWorker-UnrealEdMessages.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/UnrealEdMessages/ShaderCompileWorker-UnrealEdMessages.exp
+[230/281] Link [x64] ShaderCompileWorker-UELibSampleRate.dll
+[231/281] Link [x64] ShaderCompileWorker-DerivedDataCache.dll
+[232/281] Link [x64] ShaderCompileWorker-AudioPlatformConfiguration.dll
+[233/281] Link [x64] ShaderCompileWorker-UnrealEdMessages.dll
+[234/281] Link [x64] ShaderCompileWorker-CoreUObject.dll
+[235/281] Link [x64] ShaderCompileWorker-Zen.dll
+[236/281] Compile [x64] Module.Slate.5.cpp
+[237/281] Compile [x64] Module.LauncherServices.cpp
+[238/281] Link [x64] ShaderCompileWorker-LauncherServices.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/LauncherServices/ShaderCompileWorker-LauncherServices.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/LauncherServices/ShaderCompileWorker-LauncherServices.exp
+[239/281] Link [x64] ShaderCompileWorker-Slate.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Slate/ShaderCompileWorker-Slate.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/Slate/ShaderCompileWorker-Slate.exp
+[240/281] Link [x64] ShaderCompileWorker-LauncherServices.dll
+[241/281] Link [x64] ShaderCompileWorker-Slate.dll
+[242/281] Link [x64] ShaderCompileWorker-TargetPlatform.dll
+[243/281] Compile [x64] Module.MessageLog.cpp
+[244/281] Link [x64] ShaderCompileWorker-MessageLog.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/MessageLog/ShaderCompileWorker-MessageLog.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/MessageLog/ShaderCompileWorker-MessageLog.exp
+[245/281] Link [x64] ShaderCompileWorker-MessageLog.dll
+[246/281] Compile [x64] Module.ToolMenus.cpp
+[247/281] Link [x64] ShaderCompileWorker-ToolMenus.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ToolMenus/ShaderCompileWorker-ToolMenus.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ToolMenus/ShaderCompileWorker-ToolMenus.exp
+[248/281] Link [x64] ShaderCompileWorker-ToolMenus.dll
+[249/281] Compile [x64] Module.SourceControl.cpp
+[250/281] Link [x64] ShaderCompileWorker-SourceControl.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/SourceControl/ShaderCompileWorker-SourceControl.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/SourceControl/ShaderCompileWorker-SourceControl.exp
+[251/281] Compile [x64] Module.PakFile.cpp
+[252/281] Link [x64] ShaderCompileWorker-PakFile.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/PakFile/ShaderCompileWorker-PakFile.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/PakFile/ShaderCompileWorker-PakFile.exp
+[253/281] Compile [x64] Module.TurnkeySupport.cpp
+[254/281] Link [x64] ShaderCompileWorker-TurnkeySupport.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/TurnkeySupport/ShaderCompileWorker-TurnkeySupport.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/TurnkeySupport/ShaderCompileWorker-TurnkeySupport.exp
+[255/281] Link [x64] ShaderCompileWorker-PakFile.dll
+[256/281] Link [x64] ShaderCompileWorker-TurnkeySupport.dll
+[257/281] Compile [x64] Module.ShaderFormatVectorVM.cpp
+[258/281] Link [x64] ShaderCompileWorker-ShaderFormatVectorVM.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ShaderFormatVectorVM/ShaderCompileWorker-ShaderFormatVectorVM.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ShaderFormatVectorVM/ShaderCompileWorker-ShaderFormatVectorVM.exp
+[259/281] Compile [x64] Module.VulkanShaderFormat.cpp
+[260/281] Link [x64] ShaderCompileWorker-VulkanShaderFormat.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/VulkanShaderFormat/ShaderCompileWorker-VulkanShaderFormat.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/VulkanShaderFormat/ShaderCompileWorker-VulkanShaderFormat.exp
+[261/281] Link [x64] ShaderCompileWorker-VulkanShaderFormat.dll
+[262/281] Compile [x64] Module.ShaderFormatD3D.cpp
+[263/281] Link [x64] ShaderCompileWorker-ShaderFormatD3D.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ShaderFormatD3D/ShaderCompileWorker-ShaderFormatD3D.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ShaderFormatD3D/ShaderCompileWorker-ShaderFormatD3D.exp
+[264/281] Link [x64] ShaderCompileWorker-ShaderFormatD3D.dll
+[265/281] Compile [x64] Module.AssetRegistry.2.cpp
+[266/281] Link [x64] ShaderCompileWorker-AssetRegistry.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/AssetRegistry/ShaderCompileWorker-AssetRegistry.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/AssetRegistry/ShaderCompileWorker-AssetRegistry.exp
+[267/281] Link [x64] ShaderCompileWorker-AssetRegistry.dll
+[268/281] Link [x64] ShaderCompileWorker-SourceControl.dll
+[269/281] Compile [x64] Module.ShaderFormatOpenGL.cpp
+[270/281] Link [x64] ShaderCompileWorker-ShaderFormatOpenGL.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ShaderFormatOpenGL/ShaderCompileWorker-ShaderFormatOpenGL.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/ShaderFormatOpenGL/ShaderCompileWorker-ShaderFormatOpenGL.exp
+[271/281] Link [x64] ShaderCompileWorker-ShaderFormatOpenGL.dll
+[272/281] Compile [x64] Module.MetalShaderFormat.cpp
+[273/281] Link [x64] ShaderCompileWorker-MetalShaderFormat.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/MetalShaderFormat/ShaderCompileWorker-MetalShaderFormat.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/MetalShaderFormat/ShaderCompileWorker-MetalShaderFormat.exp
+[274/281] Link [x64] ShaderCompileWorker-MetalShaderFormat.dll
+[275/281] Compile [x64] Module.VectorVM.cpp
+[276/281] Link [x64] ShaderCompileWorker-VectorVM.lib
+  正在创建库 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/VectorVM/ShaderCompileWorker-VectorVM.lib 和对象 ../Intermediate/Build/Win64/x64/ShaderCompileWorker/Development/VectorVM/ShaderCompileWorker-VectorVM.exp
+[277/281] Link [x64] ShaderCompileWorker-VectorVM.dll
+[278/281] Link [x64] ShaderCompileWorker-ShaderFormatVectorVM.dll
+[279/281] WriteMetadata ShaderCompileWorker.version [NoUba]
+[280/281] WriteMetadata ShaderCompileWorker.target [NoUba]
+[281/281] cmd Executing post build script (PostBuild-1.bat) [NoUba]
+Copying C:\Users\huaqijiang\Documents\Study\UE5\Engine\Binaries\Win64\ShaderCompileWorker.exe to C:\Users\huaqijiang\Documents\Study\UE5\Engine\Binaries\Win64\XGEControlWorker.exe
+
+Total time in Unreal Build Accelerator local executor: 100.36 seconds
+Output binary: C:\Users\huaqijiang\Documents\Study\UE5\Engine\Binaries\Win64\ShaderCompileWorker.exe
+
+Result: Succeeded
+Total execution time: 105.19 seconds
+Trace written to file C:\Users\huaqijiang\Documents\Study\UE5\Engine\Programs\UnrealBuildTool\Trace.uba with size 85.8kb
